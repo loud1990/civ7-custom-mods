@@ -870,6 +870,246 @@ def build_ui(s: dict) -> None:
     )
 
 
+def build_improvement(s: dict) -> None:
+    slug = slugify(s["name"])
+    uid = "IMPROVEMENT_" + upper_id(s["name"])
+    mod_id = f"lou-improvement-{slug}"
+    out = OUT_ROOT / "improvement" / slug
+    name_t, desc_t = f"LOC_MODULE_{uid}_NAME", f"LOC_MODULE_{uid}_DESCRIPTION"
+    bonus_y, bonus_a = s.get("bonus", ("YIELD_CULTURE", 1))
+    write(
+        out / f"{mod_id}.modinfo",
+        modinfo(
+            mod_id,
+            name_t,
+            desc_t,
+            [
+                {
+                    "id": f"{mod_id}-game",
+                    "scope": "game",
+                    "criteria": "antiquity-age",
+                    "actions": [
+                        (
+                            "UpdateDatabase",
+                            ["data/improvement.xml", "data/improvement-gameeffects.xml"],
+                        ),
+                        ("UpdateText", ["text/en_us/en_US_Text.xml"]),
+                    ],
+                },
+            ],
+        ),
+    )
+    write(
+        out / "data/improvement.xml",
+        '<?xml version="1.0" encoding="utf-8"?>\n<Database>\n'
+        f'\t<Types>\n\t\t<Row Type="{uid}" Kind="KIND_CONSTRUCTIBLE"/>\n\t</Types>\n'
+        f'\t<Constructibles>\n\t\t<Row ConstructibleType="{uid}" Name="LOC_{uid}_NAME" '
+        f'Description="LOC_{uid}_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" '
+        f'Age="AGE_ANTIQUITY" PopulationCost="0"/>\n\t</Constructibles>\n'
+        f'\t<Improvements>\n\t\t<Row ConstructibleType="{uid}" Buildable="true"/>\n\t</Improvements>\n'
+        f'\t<Constructible_YieldChanges>\n\t\t<Row ConstructibleType="{uid}" '
+        f'YieldType="{s["yield"]}" YieldChange="{s["amount"]}"/>\n\t</Constructible_YieldChanges>\n'
+        f'\t<Constructible_ValidTerrains>\n\t\t<Row ConstructibleType="{uid}" '
+        f'TerrainType="{s.get("terrain", "TERRAIN_FLAT")}"/>\n\t</Constructible_ValidTerrains>\n'
+        f'\t<Constructible_ValidBiomes>\n\t\t<Row ConstructibleType="{uid}" '
+        f'BiomeType="{s.get("biome", "BIOME_GRASSLAND")}"/>\n\t</Constructible_ValidBiomes>\n'
+        f'\t<ConstructibleModifiers>\n\t\t<Row ConstructibleType="{uid}" '
+        f'ModifierId="{uid}_MOD"/>\n\t</ConstructibleModifiers>\n</Database>\n',
+    )
+    write(
+        out / "data/improvement-gameeffects.xml",
+        gameeffects(
+            yield_modifier(f"{uid}_MOD", "COLLECTION_OWNER", bonus_y, bonus_a, f"LOC_{uid}_NAME")
+        ),
+    )
+    write(
+        out / "text/en_us/en_US_Text.xml",
+        text_db(
+            [
+                (name_t, f"Improvement: {s['name']}"),
+                (desc_t, s["desc"]),
+                (f"LOC_{uid}_NAME", s["name"]),
+                (f"LOC_{uid}_DESCRIPTION", s["effect_text"]),
+            ]
+        ),
+    )
+
+
+def build_resource(s: dict) -> None:
+    slug = slugify(s["name"])
+    uid = "RESOURCE_" + upper_id(s["name"])
+    mod_id = f"lou-resource-{slug}"
+    out = OUT_ROOT / "resource" / slug
+    name_t, desc_t = f"LOC_MODULE_{uid}_NAME", f"LOC_MODULE_{uid}_DESCRIPTION"
+    write(
+        out / f"{mod_id}.modinfo",
+        modinfo(
+            mod_id,
+            name_t,
+            desc_t,
+            [
+                {
+                    "id": f"{mod_id}-game",
+                    "scope": "game",
+                    "criteria": "always",
+                    "actions": [
+                        ("UpdateDatabase", ["data/resource.xml"]),
+                        ("UpdateText", ["text/en_us/en_US_Text.xml"]),
+                    ],
+                },
+            ],
+        ),
+    )
+    write(
+        out / "data/resource.xml",
+        '<?xml version="1.0" encoding="utf-8"?>\n<Database>\n'
+        f'\t<Types>\n\t\t<Row Type="{uid}" Kind="KIND_RESOURCE"/>\n\t</Types>\n'
+        f'\t<Resources>\n\t\t<Row ResourceType="{uid}" Name="LOC_{uid}_NAME" '
+        f'Description="LOC_{uid}_DESCRIPTION" ResourceClassType="{s.get("rclass", "RESOURCECLASS_LUXURY")}" '
+        f'Tradeable="true"/>\n\t</Resources>\n'
+        f'\t<Resource_YieldChanges>\n\t\t<Row ResourceType="{uid}" '
+        f'YieldType="{s["yield"]}" YieldChange="{s["amount"]}"/>\n\t</Resource_YieldChanges>\n'
+        f'\t<Resource_ValidTerrains>\n\t\t<Row ResourceType="{uid}" '
+        f'TerrainType="{s.get("terrain", "TERRAIN_FLAT")}"/>\n\t</Resource_ValidTerrains>\n'
+        f'\t<Resource_ValidBiomes>\n\t\t<Row ResourceType="{uid}" '
+        f'BiomeType="{s.get("biome", "BIOME_GRASSLAND")}"/>\n\t</Resource_ValidBiomes>\n</Database>\n',
+    )
+    write(
+        out / "text/en_us/en_US_Text.xml",
+        text_db(
+            [
+                (name_t, f"Resource: {s['name']}"),
+                (desc_t, s["desc"]),
+                (f"LOC_{uid}_NAME", s["name"]),
+                (f"LOC_{uid}_DESCRIPTION", s["effect_text"]),
+            ]
+        ),
+    )
+
+
+def build_religion(s: dict) -> None:
+    slug = slugify(s["name"])
+    rid = "RELIGION_" + upper_id(s["name"])
+    bid = "BELIEF_" + upper_id(s["name"])
+    mod_id = f"lou-religion-{slug}"
+    out = OUT_ROOT / "religion" / slug
+    name_t, desc_t = f"LOC_MODULE_{rid}_NAME", f"LOC_MODULE_{rid}_DESCRIPTION"
+    write(
+        out / f"{mod_id}.modinfo",
+        modinfo(
+            mod_id,
+            name_t,
+            desc_t,
+            [
+                {
+                    "id": f"{mod_id}-game",
+                    "scope": "game",
+                    "criteria": "exploration-age",
+                    "actions": [
+                        ("UpdateDatabase", ["data/religion.xml", "data/religion-gameeffects.xml"]),
+                        ("UpdateText", ["text/en_us/en_US_Text.xml"]),
+                    ],
+                },
+            ],
+        ),
+    )
+    write(
+        out / "data/religion.xml",
+        '<?xml version="1.0" encoding="utf-8"?>\n<Database>\n'
+        f'\t<Types>\n\t\t<Row Type="{rid}" Kind="KIND_RELIGION"/>\n'
+        f'\t\t<Row Type="{bid}" Kind="KIND_BELIEF"/>\n\t</Types>\n'
+        f'\t<Religions>\n\t\t<Row ReligionType="{rid}" Name="LOC_{rid}_NAME" '
+        f'Description="LOC_{rid}_DESCRIPTION" Icon="{rid}"/>\n\t</Religions>\n'
+        f'\t<Beliefs>\n\t\t<Row BeliefType="{bid}" Name="LOC_{bid}_NAME" '
+        f'Description="LOC_{bid}_DESCRIPTION" BeliefClassType="{s.get("belief_class", "BELIEF_CLASS_FOLLOWER")}"/>\n'
+        "\t</Beliefs>\n"
+        f'\t<BeliefModifiers>\n\t\t<Row BeliefType="{bid}" ModifierId="{bid}_MOD"/>\n'
+        "\t</BeliefModifiers>\n</Database>\n",
+    )
+    write(
+        out / "data/religion-gameeffects.xml",
+        gameeffects(
+            yield_modifier(
+                f"{bid}_MOD", "COLLECTION_PLAYER_CITIES", s["yield"], s["amount"], f"LOC_{bid}_NAME"
+            )
+        ),
+    )
+    write(
+        out / "text/en_us/en_US_Text.xml",
+        text_db(
+            [
+                (name_t, f"Religion: {s['name']}"),
+                (desc_t, s["desc"]),
+                (f"LOC_{rid}_NAME", s["name"]),
+                (f"LOC_{rid}_DESCRIPTION", s["flavor"]),
+                (f"LOC_{bid}_NAME", s["belief"]),
+                (f"LOC_{bid}_DESCRIPTION", s["effect_text"]),
+            ]
+        ),
+    )
+
+
+def build_promotion(s: dict) -> None:
+    slug = slugify(s["name"])
+    pid = "PROMOTION_" + upper_id(s["name"])
+    mod_id = f"lou-promotion-{slug}"
+    out = OUT_ROOT / "promotion" / slug
+    name_t, desc_t = f"LOC_MODULE_{pid}_NAME", f"LOC_MODULE_{pid}_DESCRIPTION"
+    write(
+        out / f"{mod_id}.modinfo",
+        modinfo(
+            mod_id,
+            name_t,
+            desc_t,
+            [
+                {
+                    "id": f"{mod_id}-game",
+                    "scope": "game",
+                    "criteria": "always",
+                    "actions": [
+                        (
+                            "UpdateDatabase",
+                            ["data/promotion.xml", "data/promotion-gameeffects.xml"],
+                        ),
+                        ("UpdateText", ["text/en_us/en_US_Text.xml"]),
+                    ],
+                },
+            ],
+        ),
+    )
+    write(
+        out / "data/promotion.xml",
+        '<?xml version="1.0" encoding="utf-8"?>\n<Database>\n'
+        f'\t<Types>\n\t\t<Row Type="{pid}" Kind="KIND_UNIT_PROMOTION"/>\n\t</Types>\n'
+        f'\t<UnitPromotions>\n\t\t<Row UnitPromotionType="{pid}" Name="LOC_{pid}_NAME" '
+        f'Description="LOC_{pid}_DESCRIPTION" PromotionClass="{s.get("pclass", "PROMOTION_CLASS_INFANTRY")}" '
+        f'Tier="1" Level="1"/>\n\t</UnitPromotions>\n'
+        f'\t<UnitPromotionModifiers>\n\t\t<Row UnitPromotionType="{pid}" ModifierId="{pid}_MOD"/>\n'
+        "\t</UnitPromotionModifiers>\n</Database>\n",
+    )
+    write(
+        out / "data/promotion-gameeffects.xml",
+        gameeffects(
+            f'\t<Modifier id="{pid}_MOD" collection="COLLECTION_UNIT" '
+            f'effect="EFFECT_ADJUST_UNIT_BASE_COMBAT_STRENGTH">\n'
+            f'\t\t<Argument name="Amount">{s.get("amount", 5)}</Argument>\n'
+            f'\t\t<Argument name="Tooltip">LOC_{pid}_NAME</Argument>\n'
+            "\t</Modifier>"
+        ),
+    )
+    write(
+        out / "text/en_us/en_US_Text.xml",
+        text_db(
+            [
+                (name_t, f"Promotion: {s['name']}"),
+                (desc_t, s["desc"]),
+                (f"LOC_{pid}_NAME", s["name"]),
+                (f"LOC_{pid}_DESCRIPTION", s["effect_text"]),
+            ]
+        ),
+    )
+
+
 # --------------------------------------------------------------------------------------------------
 # specs
 # --------------------------------------------------------------------------------------------------
@@ -895,6 +1135,10 @@ BUILDERS = {
     "civic": lambda s: build_tree_node(s, "civic"),
     "crisis": build_crisis,
     "ui-mod": build_ui,
+    "improvement": build_improvement,
+    "resource": build_resource,
+    "religion": build_religion,
+    "promotion": build_promotion,
 }
 
 
