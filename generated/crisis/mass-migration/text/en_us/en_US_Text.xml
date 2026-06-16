@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_MASS_MIGRATION_NAME"><Text>Crisis: Mass Migration</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_MASS_MIGRATION_DESCRIPTION"><Text>Waves of refugees strain the realm.</Text></Row>
+		<Row Tag="LOC_CRISIS_MASS_MIGRATION_NAME"><Text>Mass Migration</Text></Row>
+		<Row Tag="LOC_CRISIS_MASS_MIGRATION_DESCRIPTION"><Text>-1 [icon:YIELD_GOLD] Gold in all Settlements as cities swell.</Text></Row>
+	</EnglishText>
+</Database>

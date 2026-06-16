@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_WORKSHOP" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_WORKSHOP" Name="LOC_BUILDING_WORKSHOP_NAME" Description="LOC_BUILDING_WORKSHOP_DESCRIPTION" ConstructibleClass="BUILDING" Cost="100" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_WORKSHOP" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_WORKSHOP" YieldType="YIELD_PRODUCTION" YieldChange="2"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_WORKSHOP" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_WORKSHOP" ModifierId="BUILDING_WORKSHOP_MOD"/>
+	</ConstructibleModifiers>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_PERSIAN_PAIRIDAEZA_NAME"><Text>Building: Persian Pairidaeza</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_PERSIAN_PAIRIDAEZA_DESCRIPTION"><Text>Persia's walled pleasure garden.</Text></Row>
+		<Row Tag="LOC_BUILDING_PERSIAN_PAIRIDAEZA_NAME"><Text>Persian Pairidaeza</Text></Row>
+		<Row Tag="LOC_BUILDING_PERSIAN_PAIRIDAEZA_DESCRIPTION"><Text>Unique building (Persia). Replaces the Monument. +3 [icon:YIELD_HAPPINESS] Happiness.</Text></Row>
+	</EnglishText>
+</Database>

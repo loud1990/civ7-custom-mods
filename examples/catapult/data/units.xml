@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Catapult: the classic Antiquity siege engine from Civ I-VI. Civ VII leans on Battering Rams
+     / Siege Towers as Antiquity siege support, so a dedicated ranged Catapult is a nostalgic addition.
+     PATTERN: confirm Units/Unit_Stats columns against a shipped siege unit (e.g. a Battering Ram). -->
+<Database>
+	<Types>
+		<Row Type="UNIT_CATAPULT" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_CATAPULT"
+		     Name="LOC_UNIT_CATAPULT_NAME"
+		     Description="LOC_UNIT_CATAPULT_DESCRIPTION"
+		     BaseMoves="1"
+		     BaseSightRange="2"
+		     Domain="DOMAIN_LAND"
+		     FormationClass="FORMATION_CLASS_LAND_COMBAT"
+		     CoreClass="CORE_CLASS_MILITARY"
+		     ZoneOfControl="true"/>
+	</Units>
+	<!-- Siege: weak in melee, strong Bombard vs. districts/walls, short range. -->
+	<Unit_Stats>
+		<Row UnitType="UNIT_CATAPULT" Combat="20" Bombard="35" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_CATAPULT" YieldType="YIELD_PRODUCTION" Cost="110"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_CATAPULT" Tag="UNIT_CLASS_SIEGE"/>
+	</TypeTags>
+</Database>

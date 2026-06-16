@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_POLICY_TRADITION_TEMPLATE_NAME"><Text>Policy / Tradition Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_POLICY_TRADITION_TEMPLATE_DESCRIPTION"><Text>Adds a custom tradition (policy card).</Text></Row>
+		<Row Tag="LOC_TRADITION_LOU_TEMPLATE_NAME"><Text>Template Doctrine</Text></Row>
+		<Row Tag="LOC_TRADITION_LOU_TEMPLATE_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_CODE_OF_LAWS_NAME"><Text>Civic: Code of Laws</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_CODE_OF_LAWS_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_CODE_OF_LAWS_NAME"><Text>Code of Laws</Text></Row>
+	</EnglishText>
+</Database>

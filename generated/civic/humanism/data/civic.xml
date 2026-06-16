@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="NODE_CIVIC_HUMANISM" Kind="KIND_TREE_NODE"/>
+	</Types>
+	<ProgressionTreeNodes>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_HUMANISM" ProgressionTree="TREE_CULTURE_ANTIQUITY" Name="LOC_NODE_CIVIC_HUMANISM_NAME" Cost="80"/>
+	</ProgressionTreeNodes>
+</Database>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_BRAZIL_NAME"><Text>Civilization: Brazil</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_BRAZIL_DESCRIPTION"><Text>The vibrant giant of South America.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BRAZIL_NAME"><Text>Brazil</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BRAZIL_DESCRIPTION"><Text>Carnival, rainforest, and boundless energy.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BRAZIL_ADJECTIVE"><Text>Brazilian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BRAZIL_NAME"><Text>Amazon</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BRAZIL_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_CULTURE] Culture in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

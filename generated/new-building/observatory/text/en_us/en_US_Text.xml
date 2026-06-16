@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_OBSERVATORY_NAME"><Text>Building: Observatory</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_OBSERVATORY_DESCRIPTION"><Text>Classic science building.</Text></Row>
+		<Row Tag="LOC_BUILDING_OBSERVATORY_NAME"><Text>Observatory</Text></Row>
+		<Row Tag="LOC_BUILDING_OBSERVATORY_DESCRIPTION"><Text>+3 [icon:YIELD_SCIENCE] Science. Best near mountains.</Text></Row>
+	</EnglishText>
+</Database>

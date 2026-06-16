@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_TEMPLE_OF_ARTEMIS_NAME"><Text>Wonder: Temple of Artemis</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_TEMPLE_OF_ARTEMIS_DESCRIPTION"><Text>One of the Seven Wonders of the Ancient World.</Text></Row>
+		<Row Tag="LOC_BUILDING_TEMPLE_OF_ARTEMIS_NAME"><Text>Temple of Artemis</Text></Row>
+		<Row Tag="LOC_BUILDING_TEMPLE_OF_ARTEMIS_DESCRIPTION"><Text>+4 [icon:YIELD_FOOD] Food here. +1 [icon:YIELD_FOOD] Food in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="NODE_TECH_IRON_WORKING" Kind="KIND_TREE_NODE"/>
+	</Types>
+	<ProgressionTreeNodes>
+		<Row ProgressionTreeNodeType="NODE_TECH_IRON_WORKING" ProgressionTree="TREE_TECH_ANTIQUITY" Name="LOC_NODE_TECH_IRON_WORKING_NAME" Cost="80"/>
+	</ProgressionTreeNodes>
+</Database>

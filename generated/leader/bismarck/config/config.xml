@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_BISMARCK" LeaderName="LOC_LEADER_BISMARCK_NAME" LeaderDescription="LOC_LEADER_BISMARCK_DESCRIPTION" LeaderIcon="LEADER_BISMARCK"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_BISMARCK" Type="TRAIT_LEADER_BISMARCK_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_BISMARCK_ABILITY_NAME" Description="LOC_TRAIT_LEADER_BISMARCK_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_BISMARCK" TagType="TAG_TRAIT_MILITARISTIC"/>
+		<Row LeaderType="LEADER_BISMARCK" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_BISMARCK" Quote="LOC_MAIN_CHAR_SELECT_LEADER_BISMARCK_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_ROME" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_ROME_NAME" Description="LOC_CIVILIZATION_ROME_DESCRIPTION" Icon="CIVILIZATION_ROME"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_NORMAN" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_NORMAN_NAME" Description="LOC_CIVILIZATION_NORMAN_DESCRIPTION" Icon="CIVILIZATION_NORMAN"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_PRUSSIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_PRUSSIA_NAME" Description="LOC_CIVILIZATION_PRUSSIA_DESCRIPTION" Icon="CIVILIZATION_PRUSSIA"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_ROME" LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_ROME_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_NORMAN" LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_NORMAN_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_PRUSSIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_BISMARCK" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_PRUSSIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

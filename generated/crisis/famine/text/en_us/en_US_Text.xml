@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_FAMINE_NAME"><Text>Crisis: Famine</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_FAMINE_DESCRIPTION"><Text>Crops fail across the land.</Text></Row>
+		<Row Tag="LOC_CRISIS_FAMINE_NAME"><Text>Famine</Text></Row>
+		<Row Tag="LOC_CRISIS_FAMINE_DESCRIPTION"><Text>-2 [icon:YIELD_FOOD] Food in all Settlements as harvests collapse.</Text></Row>
+	</EnglishText>
+</Database>

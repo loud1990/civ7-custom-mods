@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Leader player colors. VERIFIED. Constants:
+     COLOR_STANDARD_{WHITE,RED,ORANGE,YELLOW,GREEN,AQUA,BLUE,NAVY,PURPLE,PINK,BROWN,BLACK}_{LT,MD,DK} -->
+<Database>
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_LOU_TEMPLATE</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_STANDARD_PURPLE_DK</PrimaryColor>
+			<SecondaryColor>COLOR_STANDARD_YELLOW_LT</SecondaryColor>
+		</Row>
+	</PlayerColors>
+</Database>

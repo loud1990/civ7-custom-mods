@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_MUSKETMAN_NAME"><Text>Unit: Musketman</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_MUSKETMAN_DESCRIPTION"><Text>Classic gunpowder infantry.</Text></Row>
+		<Row Tag="LOC_UNIT_MUSKETMAN_NAME"><Text>Musketman</Text></Row>
+		<Row Tag="LOC_UNIT_MUSKETMAN_DESCRIPTION"><Text>The first volley of the gunpowder age.</Text></Row>
+	</EnglishText>
+</Database>

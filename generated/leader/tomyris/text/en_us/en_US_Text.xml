@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_TOMYRIS_NAME"><Text>Leader: Tomyris</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_TOMYRIS_DESCRIPTION"><Text>The Scythian queen who slew Cyrus.</Text></Row>
+		<Row Tag="LOC_LEADER_TOMYRIS_NAME"><Text>Tomyris</Text></Row>
+		<Row Tag="LOC_LEADER_TOMYRIS_DESCRIPTION"><Text>Avenged her son and humbled an empire.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_TOMYRIS_ABILITY_NAME"><Text>Killer of Cyrus</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_TOMYRIS_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_TOMYRIS_ANY"><Text>"I vow to give you your fill of blood."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_TOMYRIS_CIVILIZATION_PERSIA_TOOLTIP"><Text>[B]Tomyris[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_TOMYRIS_CIVILIZATION_MONGOLIA_TOOLTIP"><Text>[B]Tomyris[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_TOMYRIS_CIVILIZATION_RUSSIA_TOOLTIP"><Text>[B]Tomyris[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

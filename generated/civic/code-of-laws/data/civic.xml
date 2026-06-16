@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="NODE_CIVIC_CODE_OF_LAWS" Kind="KIND_TREE_NODE"/>
+	</Types>
+	<ProgressionTreeNodes>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_CODE_OF_LAWS" ProgressionTree="TREE_CULTURE_ANTIQUITY" Name="LOC_NODE_CIVIC_CODE_OF_LAWS_NAME" Cost="80"/>
+	</ProgressionTreeNodes>
+</Database>

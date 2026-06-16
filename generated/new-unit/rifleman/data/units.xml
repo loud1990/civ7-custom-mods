@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_RIFLEMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_RIFLEMAN" Name="LOC_UNIT_RIFLEMAN_NAME" Description="LOC_UNIT_RIFLEMAN_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_RIFLEMAN" Combat="60"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_RIFLEMAN" YieldType="YIELD_PRODUCTION" Cost="240"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_RIFLEMAN" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+</Database>

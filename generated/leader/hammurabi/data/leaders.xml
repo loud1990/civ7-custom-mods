@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="LEADER_HAMMURABI" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_HAMMURABI_ABILITY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_HAMMURABI" Name="LOC_LEADER_HAMMURABI_NAME" IsMajorLeader="true" AITargetCityPercentage="75" InheritFrom="LEADER_DEFAULT"/>
+	</Leaders>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_HAMMURABI" TraitType="TRAIT_LEADER_HAMMURABI_ABILITY"/>
+		<Row LeaderType="LEADER_HAMMURABI" TraitType="TRAIT_LEADER_ATTRIBUTE_SCIENTIFIC"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_HAMMURABI_ABILITY" InternalOnly="true" Name="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_NAME" Description="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_DESCRIPTION"/>
+	</Traits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_HAMMURABI_ABILITY" ModifierId="LEADER_HAMMURABI_ABILITY_MOD"/>
+	</TraitModifiers>
+	<TypeQuotes>
+		<Row Type="LEADER_HAMMURABI" Quote="LOC_MAIN_CHAR_SELECT_LEADER_HAMMURABI_ANY"/>
+	</TypeQuotes>
+</Database>

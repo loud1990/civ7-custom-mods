@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="MEMENTO_GREAT_SCIENTIST_S_NOTES" Kind="KIND_MEMENTOS"/>
+	</Types>
+	<Mementos>
+		<Row MementoType="MEMENTO_GREAT_SCIENTIST_S_NOTES" Name="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_NAME" Tag="Scientific" Region="Unrestricted" Tier="1" Description="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_DESCRIPTION" FunctionalDescription="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_FUNCTIONAL_DESCRIPTION"/>
+	</Mementos>
+	<MementoModifiers>
+		<Row MementoType="MEMENTO_GREAT_SCIENTIST_S_NOTES" ModifierId="MEMENTO_GREAT_SCIENTIST_S_NOTES_MODIFIER"/>
+	</MementoModifiers>
+</Database>

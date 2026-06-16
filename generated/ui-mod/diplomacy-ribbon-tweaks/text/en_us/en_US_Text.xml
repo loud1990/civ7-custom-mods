@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_DIPLOMACY_RIBBON_TWEAKS_NAME"><Text>UI: Diplomacy Ribbon Tweaks</Text></Row>
+		<Row Tag="LOC_MODULE_UI_DIPLOMACY_RIBBON_TWEAKS_DESCRIPTION"><Text>Compact, configurable leader ribbon.</Text></Row>
+		<Row Tag="LOC_LOU_UI_DIPLOMACY_RIBBON_TWEAKS_LABEL"><Text>Diplomacy Ribbon Tweaks</Text></Row>
+	</EnglishText>
+</Database>

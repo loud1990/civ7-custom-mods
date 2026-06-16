@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A Tradition = Civ VII's "policy card" you slot into your government.
+     PATTERN: confirm Traditions/TraditionModifiers columns against a shipped tradition. -->
+<Database>
+	<Types>
+		<Row Type="TRADITION_LOU_TEMPLATE" Kind="KIND_TRADITION"/>
+	</Types>
+	<Traditions>
+		<Row TraditionType="TRADITION_LOU_TEMPLATE"
+		     Name="LOC_TRADITION_LOU_TEMPLATE_NAME"
+		     Description="LOC_TRADITION_LOU_TEMPLATE_DESCRIPTION"/>
+	</Traditions>
+	<TraditionModifiers>
+		<Row TraditionType="TRADITION_LOU_TEMPLATE" ModifierId="LOU_TRADITION_TEMPLATE_MOD"/>
+	</TraditionModifiers>
+	<!-- Unlock: this is normally granted by a civic node (see the civic template's
+	     ProgressionTreeNodeUnlocks with TargetKind="KIND_TRADITION"). -->
+</Database>

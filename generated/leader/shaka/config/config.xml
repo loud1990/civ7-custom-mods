@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_SHAKA" LeaderName="LOC_LEADER_SHAKA_NAME" LeaderDescription="LOC_LEADER_SHAKA_DESCRIPTION" LeaderIcon="LEADER_SHAKA"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_SHAKA" Type="TRAIT_LEADER_SHAKA_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_SHAKA_ABILITY_NAME" Description="LOC_TRAIT_LEADER_SHAKA_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_SHAKA" TagType="TAG_TRAIT_MILITARISTIC"/>
+		<Row LeaderType="LEADER_SHAKA" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_SHAKA" Quote="LOC_MAIN_CHAR_SELECT_LEADER_SHAKA_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_AKSUM" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_AKSUM_NAME" Description="LOC_CIVILIZATION_AKSUM_DESCRIPTION" Icon="CIVILIZATION_AKSUM"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_SONGHAI" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_SONGHAI_NAME" Description="LOC_CIVILIZATION_SONGHAI_DESCRIPTION" Icon="CIVILIZATION_SONGHAI"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_BUGANDA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_BUGANDA_NAME" Description="LOC_CIVILIZATION_BUGANDA_DESCRIPTION" Icon="CIVILIZATION_BUGANDA"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_AKSUM" LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_AKSUM_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_SONGHAI" LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_SONGHAI_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_BUGANDA" LeaderDomain="StandardLeaders" LeaderType="LEADER_SHAKA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_BUGANDA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

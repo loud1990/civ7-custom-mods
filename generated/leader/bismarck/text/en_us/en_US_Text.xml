@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_BISMARCK_NAME"><Text>Leader: Bismarck</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_BISMARCK_DESCRIPTION"><Text>The Iron Chancellor who united Germany.</Text></Row>
+		<Row Tag="LOC_LEADER_BISMARCK_NAME"><Text>Bismarck</Text></Row>
+		<Row Tag="LOC_LEADER_BISMARCK_DESCRIPTION"><Text>Blood and iron forged an empire.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_BISMARCK_ABILITY_NAME"><Text>Iron and Blood</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_BISMARCK_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_BISMARCK_ANY"><Text>"Politics is the art of the possible."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_ROME_TOOLTIP"><Text>[B]Bismarck[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_NORMAN_TOOLTIP"><Text>[B]Bismarck[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BISMARCK_CIVILIZATION_PRUSSIA_TOOLTIP"><Text>[B]Bismarck[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

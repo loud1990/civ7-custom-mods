@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="TRADITION_FREEDOM" Kind="KIND_TRADITION"/>
+	</Types>
+	<Traditions>
+		<Row TraditionType="TRADITION_FREEDOM" Name="LOC_TRADITION_FREEDOM_NAME" Description="LOC_TRADITION_FREEDOM_DESCRIPTION"/>
+	</Traditions>
+	<TraditionModifiers>
+		<Row TraditionType="TRADITION_FREEDOM" ModifierId="TRADITION_FREEDOM_MOD"/>
+	</TraditionModifiers>
+</Database>

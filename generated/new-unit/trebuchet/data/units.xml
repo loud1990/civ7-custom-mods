@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_TREBUCHET" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_TREBUCHET" Name="LOC_UNIT_TREBUCHET_NAME" Description="LOC_UNIT_TREBUCHET_DESCRIPTION" BaseMoves="1" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_TREBUCHET" Combat="22" Bombard="40" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_TREBUCHET" YieldType="YIELD_PRODUCTION" Cost="130"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_TREBUCHET" Tag="UNIT_CLASS_SIEGE"/>
+	</TypeTags>
+</Database>

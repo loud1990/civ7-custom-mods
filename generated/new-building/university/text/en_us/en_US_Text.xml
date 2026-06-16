@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_UNIVERSITY_NAME"><Text>Building: University</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_UNIVERSITY_DESCRIPTION"><Text>Classic science building.</Text></Row>
+		<Row Tag="LOC_BUILDING_UNIVERSITY_NAME"><Text>University</Text></Row>
+		<Row Tag="LOC_BUILDING_UNIVERSITY_DESCRIPTION"><Text>+3 [icon:YIELD_SCIENCE] Science.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_SAMURAI" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_SAMURAI" Name="LOC_UNIT_SAMURAI_NAME" Description="LOC_UNIT_SAMURAI_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_SAMURAI" Combat="40"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_SAMURAI" YieldType="YIELD_PRODUCTION" Cost="120"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_SAMURAI" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_SAMURAI" ReplacesUnitType="UNIT_SWORDSMAN"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_MEIJI" Type="UNIT_SAMURAI" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

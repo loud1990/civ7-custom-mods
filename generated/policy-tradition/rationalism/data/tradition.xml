@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="TRADITION_RATIONALISM" Kind="KIND_TRADITION"/>
+	</Types>
+	<Traditions>
+		<Row TraditionType="TRADITION_RATIONALISM" Name="LOC_TRADITION_RATIONALISM_NAME" Description="LOC_TRADITION_RATIONALISM_DESCRIPTION"/>
+	</Traditions>
+	<TraditionModifiers>
+		<Row TraditionType="TRADITION_RATIONALISM" ModifierId="TRADITION_RATIONALISM_MOD"/>
+	</TraditionModifiers>
+</Database>

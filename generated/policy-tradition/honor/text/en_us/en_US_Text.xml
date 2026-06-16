@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_HONOR_NAME"><Text>Policy: Honor</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_HONOR_DESCRIPTION"><Text>Civ V military policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_HONOR_NAME"><Text>Honor</Text></Row>
+		<Row Tag="LOC_TRADITION_HONOR_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_SETTLER_S_CHARTER_NAME"><Text>Memento: Settler's Charter</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_SETTLER_S_CHARTER_DESCRIPTION"><Text>A nod to the Settler, the heart of early expansion.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SETTLER_S_CHARTER_NAME"><Text>Settler's Charter</Text></Row>
+		<Row Tag="LOC_MEMENTO_SETTLER_S_CHARTER_DESCRIPTION"><Text>The deed to a new frontier.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SETTLER_S_CHARTER_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_FOOD] Food in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SETTLER_S_CHARTER_UNLOCK_TITLE"><Text>Settler's Charter</Text></Row>
+	</EnglishText>
+</Database>

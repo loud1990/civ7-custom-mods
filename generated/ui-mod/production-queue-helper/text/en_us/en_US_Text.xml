@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_PRODUCTION_QUEUE_HELPER_NAME"><Text>UI: Production Queue Helper</Text></Row>
+		<Row Tag="LOC_MODULE_UI_PRODUCTION_QUEUE_HELPER_DESCRIPTION"><Text>Quality-of-life city production queue tools.</Text></Row>
+		<Row Tag="LOC_LOU_UI_PRODUCTION_QUEUE_HELPER_LABEL"><Text>Production Queue Helper</Text></Row>
+	</EnglishText>
+</Database>

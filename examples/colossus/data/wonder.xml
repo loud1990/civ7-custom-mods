@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Colossus. Iconic coastal/trade wonder in Civ IV/V/VI, absent from Civ VII's base list.
+     PATTERN: confirm wonder columns + coastal placement against a shipped coastal wonder.
+     UNCERTAIN: the exact "must be built on the coast" restriction column — mirror a shipped one. -->
+<Database>
+	<Types>
+		<Row Type="BUILDING_COLOSSUS" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_COLOSSUS"
+		     Name="LOC_BUILDING_COLOSSUS_NAME"
+		     Description="LOC_BUILDING_COLOSSUS_DESCRIPTION"
+		     ConstructibleClass="WONDER"
+		     Cost="350"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_COLOSSUS" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_COLOSSUS" YieldType="YIELD_GOLD" YieldChange="5"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_COLOSSUS" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_COLOSSUS" ModifierId="COLOSSUS_TRADE_MOD"/>
+	</ConstructibleModifiers>
+</Database>

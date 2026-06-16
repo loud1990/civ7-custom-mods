@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_CIVILIZATION_TEMPLATE_NAME"><Text>Civilization Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_CIVILIZATION_TEMPLATE_DESCRIPTION"><Text>Adds a custom Antiquity-age civilization.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_LOU_TEMPLATE_NAME"><Text>Templaria</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION"><Text>A custom civilization with a focus on Science and Culture.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_LOU_TEMPLATE_ADJECTIVE"><Text>Templarian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_NAME"><Text>Scholars of the Template</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION">
+			<Text>[LIST][LI]+1 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text>
+		</Row>
+	</EnglishText>
+</Database>

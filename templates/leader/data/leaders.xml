@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Game-scope leader definition. VERIFIED against official Ada Lovelace + Cromwell mod. -->
+<Database>
+	<Types>
+		<Row Type="LEADER_LOU_TEMPLATE" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_LOU_TEMPLATE_ABILITY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" Name="LOC_LEADER_LOU_TEMPLATE_NAME" IsMajorLeader="true" AITargetCityPercentage="75" InheritFrom="LEADER_DEFAULT"/>
+	</Leaders>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" TraitType="TRAIT_LEADER_LOU_TEMPLATE_ABILITY"/>
+		<!-- Attribute classification (UI chips). One or two. "Diplomatic" UI = POLITICAL internally. -->
+		<Row LeaderType="LEADER_LOU_TEMPLATE" TraitType="TRAIT_LEADER_ATTRIBUTE_CULTURAL"/>
+		<!-- Per-age AI victory bias (optional). TRAIT_{AQ|EX|MO}_{MILITARY|CULTURE|SCIENCE|ECONOMIC}_VICTORY -->
+		<Row LeaderType="LEADER_LOU_TEMPLATE" TraitType="TRAIT_AQ_CULTURE_VICTORY"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_LOU_TEMPLATE_ABILITY" InternalOnly="true" Name="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_NAME" Description="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_DESCRIPTION"/>
+	</Traits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_LOU_TEMPLATE_ABILITY" ModifierId="LOU_TEMPLATE_ABILITY_MOD"/>
+	</TraitModifiers>
+	<StartBiasBiomes>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" BiomeType="BIOME_GRASSLAND" Score="15"/>
+	</StartBiasBiomes>
+	<TypeQuotes>
+		<Row Type="LEADER_LOU_TEMPLATE" Quote="LOC_MAIN_CHAR_SELECT_LEADER_LOU_TEMPLATE_ANY"/>
+	</TypeQuotes>
+</Database>

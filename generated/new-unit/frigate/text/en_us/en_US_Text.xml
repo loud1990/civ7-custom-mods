@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_FRIGATE_NAME"><Text>Unit: Frigate</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_FRIGATE_DESCRIPTION"><Text>Classic age-of-sail warship.</Text></Row>
+		<Row Tag="LOC_UNIT_FRIGATE_NAME"><Text>Frigate</Text></Row>
+		<Row Tag="LOC_UNIT_FRIGATE_DESCRIPTION"><Text>A floating broadside that rules the waves.</Text></Row>
+	</EnglishText>
+</Database>

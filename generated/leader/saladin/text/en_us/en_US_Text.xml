@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_SALADIN_NAME"><Text>Leader: Saladin</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_SALADIN_DESCRIPTION"><Text>The chivalrous sultan, a beloved Civ leader.</Text></Row>
+		<Row Tag="LOC_LEADER_SALADIN_NAME"><Text>Saladin</Text></Row>
+		<Row Tag="LOC_LEADER_SALADIN_DESCRIPTION"><Text>Wise in counsel, fearsome in war.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_SALADIN_ABILITY_NAME"><Text>Righteousness of the Faith</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_SALADIN_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_SALADIN_ANY"><Text>"I warn you against shedding blood, for blood never sleeps."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SALADIN_CIVILIZATION_PERSIA_TOOLTIP"><Text>[B]Saladin[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SALADIN_CIVILIZATION_ABBASID_TOOLTIP"><Text>[B]Saladin[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SALADIN_CIVILIZATION_MUGHAL_TOOLTIP"><Text>[B]Saladin[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

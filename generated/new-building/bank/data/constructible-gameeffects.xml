@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BUILDING_BANK_MOD" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_GOLD</Argument>
+		<Argument name="Amount">0</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_BANK_NAME</Argument>
+	</Modifier>
+</GameEffects>

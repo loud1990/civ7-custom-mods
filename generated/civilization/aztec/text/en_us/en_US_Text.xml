@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_AZTEC_NAME"><Text>Civilization: Aztec</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_AZTEC_DESCRIPTION"><Text>The empire of the Triple Alliance.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_AZTEC_NAME"><Text>Aztec</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_AZTEC_DESCRIPTION"><Text>Tenochtitlan rose from the lake, glittering with gold.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_AZTEC_ADJECTIVE"><Text>Aztec</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_AZTEC_NAME"><Text>Legend of the Five Suns</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_AZTEC_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_CULTURE] Culture in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

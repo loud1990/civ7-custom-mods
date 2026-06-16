@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_CIVIL_SERVICE_NAME"><Text>Civic: Civil Service</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_CIVIL_SERVICE_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_CIVIL_SERVICE_NAME"><Text>Civil Service</Text></Row>
+	</EnglishText>
+</Database>

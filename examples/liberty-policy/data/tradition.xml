@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Liberty": one of Civ V's iconic Social Policy trees, here reborn as a Civ VII Tradition
+     (policy card). Civ V Liberty pushed wide expansion and growth. PATTERN: confirm Traditions
+     columns against a shipped tradition; this tradition needs a civic node to unlock it (see notes). -->
+<Database>
+	<Types>
+		<Row Type="TRADITION_LIBERTY" Kind="KIND_TRADITION"/>
+	</Types>
+	<Traditions>
+		<Row TraditionType="TRADITION_LIBERTY"
+		     Name="LOC_TRADITION_LIBERTY_NAME"
+		     Description="LOC_TRADITION_LIBERTY_DESCRIPTION"/>
+	</Traditions>
+	<TraditionModifiers>
+		<Row TraditionType="TRADITION_LIBERTY" ModifierId="LIBERTY_GROWTH_MOD"/>
+	</TraditionModifiers>
+</Database>

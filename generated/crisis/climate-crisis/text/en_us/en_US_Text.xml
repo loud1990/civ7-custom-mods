@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_CLIMATE_CRISIS_NAME"><Text>Crisis: Climate Crisis</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_CLIMATE_CRISIS_DESCRIPTION"><Text>A modern environmental emergency.</Text></Row>
+		<Row Tag="LOC_CRISIS_CLIMATE_CRISIS_NAME"><Text>Climate Crisis</Text></Row>
+		<Row Tag="LOC_CRISIS_CLIMATE_CRISIS_DESCRIPTION"><Text>-1 [icon:YIELD_PRODUCTION] Production in all Settlements as the climate turns.</Text></Row>
+	</EnglishText>
+</Database>

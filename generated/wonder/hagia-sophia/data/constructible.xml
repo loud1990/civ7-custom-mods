@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_HAGIA_SOPHIA" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_HAGIA_SOPHIA" Name="LOC_BUILDING_HAGIA_SOPHIA_NAME" Description="LOC_BUILDING_HAGIA_SOPHIA_DESCRIPTION" ConstructibleClass="WONDER" Cost="400" Age="AGE_EXPLORATION" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_HAGIA_SOPHIA" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_HAGIA_SOPHIA" YieldType="YIELD_HAPPINESS" YieldChange="4"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_HAGIA_SOPHIA" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_HAGIA_SOPHIA" ModifierId="BUILDING_HAGIA_SOPHIA_MOD"/>
+	</ConstructibleModifiers>
+</Database>

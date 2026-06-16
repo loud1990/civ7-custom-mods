@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_BARBARIAN_INVASION_NAME"><Text>Crisis: Barbarian Invasion</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_BARBARIAN_INVASION_DESCRIPTION"><Text>A great migration of raiders.</Text></Row>
+		<Row Tag="LOC_CRISIS_BARBARIAN_INVASION_NAME"><Text>Barbarian Invasion</Text></Row>
+		<Row Tag="LOC_CRISIS_BARBARIAN_INVASION_DESCRIPTION"><Text>-1 [icon:YIELD_PRODUCTION] Production in all Settlements amid the raids.</Text></Row>
+	</EnglishText>
+</Database>

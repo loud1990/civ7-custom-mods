@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_HAMMURABI_NAME"><Text>Leader: Hammurabi</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_HAMMURABI_DESCRIPTION"><Text>The lawgiver of Babylon.</Text></Row>
+		<Row Tag="LOC_LEADER_HAMMURABI_NAME"><Text>Hammurabi</Text></Row>
+		<Row Tag="LOC_LEADER_HAMMURABI_DESCRIPTION"><Text>Carved justice into stone for all to see.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_NAME"><Text>Code of Laws</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_HAMMURABI_ANY"><Text>"To bring about the rule of righteousness in the land, I established law and justice."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_PERSIA_TOOLTIP"><Text>[B]Hammurabi[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_ABBASID_TOOLTIP"><Text>[B]Hammurabi[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_PRUSSIA_TOOLTIP"><Text>[B]Hammurabi[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="TRADITION_HONOR" Kind="KIND_TRADITION"/>
+	</Types>
+	<Traditions>
+		<Row TraditionType="TRADITION_HONOR" Name="LOC_TRADITION_HONOR_NAME" Description="LOC_TRADITION_HONOR_DESCRIPTION"/>
+	</Traditions>
+	<TraditionModifiers>
+		<Row TraditionType="TRADITION_HONOR" ModifierId="TRADITION_HONOR_MOD"/>
+	</TraditionModifiers>
+</Database>

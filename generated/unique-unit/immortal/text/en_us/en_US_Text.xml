@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_IMMORTAL_NAME"><Text>Unit: Immortal (Persia)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_IMMORTAL_DESCRIPTION"><Text>Persia's elite ten thousand.</Text></Row>
+		<Row Tag="LOC_UNIT_IMMORTAL_NAME"><Text>Immortal</Text></Row>
+		<Row Tag="LOC_UNIT_IMMORTAL_DESCRIPTION"><Text>The deathless guard of the King of Kings. Stronger than the Spearman it replaces.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_AKSUMITE_STELE" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" Name="LOC_BUILDING_AKSUMITE_STELE_NAME" Description="LOC_BUILDING_AKSUMITE_STELE_DESCRIPTION" ConstructibleClass="BUILDING" Cost="100" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" YieldType="YIELD_GOLD" YieldChange="3"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<Constructible_Replaces>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" ReplacesConstructibleType="BUILDING_MONUMENT"/>
+	</Constructible_Replaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_AKSUM" Type="BUILDING_AKSUMITE_STELE" Kind="KIND_CONSTRUCTIBLE"/>
+	</CivilizationItems>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_AKSUMITE_STELE" ModifierId="BUILDING_AKSUMITE_STELE_MOD"/>
+	</ConstructibleModifiers>
+</Database>

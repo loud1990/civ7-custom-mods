@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MONTEZUMA_NAME"><Text>Leader: Montezuma</Text></Row>
+		<Row Tag="LOC_MODULE_MONTEZUMA_DESCRIPTION"><Text>Adds Montezuma, the classic warmonger leader, with a Mesoamerican civ path (Maya / Inca / Mexico).</Text></Row>
+		<Row Tag="LOC_LEADER_MONTEZUMA_NAME"><Text>Montezuma</Text></Row>
+		<Row Tag="LOC_LEADER_MONTEZUMA_DESCRIPTION"><Text>Huey Tlatoani of the Aztecs. A relentless conqueror who turns war into the engine of his empire.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_NAME"><Text>Sacrificial Captives</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_DESCRIPTION">
+			<Text>[LIST][LI]+3 [icon:COMBAT_MELEE] Combat Strength for all units.[LI]+1 [icon:YIELD_CULTURE] Culture in all Settlements — the spoils of conquest.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_MONTEZUMA_ANY"><Text>"Why do you walk through the fields in gloves... disrespecting my crops? Strike the Earth!"</Text></Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_LEADER_MONTEZUMA_NAME"><Text>Tlatoani's Wrath</Text></Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_LEADER_MONTEZUMA_DESC"><Text>Respects strong military powers and despises the weak. Quick to declare war.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_MAYA_TOOLTIP"><Text>[B]Montezuma[/B] leads the Mesoamerican peoples of the Maya.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_INCA_TOOLTIP"><Text>[B]Montezuma[/B] carries his conquests into the Andes with the Inca.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_MEXICO_TOOLTIP"><Text>[B]Montezuma[/B]'s legacy endures in modern Mexico.</Text></Row>
+	</EnglishText>
+</Database>

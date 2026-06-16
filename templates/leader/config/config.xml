@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shell-scope rows that make the leader appear and pick civ paths. VERIFIED. -->
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" LeaderName="LOC_LEADER_LOU_TEMPLATE_NAME" LeaderDescription="LOC_LEADER_LOU_TEMPLATE_DESCRIPTION" LeaderIcon="LEADER_LOU_TEMPLATE"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" Type="TRAIT_LEADER_LOU_TEMPLATE_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_NAME" Description="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" TagType="TAG_TRAIT_CULTURAL"/>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" TagType="TAG_GENDER_UNKNOWN"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_LOU_TEMPLATE" Quote="LOC_MAIN_CHAR_SELECT_LEADER_LOU_TEMPLATE_ANY"/>
+	</LeaderQuotes>
+	<!-- Suggested civ path per age. Pick base civs (see schema ref §1). Higher Bias = stronger nudge. -->
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_GREECE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_GREECE_NAME" Description="LOC_CIVILIZATION_GREECE_DESCRIPTION" Icon="CIVILIZATION_GREECE"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_NORMAN" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_NORMAN_NAME" Description="LOC_CIVILIZATION_NORMAN_DESCRIPTION" Icon="CIVILIZATION_NORMAN"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_FRENCH_EMPIRE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_FRENCH_EMPIRE_NAME" Description="LOC_CIVILIZATION_FRENCH_EMPIRE_DESCRIPTION" Icon="CIVILIZATION_FRENCH_EMPIRE"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_GREECE" LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_GREECE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_NORMAN" LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_NORMAN_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_FRENCH_EMPIRE" LeaderDomain="StandardLeaders" LeaderType="LEADER_LOU_TEMPLATE" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_FRENCH_EMPIRE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

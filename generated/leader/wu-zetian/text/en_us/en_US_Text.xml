@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_WU_ZETIAN_NAME"><Text>Leader: Wu Zetian</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_WU_ZETIAN_DESCRIPTION"><Text>China's only reigning empress.</Text></Row>
+		<Row Tag="LOC_LEADER_WU_ZETIAN_NAME"><Text>Wu Zetian</Text></Row>
+		<Row Tag="LOC_LEADER_WU_ZETIAN_DESCRIPTION"><Text>Ruthless and brilliant, she bent an empire to her will.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_WU_ZETIAN_ABILITY_NAME"><Text>Art of War</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_WU_ZETIAN_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_WU_ZETIAN_ANY"><Text>"Rule with benevolence; punish with certainty."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_WU_ZETIAN_CIVILIZATION_HAN_TOOLTIP"><Text>[B]Wu Zetian[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_WU_ZETIAN_CIVILIZATION_MING_TOOLTIP"><Text>[B]Wu Zetian[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_WU_ZETIAN_CIVILIZATION_QING_TOOLTIP"><Text>[B]Wu Zetian[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

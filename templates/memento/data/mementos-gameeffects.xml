@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The effect this memento grants. The <String context="Preview"> drives the memento card preview. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="MEMENTO_LOU_TEMPLATE_MODIFIER" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_LOU_TEMPLATE_NAME</Argument>
+		<String context="Preview">LOC_MEMENTO_LOU_TEMPLATE_FUNCTIONAL_DESCRIPTION</String>
+	</Modifier>
+</GameEffects>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_NUBIA" CivilizationName="LOC_CIVILIZATION_NUBIA_NAME" CivilizationFullName="LOC_CIVILIZATION_NUBIA_NAME" CivilizationDescription="LOC_CIVILIZATION_NUBIA_DESCRIPTION" CivilizationIcon="CIVILIZATION_NUBIA" Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_NUBIA" TagType="TAG_CIV_MILITARISTIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_NUBIA" Type="TRAIT_CIVILIZATION_NUBIA" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_NUBIA_NAME" Description="LOC_TRAIT_CIVILIZATION_NUBIA_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

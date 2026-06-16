@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A civilization-unique unit that REPLACES a standard unit for one civ.
+     PATTERN: confirm the replacement table/columns against a shipped unique unit
+     (e.g. the Roman Legion replacing the base swordsman) before shipping. -->
+<Database>
+	<Types>
+		<Row Type="UNIT_LOU_UNIQUE" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_LOU_UNIQUE"
+		     Name="LOC_UNIT_LOU_UNIQUE_NAME"
+		     Description="LOC_UNIT_LOU_UNIQUE_DESCRIPTION"
+		     BaseMoves="2"
+		     BaseSightRange="2"
+		     Domain="DOMAIN_LAND"
+		     FormationClass="FORMATION_CLASS_LAND_COMBAT"
+		     CoreClass="CORE_CLASS_MILITARY"
+		     ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<!-- Stronger than the unit it replaces — that's the point. -->
+		<Row UnitType="UNIT_LOU_UNIQUE" Combat="32"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_LOU_UNIQUE" YieldType="YIELD_PRODUCTION" Cost="90"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_LOU_UNIQUE" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+	<!-- Make it civ X's version of UNIT_WARRIOR. UNCERTAIN exact table/column names —
+	     the two common shapes are shown; keep the one your shipped reference uses. -->
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_LOU_UNIQUE" ReplacesUnitType="UNIT_WARRIOR"/>
+	</UnitReplaces>
+	<!-- Bind to the owning civilization. -->
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_ROME" Type="UNIT_LOU_UNIQUE" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

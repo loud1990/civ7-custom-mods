@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Liberty rewarded expansion and growth. Here: +1 Food in all Settlements while slotted. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="LIBERTY_GROWTH_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_TRADITION_LIBERTY_NAME</Argument>
+	</Modifier>
+</GameEffects>

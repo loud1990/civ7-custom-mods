@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_APOSTLE_S_SCRIPTURE_NAME"><Text>Memento: Apostle's Scripture</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_APOSTLE_S_SCRIPTURE_DESCRIPTION"><Text>A nod to the Apostle of Civ VI's religious combat.</Text></Row>
+		<Row Tag="LOC_MEMENTO_APOSTLE_S_SCRIPTURE_NAME"><Text>Apostle's Scripture</Text></Row>
+		<Row Tag="LOC_MEMENTO_APOSTLE_S_SCRIPTURE_DESCRIPTION"><Text>Illuminated and well-thumbed.</Text></Row>
+		<Row Tag="LOC_MEMENTO_APOSTLE_S_SCRIPTURE_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_HAPPINESS] Happiness in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_APOSTLE_S_SCRIPTURE_UNLOCK_TITLE"><Text>Apostle's Scripture</Text></Row>
+	</EnglishText>
+</Database>

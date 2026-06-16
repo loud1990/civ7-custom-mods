@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_REBELLION_NAME"><Text>Crisis: Rebellion</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_REBELLION_DESCRIPTION"><Text>The people rise up.</Text></Row>
+		<Row Tag="LOC_CRISIS_REBELLION_NAME"><Text>Rebellion</Text></Row>
+		<Row Tag="LOC_CRISIS_REBELLION_DESCRIPTION"><Text>-2 [icon:YIELD_HAPPINESS] Happiness in all Settlements during the uprising.</Text></Row>
+	</EnglishText>
+</Database>

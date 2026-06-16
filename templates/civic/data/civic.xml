@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A new civic = a node on the Antiquity CULTURE progression tree. Same machinery as a tech,
+     but on a culture tree, and it commonly unlocks a Tradition (policy card).
+     PATTERN/UNCERTAIN: same caveats as the tech template. -->
+<Database>
+	<Types>
+		<Row Type="NODE_CIVIC_LOU_TEMPLATE" Kind="KIND_TREE_NODE"/>
+	</Types>
+	<ProgressionTreeNodes>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_LOU_TEMPLATE"
+		     ProgressionTree="TREE_CULTURE_ANTIQUITY"
+		     Name="LOC_NODE_CIVIC_LOU_TEMPLATE_NAME"
+		     Cost="80"/>
+	</ProgressionTreeNodes>
+	<!-- Civics typically unlock a Tradition (policy). See the policy-tradition template. -->
+	<ProgressionTreeNodeUnlocks>
+		<Row ProgressionTreeNodeType="NODE_CIVIC_LOU_TEMPLATE" TargetType="TRADITION_LOU_TEMPLATE" TargetKind="KIND_TRADITION"/>
+	</ProgressionTreeNodeUnlocks>
+	<ProgressionTreePrereqs>
+		<Row Node="NODE_CIVIC_LOU_TEMPLATE" PrereqNode="NODE_CIVIC_MYSTICISM"/>
+	</ProgressionTreePrereqs>
+</Database>

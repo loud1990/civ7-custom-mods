@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_PHILOSOPHY_NAME"><Text>Civic: Philosophy</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_PHILOSOPHY_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_PHILOSOPHY_NAME"><Text>Philosophy</Text></Row>
+	</EnglishText>
+</Database>

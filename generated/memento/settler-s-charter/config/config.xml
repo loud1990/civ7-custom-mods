@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Mementos>
+		<Row Type="MEMENTO_SETTLER_S_CHARTER" Name="LOC_MEMENTO_SETTLER_S_CHARTER_NAME" Description="LOC_MEMENTO_SETTLER_S_CHARTER_DESCRIPTION" FunctionalDescription="LOC_MEMENTO_SETTLER_S_CHARTER_FUNCTIONAL_DESCRIPTION" UnlockTitle="LOC_MEMENTO_SETTLER_S_CHARTER_UNLOCK_TITLE"/>
+	</Mementos>
+</Database>

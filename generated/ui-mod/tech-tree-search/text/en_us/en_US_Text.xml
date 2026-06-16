@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_TECH_TREE_SEARCH_NAME"><Text>UI: Tech Tree Search</Text></Row>
+		<Row Tag="LOC_MODULE_UI_TECH_TREE_SEARCH_DESCRIPTION"><Text>Search box for the tech and culture trees.</Text></Row>
+		<Row Tag="LOC_LOU_UI_TECH_TREE_SEARCH_LABEL"><Text>Tech Tree Search</Text></Row>
+	</EnglishText>
+</Database>

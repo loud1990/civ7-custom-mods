@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_COMBAT_PREVIEW_PLUS_NAME"><Text>UI: Combat Preview Plus</Text></Row>
+		<Row Tag="LOC_MODULE_UI_COMBAT_PREVIEW_PLUS_DESCRIPTION"><Text>Detailed combat odds before you attack.</Text></Row>
+		<Row Tag="LOC_LOU_UI_COMBAT_PREVIEW_PLUS_LABEL"><Text>Combat Preview Plus</Text></Row>
+	</EnglishText>
+</Database>

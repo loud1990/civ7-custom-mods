@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_AKSUMITE_STELE_NAME"><Text>Building: Aksumite Stele</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_AKSUMITE_STELE_DESCRIPTION"><Text>Aksum's towering carved obelisk.</Text></Row>
+		<Row Tag="LOC_BUILDING_AKSUMITE_STELE_NAME"><Text>Aksumite Stele</Text></Row>
+		<Row Tag="LOC_BUILDING_AKSUMITE_STELE_DESCRIPTION"><Text>Unique building (Aksum). Replaces the Monument. +3 [icon:YIELD_GOLD] Gold.</Text></Row>
+	</EnglishText>
+</Database>

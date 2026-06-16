@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_AUTOCRACY_NAME"><Text>Policy: Autocracy</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_AUTOCRACY_DESCRIPTION"><Text>Civ V ideology.</Text></Row>
+		<Row Tag="LOC_TRADITION_AUTOCRACY_NAME"><Text>Autocracy</Text></Row>
+		<Row Tag="LOC_TRADITION_AUTOCRACY_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production toward units while slotted.</Text></Row>
+	</EnglishText>
+</Database>

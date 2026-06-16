@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_SPY_S_CIPHER_NAME"><Text>Memento: Spy's Cipher</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_SPY_S_CIPHER_DESCRIPTION"><Text>A nod to Espionage and the Spy.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SPY_S_CIPHER_NAME"><Text>Spy's Cipher</Text></Row>
+		<Row Tag="LOC_MEMENTO_SPY_S_CIPHER_DESCRIPTION"><Text>A code only one mind could read.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SPY_S_CIPHER_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_DIPLOMACY] Influence per turn.</Text></Row>
+		<Row Tag="LOC_MEMENTO_SPY_S_CIPHER_UNLOCK_TITLE"><Text>Spy's Cipher</Text></Row>
+	</EnglishText>
+</Database>

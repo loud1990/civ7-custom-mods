@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="MEMENTO_GREAT_GENERAL_S_BANNER" Kind="KIND_MEMENTOS"/>
+	</Types>
+	<Mementos>
+		<Row MementoType="MEMENTO_GREAT_GENERAL_S_BANNER" Name="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_NAME" Tag="Military" Region="Unrestricted" Tier="1" Description="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_DESCRIPTION" FunctionalDescription="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_FUNCTIONAL_DESCRIPTION"/>
+	</Mementos>
+	<MementoModifiers>
+		<Row MementoType="MEMENTO_GREAT_GENERAL_S_BANNER" ModifierId="MEMENTO_GREAT_GENERAL_S_BANNER_MODIFIER"/>
+	</MementoModifiers>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_TERRACOTTA_ARMY_NAME"><Text>Wonder: Terracotta Army</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_TERRACOTTA_ARMY_DESCRIPTION"><Text>Qin's buried legions, a beloved Civ V/VI wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_TERRACOTTA_ARMY_NAME"><Text>Terracotta Army</Text></Row>
+		<Row Tag="LOC_BUILDING_TERRACOTTA_ARMY_DESCRIPTION"><Text>+5 [icon:YIELD_PRODUCTION] Production here. +1 [icon:YIELD_PRODUCTION] Production in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

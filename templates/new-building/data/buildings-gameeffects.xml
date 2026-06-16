@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Optional conditional bonus beyond the flat Constructible_YieldChanges.
+     This example: +1 Culture in the city that owns this building. Delete the file (and the
+     ConstructibleModifiers row) if the flat yields are all you need. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BUILDING_LOU_TEMPLATE_MODIFIER" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_LOU_TEMPLATE_NAME</Argument>
+	</Modifier>
+</GameEffects>

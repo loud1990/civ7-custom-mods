@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_PHOENICIA" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_PHOENICIA" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" Name="LOC_CIVILIZATION_PHOENICIA_NAME" Description="LOC_CIVILIZATION_PHOENICIA_DESCRIPTION" Adjective="LOC_CIVILIZATION_PHOENICIA_ADJECTIVE" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_PHOENICIA" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_PHOENICIA_NAME" Description="LOC_TRAIT_CIVILIZATION_PHOENICIA_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" TraitType="TRAIT_CIVILIZATION_PHOENICIA"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_PHOENICIA" ModifierId="CIVILIZATION_PHOENICIA_ABILITY_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" TagType="TAG_CIV_ANTIQUITY"/>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" TagType="TAG_CIV_ECONOMIC"/>
+	</Civilization_Tags>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" TerrainType="TERRAIN_COAST" Score="20"/>
+	</StartBiasTerrains>
+</Database>

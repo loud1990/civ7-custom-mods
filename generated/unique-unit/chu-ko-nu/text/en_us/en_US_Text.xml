@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_CHU_KO_NU_NAME"><Text>Unit: Chu-Ko-Nu (Han)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_CHU_KO_NU_DESCRIPTION"><Text>Han's repeating crossbow.</Text></Row>
+		<Row Tag="LOC_UNIT_CHU_KO_NU_NAME"><Text>Chu-Ko-Nu</Text></Row>
+		<Row Tag="LOC_UNIT_CHU_KO_NU_DESCRIPTION"><Text>Looses bolts faster than any archer can draw.</Text></Row>
+	</EnglishText>
+</Database>

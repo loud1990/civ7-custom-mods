@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" CivilizationName="LOC_CIVILIZATION_PHOENICIA_NAME" CivilizationFullName="LOC_CIVILIZATION_PHOENICIA_NAME" CivilizationDescription="LOC_CIVILIZATION_PHOENICIA_DESCRIPTION" CivilizationIcon="CIVILIZATION_PHOENICIA" Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_PHOENICIA" TagType="TAG_CIV_ECONOMIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_PHOENICIA" Type="TRAIT_CIVILIZATION_PHOENICIA" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_PHOENICIA_NAME" Description="LOC_TRAIT_CIVILIZATION_PHOENICIA_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

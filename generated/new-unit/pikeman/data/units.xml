@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_PIKEMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_PIKEMAN" Name="LOC_UNIT_PIKEMAN_NAME" Description="LOC_UNIT_PIKEMAN_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_PIKEMAN" Combat="35"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_PIKEMAN" YieldType="YIELD_PRODUCTION" Cost="100"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_PIKEMAN" Tag="UNIT_CLASS_ANTI_CAVALRY"/>
+	</TypeTags>
+</Database>

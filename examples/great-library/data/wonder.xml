@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Great Library. A staple science wonder in Civ IV/V/VI, not in Civ VII's base wonder list.
+     PATTERN: confirm wonder columns against a shipped wonder. -->
+<Database>
+	<Types>
+		<Row Type="BUILDING_GREAT_LIBRARY" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_GREAT_LIBRARY"
+		     Name="LOC_BUILDING_GREAT_LIBRARY_NAME"
+		     Description="LOC_BUILDING_GREAT_LIBRARY_DESCRIPTION"
+		     ConstructibleClass="WONDER"
+		     Cost="400"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_GREAT_LIBRARY" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_GREAT_LIBRARY" YieldType="YIELD_SCIENCE" YieldChange="4"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_GREAT_LIBRARY" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_GREAT_LIBRARY" ModifierId="GREAT_LIBRARY_SCIENCE_MOD"/>
+	</ConstructibleModifiers>
+</Database>

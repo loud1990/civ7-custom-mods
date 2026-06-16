@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_AQUEDUCT" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_AQUEDUCT" Name="LOC_BUILDING_AQUEDUCT_NAME" Description="LOC_BUILDING_AQUEDUCT_DESCRIPTION" ConstructibleClass="BUILDING" Cost="90" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_AQUEDUCT" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_AQUEDUCT" YieldType="YIELD_FOOD" YieldChange="2"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_AQUEDUCT" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_AQUEDUCT" ModifierId="BUILDING_AQUEDUCT_MOD"/>
+	</ConstructibleModifiers>
+</Database>

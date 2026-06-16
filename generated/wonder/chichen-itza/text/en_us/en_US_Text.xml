@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_CHICHEN_ITZA_NAME"><Text>Wonder: Chichen Itza</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_CHICHEN_ITZA_DESCRIPTION"><Text>The Mayan pyramid-temple, a classic wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_CHICHEN_ITZA_NAME"><Text>Chichen Itza</Text></Row>
+		<Row Tag="LOC_BUILDING_CHICHEN_ITZA_DESCRIPTION"><Text>+5 [icon:YIELD_CULTURE] Culture here. +1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

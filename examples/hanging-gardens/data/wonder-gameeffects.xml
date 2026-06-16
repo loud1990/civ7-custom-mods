@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signature effect: the Hanging Gardens have always boosted growth/food across the empire.
+     Here: +1 Food in every Settlement (on top of the +4 Food at the wonder itself). -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="HANGING_GARDENS_GROWTH_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" permanent="true">
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_HANGING_GARDENS_NAME</Argument>
+	</Modifier>
+</GameEffects>

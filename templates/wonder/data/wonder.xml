@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A World Wonder. PATTERN: confirm wonder-specific columns against a shipped wonder
+     (e.g. BUILDING_PYRAMIDS) in Base/modules/age-antiquity/data/. -->
+<Database>
+	<Types>
+		<Row Type="BUILDING_LOU_WONDER" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_LOU_WONDER"
+		     Name="LOC_BUILDING_LOU_WONDER_NAME"
+		     Description="LOC_BUILDING_LOU_WONDER_DESCRIPTION"
+		     ConstructibleClass="WONDER"
+		     Cost="400"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<!-- Wonders are globally unique. PATTERN: a global-uniqueness flag column may be required;
+		     mirror a shipped wonder's Buildings row. -->
+		<Row ConstructibleType="BUILDING_LOU_WONDER" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<!-- Wonders usually carry their effect via a modifier (below) plus optional flat yields here. -->
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_LOU_WONDER" YieldType="YIELD_CULTURE" YieldChange="3"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_LOU_WONDER" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_LOU_WONDER" ModifierId="BUILDING_LOU_WONDER_MODIFIER"/>
+	</ConstructibleModifiers>
+</Database>

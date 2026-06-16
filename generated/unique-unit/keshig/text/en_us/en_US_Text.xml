@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_KESHIG_NAME"><Text>Unit: Keshig (Mongolia)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_KESHIG_DESCRIPTION"><Text>Mongolia's mounted archers.</Text></Row>
+		<Row Tag="LOC_UNIT_KESHIG_NAME"><Text>Keshig</Text></Row>
+		<Row Tag="LOC_UNIT_KESHIG_DESCRIPTION"><Text>Fires a storm of arrows at full gallop.</Text></Row>
+	</EnglishText>
+</Database>

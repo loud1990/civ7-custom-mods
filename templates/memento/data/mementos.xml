@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Game-scope memento definition. VERIFIED pattern (Cromwell/Gilgamesh community mod). -->
+<Database>
+	<Types>
+		<Row Type="MEMENTO_LOU_TEMPLATE" Kind="KIND_MEMENTOS"/>
+	</Types>
+	<Mementos>
+		<!-- Tag: Cultural | Military | Economic | Scientific | Diplomatic | Expansionist (display category).
+		     Region="Unrestricted" = usable by any leader. Tier 1 = common. -->
+		<Row MementoType="MEMENTO_LOU_TEMPLATE"
+		     Name="LOC_MEMENTO_LOU_TEMPLATE_NAME"
+		     Tag="Cultural"
+		     Region="Unrestricted"
+		     Tier="1"
+		     Description="LOC_MEMENTO_LOU_TEMPLATE_DESCRIPTION"
+		     FunctionalDescription="LOC_MEMENTO_LOU_TEMPLATE_FUNCTIONAL_DESCRIPTION"/>
+	</Mementos>
+	<MementoModifiers>
+		<Row MementoType="MEMENTO_LOU_TEMPLATE" ModifierId="MEMENTO_LOU_TEMPLATE_MODIFIER"/>
+	</MementoModifiers>
+</Database>

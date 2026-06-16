@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-ui-combat-preview-plus" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_UI_COMBAT_PREVIEW_PLUS_NAME</Name>
+		<Description>LOC_MODULE_UI_COMBAT_PREVIEW_PLUS_DESCRIPTION</Description>
+		<Authors>Lou DiLuzio</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet></AlwaysMet>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-ui-combat-preview-plus-game" scope="game" criteria="always">
+			<Actions>
+				<UIScripts>
+					<Item>ui/lou-ui-combat-preview-plus.js</Item>
+				</UIScripts>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

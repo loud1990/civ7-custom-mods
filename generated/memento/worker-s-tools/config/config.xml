@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Mementos>
+		<Row Type="MEMENTO_WORKER_S_TOOLS" Name="LOC_MEMENTO_WORKER_S_TOOLS_NAME" Description="LOC_MEMENTO_WORKER_S_TOOLS_DESCRIPTION" FunctionalDescription="LOC_MEMENTO_WORKER_S_TOOLS_FUNCTIONAL_DESCRIPTION" UnlockTitle="LOC_MEMENTO_WORKER_S_TOOLS_UNLOCK_TITLE"/>
+	</Mementos>
+</Database>

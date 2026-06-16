@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_GANDHI" LeaderName="LOC_LEADER_GANDHI_NAME" LeaderDescription="LOC_LEADER_GANDHI_DESCRIPTION" LeaderIcon="LEADER_GANDHI"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_GANDHI" Type="TRAIT_LEADER_GANDHI_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_GANDHI_ABILITY_NAME" Description="LOC_TRAIT_LEADER_GANDHI_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_GANDHI" TagType="TAG_TRAIT_CULTURAL"/>
+		<Row LeaderType="LEADER_GANDHI" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_GANDHI" Quote="LOC_MAIN_CHAR_SELECT_LEADER_GANDHI_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_MAURYA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_MAURYA_NAME" Description="LOC_CIVILIZATION_MAURYA_DESCRIPTION" Icon="CIVILIZATION_MAURYA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_CHOLA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_CHOLA_NAME" Description="LOC_CIVILIZATION_CHOLA_DESCRIPTION" Icon="CIVILIZATION_CHOLA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_MUGHAL" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_MUGHAL_NAME" Description="LOC_CIVILIZATION_MUGHAL_DESCRIPTION" Icon="CIVILIZATION_MUGHAL"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MAURYA" LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_MAURYA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_CHOLA" LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_CHOLA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_MUGHAL" LeaderDomain="StandardLeaders" LeaderType="LEADER_GANDHI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_MUGHAL_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

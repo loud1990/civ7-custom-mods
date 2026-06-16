@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_SCIENTIST_S_NOTES_NAME"><Text>Memento: Great Scientist's Notes</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_SCIENTIST_S_NOTES_DESCRIPTION"><Text>A nod to the Great Scientist of past Civ games.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_NAME"><Text>Great Scientist's Notes</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_DESCRIPTION"><Text>Annotated treatises in a careful hand.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_SCIENCE] Science in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_SCIENTIST_S_NOTES_UNLOCK_TITLE"><Text>Great Scientist's Notes</Text></Row>
+	</EnglishText>
+</Database>

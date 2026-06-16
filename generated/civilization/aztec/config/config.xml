@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_AZTEC" CivilizationName="LOC_CIVILIZATION_AZTEC_NAME" CivilizationFullName="LOC_CIVILIZATION_AZTEC_NAME" CivilizationDescription="LOC_CIVILIZATION_AZTEC_DESCRIPTION" CivilizationIcon="CIVILIZATION_AZTEC" Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_AZTEC" TagType="TAG_CIV_MILITARISTIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_AZTEC" Type="TRAIT_CIVILIZATION_AZTEC" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_AZTEC_NAME" Description="LOC_TRAIT_CIVILIZATION_AZTEC_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

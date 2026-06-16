@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_TECH_TEMPLATE_NAME"><Text>Tech Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_TECH_TEMPLATE_DESCRIPTION"><Text>Adds a custom Antiquity technology.</Text></Row>
+		<Row Tag="LOC_NODE_TECH_LOU_TEMPLATE_NAME"><Text>Template Engineering</Text></Row>
+	</EnglishText>
+</Database>

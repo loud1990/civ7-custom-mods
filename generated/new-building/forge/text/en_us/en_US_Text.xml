@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_FORGE_NAME"><Text>Building: Forge</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_FORGE_DESCRIPTION"><Text>Classic production building.</Text></Row>
+		<Row Tag="LOC_BUILDING_FORGE_NAME"><Text>Forge</Text></Row>
+		<Row Tag="LOC_BUILDING_FORGE_DESCRIPTION"><Text>+2 [icon:YIELD_PRODUCTION] Production toward units.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_TRADITION_NAME"><Text>Policy: Tradition</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_TRADITION_DESCRIPTION"><Text>Civ V capital-focused policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_TRADITION_NAME"><Text>Tradition</Text></Row>
+		<Row Tag="LOC_TRADITION_TRADITION_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

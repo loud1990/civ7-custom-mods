@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_CYRUS" LeaderName="LOC_LEADER_CYRUS_NAME" LeaderDescription="LOC_LEADER_CYRUS_DESCRIPTION" LeaderIcon="LEADER_CYRUS"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_CYRUS" Type="TRAIT_LEADER_CYRUS_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_CYRUS_ABILITY_NAME" Description="LOC_TRAIT_LEADER_CYRUS_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_CYRUS" TagType="TAG_TRAIT_EXPANSIONIST"/>
+		<Row LeaderType="LEADER_CYRUS" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_CYRUS" Quote="LOC_MAIN_CHAR_SELECT_LEADER_CYRUS_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_PERSIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_PERSIA_NAME" Description="LOC_CIVILIZATION_PERSIA_DESCRIPTION" Icon="CIVILIZATION_PERSIA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_MONGOLIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_MONGOLIA_NAME" Description="LOC_CIVILIZATION_MONGOLIA_DESCRIPTION" Icon="CIVILIZATION_MONGOLIA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_RUSSIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_RUSSIA_NAME" Description="LOC_CIVILIZATION_RUSSIA_DESCRIPTION" Icon="CIVILIZATION_RUSSIA"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_PERSIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_PERSIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_MONGOLIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_MONGOLIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_RUSSIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_CYRUS" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_RUSSIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

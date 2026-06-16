@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="LEADER_CYRUS" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_CYRUS_ABILITY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_CYRUS" Name="LOC_LEADER_CYRUS_NAME" IsMajorLeader="true" AITargetCityPercentage="75" InheritFrom="LEADER_DEFAULT"/>
+	</Leaders>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_CYRUS" TraitType="TRAIT_LEADER_CYRUS_ABILITY"/>
+		<Row LeaderType="LEADER_CYRUS" TraitType="TRAIT_LEADER_ATTRIBUTE_EXPANSIONIST"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_CYRUS_ABILITY" InternalOnly="true" Name="LOC_TRAIT_LEADER_CYRUS_ABILITY_NAME" Description="LOC_TRAIT_LEADER_CYRUS_ABILITY_DESCRIPTION"/>
+	</Traits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_CYRUS_ABILITY" ModifierId="LEADER_CYRUS_ABILITY_MOD"/>
+	</TraitModifiers>
+	<TypeQuotes>
+		<Row Type="LEADER_CYRUS" Quote="LOC_MAIN_CHAR_SELECT_LEADER_CYRUS_ANY"/>
+	</TypeQuotes>
+</Database>

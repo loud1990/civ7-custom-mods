@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_ECONOMIC_COLLAPSE_NAME"><Text>Crisis: Economic Collapse</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_ECONOMIC_COLLAPSE_DESCRIPTION"><Text>Markets crash and coffers empty.</Text></Row>
+		<Row Tag="LOC_CRISIS_ECONOMIC_COLLAPSE_NAME"><Text>Economic Collapse</Text></Row>
+		<Row Tag="LOC_CRISIS_ECONOMIC_COLLAPSE_DESCRIPTION"><Text>-2 [icon:YIELD_GOLD] Gold in all Settlements during the depression.</Text></Row>
+	</EnglishText>
+</Database>

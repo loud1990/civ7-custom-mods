@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_WINDMILL_NAME"><Text>Building: Windmill</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_WINDMILL_DESCRIPTION"><Text>Classic flatland production building.</Text></Row>
+		<Row Tag="LOC_BUILDING_WINDMILL_NAME"><Text>Windmill</Text></Row>
+		<Row Tag="LOC_BUILDING_WINDMILL_DESCRIPTION"><Text>+2 [icon:YIELD_PRODUCTION] Production.</Text></Row>
+	</EnglishText>
+</Database>

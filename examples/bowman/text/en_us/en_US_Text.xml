@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BOWMAN_NAME"><Text>Unique Unit: Bowman (Babylon)</Text></Row>
+		<Row Tag="LOC_MODULE_BOWMAN_DESCRIPTION"><Text>Adds Babylon's classic Bowman, a stronger early ranged unit that replaces the Archer. Requires the Babylon civilization mod.</Text></Row>
+		<Row Tag="LOC_UNIT_BOWMAN_NAME"><Text>Bowman</Text></Row>
+		<Row Tag="LOC_UNIT_BOWMAN_DESCRIPTION"><Text>Babylonian unique unit. Replaces the Archer. Higher [icon:COMBAT_RANGED] Ranged Strength and sturdier in melee — the disciplined archers of the walls of Babylon.</Text></Row>
+	</EnglishText>
+</Database>

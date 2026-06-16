@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_GREEK_LYCEUM_NAME"><Text>Building: Greek Lyceum</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_GREEK_LYCEUM_DESCRIPTION"><Text>Greece's unique school of learning.</Text></Row>
+		<Row Tag="LOC_BUILDING_GREEK_LYCEUM_NAME"><Text>Greek Lyceum</Text></Row>
+		<Row Tag="LOC_BUILDING_GREEK_LYCEUM_DESCRIPTION"><Text>Unique building (Greece). Replaces the Library. +4 [icon:YIELD_SCIENCE] Science.</Text></Row>
+	</EnglishText>
+</Database>

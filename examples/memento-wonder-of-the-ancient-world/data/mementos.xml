@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Great Engineer's Tools": a memento that evokes the beloved Great Engineer from Civ IV/V/VI
+     (used to rush Wonders). Civ VII folds Great People into other systems, so this is a nostalgic
+     callback delivered through the (Civ VII-native) memento system. VERIFIED memento pattern. -->
+<Database>
+	<Types>
+		<Row Type="MEMENTO_GREAT_ENGINEER" Kind="KIND_MEMENTOS"/>
+	</Types>
+	<Mementos>
+		<Row MementoType="MEMENTO_GREAT_ENGINEER"
+		     Name="LOC_MEMENTO_GREAT_ENGINEER_NAME"
+		     Tag="Economic"
+		     Region="Unrestricted"
+		     Tier="1"
+		     Description="LOC_MEMENTO_GREAT_ENGINEER_DESCRIPTION"
+		     FunctionalDescription="LOC_MEMENTO_GREAT_ENGINEER_FUNCTIONAL_DESCRIPTION"/>
+	</Mementos>
+	<MementoModifiers>
+		<Row MementoType="MEMENTO_GREAT_ENGINEER" ModifierId="MEMENTO_GREAT_ENGINEER_MODIFIER"/>
+	</MementoModifiers>
+</Database>

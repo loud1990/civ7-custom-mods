@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_GREAT_PERSON_TRACKER_NAME"><Text>UI: Great Person Tracker</Text></Row>
+		<Row Tag="LOC_MODULE_UI_GREAT_PERSON_TRACKER_DESCRIPTION"><Text>Panel tracking Great Person progress.</Text></Row>
+		<Row Tag="LOC_LOU_UI_GREAT_PERSON_TRACKER_LABEL"><Text>Great Person Tracker</Text></Row>
+	</EnglishText>
+</Database>

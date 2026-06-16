@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_CANNON" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_CANNON" Name="LOC_UNIT_CANNON_NAME" Description="LOC_UNIT_CANNON_DESCRIPTION" BaseMoves="1" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_CANNON" Combat="30" Bombard="55" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_CANNON" YieldType="YIELD_PRODUCTION" Cost="200"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_CANNON" Tag="UNIT_CLASS_SIEGE"/>
+	</TypeTags>
+</Database>

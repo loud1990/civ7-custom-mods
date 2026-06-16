@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_MILITARY_TRADITION_NAME"><Text>Civic: Military Tradition</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_MILITARY_TRADITION_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_MILITARY_TRADITION_NAME"><Text>Military Tradition</Text></Row>
+	</EnglishText>
+</Database>

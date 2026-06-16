@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_MINIMAP_PLUS_NAME"><Text>UI: Minimap Plus</Text></Row>
+		<Row Tag="LOC_MODULE_UI_MINIMAP_PLUS_DESCRIPTION"><Text>Extra minimap toggles and overlays.</Text></Row>
+		<Row Tag="LOC_LOU_UI_MINIMAP_PLUS_LABEL"><Text>Minimap Plus</Text></Row>
+	</EnglishText>
+</Database>

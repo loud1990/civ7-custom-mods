@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Sacrificial Captives": Montezuma's classic warmonger identity — wage war, reap rewards.
+     Civ V/VI granted Culture (or healing) on kills; the verified-effect substitution here is a
+     combat-strength bonus plus empire-wide Culture. Plus an aggressive agenda. -->
+<GameEffects xmlns="GameEffects">
+	<!-- Stronger army. -->
+	<Modifier id="MONTEZUMA_COMBAT_MOD" collection="COLLECTION_PLAYER_UNITS" effect="EFFECT_ADJUST_UNIT_BASE_COMBAT_STRENGTH">
+		<Argument name="Amount">3</Argument>
+		<Argument name="Tooltip">LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_NAME</Argument>
+	</Modifier>
+	<!-- Spoils of conquest, expressed as empire-wide Culture (stand-in for "Culture from kills"). -->
+	<Modifier id="MONTEZUMA_CULTURE_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_NAME</Argument>
+	</Modifier>
+	<!-- Aggressive diplomacy agenda. VERIFIED working pattern (Cromwell). -->
+	<Modifier id="MONTEZUMA_AGENDA_MOD" collection="COLLECTION_OWNER" effect="EFFECT_DIPLOMACY_AGENDA_ON_DISPERSE_IP">
+		<String context="Name">LOC_DIPLOMACY_AGENDA_LEADER_MONTEZUMA_NAME</String>
+		<Argument name="ModName">LOC_DIPLOMACY_AGENDA_LEADER_MONTEZUMA_NAME</Argument>
+		<Argument name="Tooltip">LOC_DIPLOMACY_AGENDA_LEADER_MONTEZUMA_DESC</Argument>
+		<Argument name="WeightType">DIPLOMACY_AGENDA_COMPARE_YIELD_TYPE</Argument>
+		<Argument name="FirstMeetDelay">20</Argument>
+		<Argument name="UpdateFreq">10</Argument>
+		<Argument name="AwardTo1">DIPLOMACY_AGENDA_AWARD_LOWEST</Argument>
+		<Argument name="AwardAmtType1">DIPLOMACY_AGENDA_NEG_AMT_MEDIUM</Argument>
+		<Argument name="Arg1">YIELD_PRODUCTION</Argument>
+		<Argument name="AwardTo2">DIPLOMACY_AGENDA_AWARD_HIGHEST</Argument>
+		<Argument name="AwardAmtType2">DIPLOMACY_AGENDA_NEG_AMT_MEDIUM</Argument>
+		<Argument name="NotifyMessage">LOC_NOTIFICATION_DIPLOMATIC_AGENDA_DEFAULT_MESSAGE</Argument>
+		<Argument name="NotifySummary">LOC_NOTIFICATION_DIPLOMATIC_AGENDA_DEFAULT_SUMMARY</Argument>
+	</Modifier>
+</GameEffects>

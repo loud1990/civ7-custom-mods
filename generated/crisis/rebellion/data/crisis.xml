@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UNCERTAIN: crisis schema is a structural guess. Confirm against shipped age-modern
+     data before use (see templates/crisis/README.md). -->
+<Database>
+	<Types>
+		<Row Type="CRISIS_REBELLION" Kind="KIND_CRISIS"/>
+	</Types>
+	<Crises>
+		<Row CrisisType="CRISIS_REBELLION" Name="LOC_CRISIS_REBELLION_NAME" Description="LOC_CRISIS_REBELLION_DESCRIPTION" Age="AGE_MODERN"/>
+	</Crises>
+	<CrisisModifiers>
+		<Row CrisisType="CRISIS_REBELLION" ModifierId="CRISIS_REBELLION_MOD"/>
+	</CrisisModifiers>
+</Database>

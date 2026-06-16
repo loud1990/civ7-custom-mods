@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Babylon: the iconic science civilization from Civ IV/V/VI, not in Civ VII's base roster.
+     Antiquity-age civ with a science-focused unique ability. PATTERN — civilizations touch many
+     tables; copy a shipped Antiquity civ and diff. Several columns/tables are UNCERTAIN. -->
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_BABYLON" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_BABYLON" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_BABYLON"
+		     Name="LOC_CIVILIZATION_BABYLON_NAME"
+		     Description="LOC_CIVILIZATION_BABYLON_DESCRIPTION"
+		     Adjective="LOC_CIVILIZATION_BABYLON_ADJECTIVE"
+		     StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV"
+		     RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_BABYLON" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_BABYLON_NAME" Description="LOC_TRAIT_CIVILIZATION_BABYLON_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_BABYLON" TraitType="TRAIT_CIVILIZATION_BABYLON"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_BABYLON" ModifierId="BABYLON_SCIENCE_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_BABYLON" TagType="TAG_CIV_ANTIQUITY"/>
+		<Row CivilizationType="CIVILIZATION_BABYLON" TagType="TAG_CIV_SCIENTIFIC"/>
+	</Civilization_Tags>
+	<!-- Babylon unlocks its classic Bowman unique unit (shipped as a separate example mod that
+	     defines UNIT_BOWMAN; install both together, or merge them). -->
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_BABYLON" Type="UNIT_BOWMAN" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_BABYLON" TerrainType="TERRAIN_GRASS" Score="15"/>
+	</StartBiasTerrains>
+	<StartBiasRivers>
+		<Row CivilizationType="CIVILIZATION_BABYLON" Score="25"/>
+	</StartBiasRivers>
+</Database>

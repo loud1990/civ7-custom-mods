@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_RELIGIOUS_SCHISM_NAME"><Text>Crisis: Religious Schism</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_RELIGIOUS_SCHISM_DESCRIPTION"><Text>The faith fractures.</Text></Row>
+		<Row Tag="LOC_CRISIS_RELIGIOUS_SCHISM_NAME"><Text>Religious Schism</Text></Row>
+		<Row Tag="LOC_CRISIS_RELIGIOUS_SCHISM_DESCRIPTION"><Text>-1 [icon:YIELD_HAPPINESS] Happiness in all Settlements amid the schism.</Text></Row>
+	</EnglishText>
+</Database>

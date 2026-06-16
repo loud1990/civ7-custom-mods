@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-civilization-template" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_LOU_CIVILIZATION_TEMPLATE_NAME</Name>
+		<Description>LOC_MODULE_LOU_CIVILIZATION_TEMPLATE_DESCRIPTION</Description>
+		<Authors>Your Name</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<!-- A civilization belongs to one age. This template is an Antiquity civ. -->
+		<Criteria id="antiquity-age">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-civilization-template-game" scope="game" criteria="antiquity-age">
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/civilization.xml</Item>
+					<Item>data/civilization-gameeffects.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="lou-civilization-template-shell" scope="shell" criteria="always">
+			<Actions>
+				<UpdateDatabase>
+					<Item>config/config.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

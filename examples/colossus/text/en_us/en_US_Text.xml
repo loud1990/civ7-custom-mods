@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_COLOSSUS_NAME"><Text>Wonder: The Colossus</Text></Row>
+		<Row Tag="LOC_MODULE_COLOSSUS_DESCRIPTION"><Text>Adds the Colossus of Rhodes, a classic trade wonder, to the Antiquity Age.</Text></Row>
+		<Row Tag="LOC_BUILDING_COLOSSUS_NAME"><Text>The Colossus</Text></Row>
+		<Row Tag="LOC_BUILDING_COLOSSUS_DESCRIPTION"><Text>+5 [icon:YIELD_GOLD] Gold here. +1 [icon:YIELD_GOLD] Gold in all Settlements. Best built in a coastal city to guard the harbor. (Add a coastal build restriction once confirmed against shipped data.)</Text></Row>
+	</EnglishText>
+</Database>

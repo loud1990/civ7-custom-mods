@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-new-building-template" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_LOU_NEW_BUILDING_TEMPLATE_NAME</Name>
+		<Description>LOC_MODULE_LOU_NEW_BUILDING_TEMPLATE_DESCRIPTION</Description>
+		<Authors>Your Name</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<!-- Buildings belong to one age. Gate the ActionGroup to that age so the building only
+		     exists while it makes sense. Swap AGE_ANTIQUITY for AGE_EXPLORATION / AGE_MODERN. -->
+		<Criteria id="antiquity-age">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-new-building-template-game" scope="game" criteria="antiquity-age">
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/buildings.xml</Item>
+					<Item>data/buildings-gameeffects.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

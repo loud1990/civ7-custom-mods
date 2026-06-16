@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_FRIGATE" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_FRIGATE" Name="LOC_UNIT_FRIGATE_NAME" Description="LOC_UNIT_FRIGATE_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_SEA" FormationClass="FORMATION_CLASS_NAVAL" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_FRIGATE" Combat="40" RangedCombat="50" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_FRIGATE" YieldType="YIELD_PRODUCTION" Cost="180"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_FRIGATE" Tag="UNIT_CLASS_NAVAL_RANGED"/>
+	</TypeTags>
+</Database>

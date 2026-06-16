@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_HUMANISM_NAME"><Text>Civic: Humanism</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_HUMANISM_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_HUMANISM_NAME"><Text>Humanism</Text></Row>
+	</EnglishText>
+</Database>

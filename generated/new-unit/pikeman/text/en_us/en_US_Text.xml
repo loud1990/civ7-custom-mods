@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_PIKEMAN_NAME"><Text>Unit: Pikeman</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_PIKEMAN_DESCRIPTION"><Text>Classic anti-cavalry infantry.</Text></Row>
+		<Row Tag="LOC_UNIT_PIKEMAN_NAME"><Text>Pikeman</Text></Row>
+		<Row Tag="LOC_UNIT_PIKEMAN_DESCRIPTION"><Text>A hedge of pikes that breaks any charge.</Text></Row>
+	</EnglishText>
+</Database>

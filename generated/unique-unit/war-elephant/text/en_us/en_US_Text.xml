@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_WAR_ELEPHANT_NAME"><Text>Unit: War Elephant (Maurya)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_WAR_ELEPHANT_DESCRIPTION"><Text>Maurya's armored elephants.</Text></Row>
+		<Row Tag="LOC_UNIT_WAR_ELEPHANT_NAME"><Text>War Elephant</Text></Row>
+		<Row Tag="LOC_UNIT_WAR_ELEPHANT_DESCRIPTION"><Text>A living battering ram that scatters lesser troops.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_HAMMURABI</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_STANDARD_BLUE_DK</PrimaryColor>
+			<SecondaryColor>COLOR_STANDARD_AQUA_LT</SecondaryColor>
+		</Row>
+	</PlayerColors>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_RATIONALISM_NAME"><Text>Policy: Rationalism</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_RATIONALISM_DESCRIPTION"><Text>Civ V science policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_RATIONALISM_NAME"><Text>Rationalism</Text></Row>
+		<Row Tag="LOC_TRADITION_RATIONALISM_DESCRIPTION"><Text>+1 [icon:YIELD_SCIENCE] Science in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_WONDER_TEMPLATE_NAME">
+			<Text>Wonder Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_WONDER_TEMPLATE_DESCRIPTION">
+			<Text>Adds a custom Antiquity-age World Wonder.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_WONDER_NAME">
+			<Text>The Template Monument</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_WONDER_DESCRIPTION">
+			<Text>+3 [icon:YIELD_CULTURE] Culture here. +1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text>
+		</Row>
+	</EnglishText>
+</Database>

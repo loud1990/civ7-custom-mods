@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shell-scope rows so Babylon appears in game setup. PATTERN: confirm shell column names against
+     a shipped civ's config.xml. -->
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_BABYLON"
+		     CivilizationName="LOC_CIVILIZATION_BABYLON_NAME"
+		     CivilizationFullName="LOC_CIVILIZATION_BABYLON_NAME"
+		     CivilizationDescription="LOC_CIVILIZATION_BABYLON_DESCRIPTION"
+		     CivilizationIcon="CIVILIZATION_BABYLON"
+		     Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_BABYLON" TagType="TAG_CIV_SCIENTIFIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_BABYLON" Type="TRAIT_CIVILIZATION_BABYLON" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_BABYLON_NAME" Description="LOC_TRAIT_CIVILIZATION_BABYLON_DESCRIPTION"/>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_BABYLON" Type="UNIT_BOWMAN" Kind="KIND_UNIT" Name="LOC_UNIT_BOWMAN_NAME" Description="LOC_UNIT_BOWMAN_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

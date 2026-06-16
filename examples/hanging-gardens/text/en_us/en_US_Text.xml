@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_HANGING_GARDENS_NAME"><Text>Wonder: The Hanging Gardens</Text></Row>
+		<Row Tag="LOC_MODULE_HANGING_GARDENS_DESCRIPTION"><Text>Adds the Hanging Gardens of Babylon, a classic Civ wonder, to the Antiquity Age.</Text></Row>
+		<Row Tag="LOC_BUILDING_HANGING_GARDENS_NAME"><Text>The Hanging Gardens</Text></Row>
+		<Row Tag="LOC_BUILDING_HANGING_GARDENS_DESCRIPTION"><Text>+4 [icon:YIELD_FOOD] Food here. +1 [icon:YIELD_FOOD] Food in all Settlements, accelerating growth across your empire.</Text></Row>
+	</EnglishText>
+</Database>

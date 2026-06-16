@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_HAN_IMPERIAL_ACADEMY_NAME"><Text>Building: Han Imperial Academy</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_HAN_IMPERIAL_ACADEMY_DESCRIPTION"><Text>Han China's academy of scholars.</Text></Row>
+		<Row Tag="LOC_BUILDING_HAN_IMPERIAL_ACADEMY_NAME"><Text>Han Imperial Academy</Text></Row>
+		<Row Tag="LOC_BUILDING_HAN_IMPERIAL_ACADEMY_DESCRIPTION"><Text>Unique building (Han). Replaces the Library. +4 [icon:YIELD_SCIENCE] Science.</Text></Row>
+	</EnglishText>
+</Database>

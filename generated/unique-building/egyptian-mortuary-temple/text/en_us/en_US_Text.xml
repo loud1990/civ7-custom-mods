@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_EGYPTIAN_MORTUARY_TEMPLE_NAME"><Text>Building: Egyptian Mortuary Temple</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_EGYPTIAN_MORTUARY_TEMPLE_DESCRIPTION"><Text>Egypt's temple to the divine pharaoh.</Text></Row>
+		<Row Tag="LOC_BUILDING_EGYPTIAN_MORTUARY_TEMPLE_NAME"><Text>Egyptian Mortuary Temple</Text></Row>
+		<Row Tag="LOC_BUILDING_EGYPTIAN_MORTUARY_TEMPLE_DESCRIPTION"><Text>Unique building (Egypt). Replaces the Temple. +4 [icon:YIELD_CULTURE] Culture.</Text></Row>
+	</EnglishText>
+</Database>

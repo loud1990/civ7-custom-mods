@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_GREAT_ENGINEER_NAME"><Text>Memento: Great Engineer's Tools</Text></Row>
+		<Row Tag="LOC_MODULE_GREAT_ENGINEER_DESCRIPTION"><Text>A memento honoring the Great Engineer of past Civ games, who could rush a Wonder to completion.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ENGINEER_NAME"><Text>Great Engineer's Tools</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ENGINEER_DESCRIPTION"><Text>The well-worn instruments of a master builder, passed down through the ages.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ENGINEER_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ENGINEER_UNLOCK_TITLE"><Text>Great Engineer's Tools</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Classic Colossus effect: a trade/gold powerhouse. Past games granted an extra trade route and
+     gold from sea trade. Verified-effect equivalent: +1 Gold in every Settlement.
+     (To grant an extra trade route, swap for the appropriate EFFECT_* once confirmed in-game.) -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="COLOSSUS_TRADE_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" permanent="true">
+		<Argument name="YieldType">YIELD_GOLD</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_COLOSSUS_NAME</Argument>
+	</Modifier>
+</GameEffects>

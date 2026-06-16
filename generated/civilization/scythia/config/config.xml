@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_SCYTHIA" CivilizationName="LOC_CIVILIZATION_SCYTHIA_NAME" CivilizationFullName="LOC_CIVILIZATION_SCYTHIA_NAME" CivilizationDescription="LOC_CIVILIZATION_SCYTHIA_DESCRIPTION" CivilizationIcon="CIVILIZATION_SCYTHIA" Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_SCYTHIA" TagType="TAG_CIV_MILITARISTIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_SCYTHIA" Type="TRAIT_CIVILIZATION_SCYTHIA" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_SCYTHIA_NAME" Description="LOC_TRAIT_CIVILIZATION_SCYTHIA_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

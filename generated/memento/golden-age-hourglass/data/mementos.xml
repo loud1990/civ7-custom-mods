@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="MEMENTO_GOLDEN_AGE_HOURGLASS" Kind="KIND_MEMENTOS"/>
+	</Types>
+	<Mementos>
+		<Row MementoType="MEMENTO_GOLDEN_AGE_HOURGLASS" Name="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_NAME" Tag="Cultural" Region="Unrestricted" Tier="1" Description="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_DESCRIPTION" FunctionalDescription="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_FUNCTIONAL_DESCRIPTION"/>
+	</Mementos>
+	<MementoModifiers>
+		<Row MementoType="MEMENTO_GOLDEN_AGE_HOURGLASS" ModifierId="MEMENTO_GOLDEN_AGE_HOURGLASS_MODIFIER"/>
+	</MementoModifiers>
+</Database>

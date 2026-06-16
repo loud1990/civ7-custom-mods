@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A new buildable Building. PATTERN: column names follow community modding-tools; confirm
+     optional columns against a shipped building (e.g. BUILDING_LIBRARY) before relying on them. -->
+<Database>
+	<Types>
+		<Row Type="BUILDING_LOU_TEMPLATE" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_LOU_TEMPLATE"
+		     Name="LOC_BUILDING_LOU_TEMPLATE_NAME"
+		     Description="LOC_BUILDING_LOU_TEMPLATE_DESCRIPTION"
+		     ConstructibleClass="BUILDING"
+		     Cost="120"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_LOU_TEMPLATE" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<!-- Flat yields produced by the building. Add one row per yield. -->
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_LOU_TEMPLATE" YieldType="YIELD_SCIENCE" YieldChange="2"/>
+	</Constructible_YieldChanges>
+	<!-- Where it can be built. DISTRICT_URBAN is the standard city-center district. -->
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_LOU_TEMPLATE" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<!-- Bind the optional GameEffects bonus (see buildings-gameeffects.xml). Remove if unused. -->
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_LOU_TEMPLATE" ModifierId="BUILDING_LOU_TEMPLATE_MODIFIER"/>
+	</ConstructibleModifiers>
+</Database>

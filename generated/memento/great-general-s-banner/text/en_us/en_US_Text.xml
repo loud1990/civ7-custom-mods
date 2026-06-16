@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_GENERAL_S_BANNER_NAME"><Text>Memento: Great General's Banner</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_GENERAL_S_BANNER_DESCRIPTION"><Text>A nod to the Great General.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_NAME"><Text>Great General's Banner</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_DESCRIPTION"><Text>Carried at the front of a hundred battles.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_GENERAL_S_BANNER_UNLOCK_TITLE"><Text>Great General's Banner</Text></Row>
+	</EnglishText>
+</Database>

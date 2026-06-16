@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The wonder's signature empire-wide bonus. Example: +1 Culture in every Settlement. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BUILDING_LOU_WONDER_MODIFIER" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" permanent="true">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_LOU_WONDER_NAME</Argument>
+	</Modifier>
+</GameEffects>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_COURTHOUSE_NAME"><Text>Building: Courthouse</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_COURTHOUSE_DESCRIPTION"><Text>Classic order building.</Text></Row>
+		<Row Tag="LOC_BUILDING_COURTHOUSE_NAME"><Text>Courthouse</Text></Row>
+		<Row Tag="LOC_BUILDING_COURTHOUSE_DESCRIPTION"><Text>+2 [icon:YIELD_HAPPINESS] Happiness. Keeps the peace in distant cities.</Text></Row>
+	</EnglishText>
+</Database>

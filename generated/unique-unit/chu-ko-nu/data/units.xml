@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_CHU_KO_NU" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_CHU_KO_NU" Name="LOC_UNIT_CHU_KO_NU_NAME" Description="LOC_UNIT_CHU_KO_NU_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_CHU_KO_NU" Combat="20" RangedCombat="32" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_CHU_KO_NU" YieldType="YIELD_PRODUCTION" Cost="70"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_CHU_KO_NU" Tag="UNIT_CLASS_RANGED"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_CHU_KO_NU" ReplacesUnitType="UNIT_ARCHER"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_HAN" Type="UNIT_CHU_KO_NU" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

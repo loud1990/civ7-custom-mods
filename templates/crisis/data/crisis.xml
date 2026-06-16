@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- =====================================================================================
+     UNCERTAIN — READ THE README BEFORE USING.
+     Civ VII's crisis system is NOT covered by this project's verified research. The table and
+     column names below are a STRUCTURAL GUESS based on community discussion only. Before relying
+     on this template, open the shipped Modern-age data files
+     (Base/modules/age-modern/data/*crisis*.xml or similar) and replace this with the real schema.
+     ===================================================================================== -->
+<Database>
+	<Types>
+		<Row Type="CRISIS_LOU_TEMPLATE" Kind="KIND_CRISIS"/>
+	</Types>
+	<!-- GUESS: a crisis-definition table. Real table name almost certainly differs. -->
+	<Crises>
+		<Row CrisisType="CRISIS_LOU_TEMPLATE"
+		     Name="LOC_CRISIS_LOU_TEMPLATE_NAME"
+		     Description="LOC_CRISIS_LOU_TEMPLATE_DESCRIPTION"
+		     Age="AGE_MODERN"/>
+	</Crises>
+	<!-- GUESS: binding the crisis to the modifier(s) that apply its effects. -->
+	<CrisisModifiers>
+		<Row CrisisType="CRISIS_LOU_TEMPLATE" ModifierId="LOU_CRISIS_TEMPLATE_MOD"/>
+	</CrisisModifiers>
+</Database>

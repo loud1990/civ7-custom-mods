@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_ROMAN_BASILICA" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" Name="LOC_BUILDING_ROMAN_BASILICA_NAME" Description="LOC_BUILDING_ROMAN_BASILICA_DESCRIPTION" ConstructibleClass="BUILDING" Cost="100" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" YieldType="YIELD_CULTURE" YieldChange="3"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<Constructible_Replaces>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" ReplacesConstructibleType="BUILDING_MONUMENT"/>
+	</Constructible_Replaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_ROME" Type="BUILDING_ROMAN_BASILICA" Kind="KIND_CONSTRUCTIBLE"/>
+	</CivilizationItems>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_ROMAN_BASILICA" ModifierId="BUILDING_ROMAN_BASILICA_MOD"/>
+	</ConstructibleModifiers>
+</Database>

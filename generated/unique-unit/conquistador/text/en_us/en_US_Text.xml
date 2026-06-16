@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_CONQUISTADOR_NAME"><Text>Unit: Conquistador (Spain)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_CONQUISTADOR_DESCRIPTION"><Text>Spain's armored explorers.</Text></Row>
+		<Row Tag="LOC_UNIT_CONQUISTADOR_NAME"><Text>Conquistador</Text></Row>
+		<Row Tag="LOC_UNIT_CONQUISTADOR_DESCRIPTION"><Text>Steel and faith carried across an ocean.</Text></Row>
+	</EnglishText>
+</Database>

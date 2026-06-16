@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_POLAND" CivilizationName="LOC_CIVILIZATION_POLAND_NAME" CivilizationFullName="LOC_CIVILIZATION_POLAND_NAME" CivilizationDescription="LOC_CIVILIZATION_POLAND_DESCRIPTION" CivilizationIcon="CIVILIZATION_POLAND" Domain="ExplorationAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_POLAND" TagType="TAG_CIV_MILITARISTIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_POLAND" Type="TRAIT_CIVILIZATION_POLAND" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_POLAND_NAME" Description="LOC_TRAIT_CIVILIZATION_POLAND_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

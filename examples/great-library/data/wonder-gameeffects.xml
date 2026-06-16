@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Classic Great Library effect: a science engine. In past games it granted free techs / great
+     work slots; the verified-effect equivalent here is +1 Science in every Settlement.
+     (To grant a free tech instead, swap for the appropriate EFFECT_* once confirmed in-game.) -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="GREAT_LIBRARY_SCIENCE_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD" permanent="true">
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_GREAT_LIBRARY_NAME</Argument>
+	</Modifier>
+</GameEffects>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_STATUE_OF_ZEUS_NAME"><Text>Wonder: Statue of Zeus</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_STATUE_OF_ZEUS_DESCRIPTION"><Text>The thunderer enthroned, a classic militaristic wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_STATUE_OF_ZEUS_NAME"><Text>Statue of Zeus</Text></Row>
+		<Row Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION"><Text>+4 [icon:YIELD_PRODUCTION] Production here. +1 [icon:YIELD_PRODUCTION] Production in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

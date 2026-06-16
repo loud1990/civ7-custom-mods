@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_DRAMA_AND_POETRY_NAME"><Text>Civic: Drama and Poetry</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_CIVIC_DRAMA_AND_POETRY_DESCRIPTION"><Text>Classic Civ civic.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_DRAMA_AND_POETRY_NAME"><Text>Drama and Poetry</Text></Row>
+	</EnglishText>
+</Database>

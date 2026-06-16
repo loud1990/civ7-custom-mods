@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_CROSSBOWMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_CROSSBOWMAN" Name="LOC_UNIT_CROSSBOWMAN_NAME" Description="LOC_UNIT_CROSSBOWMAN_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_CROSSBOWMAN" Combat="24" RangedCombat="40" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_CROSSBOWMAN" YieldType="YIELD_PRODUCTION" Cost="110"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_CROSSBOWMAN" Tag="UNIT_CLASS_RANGED"/>
+	</TypeTags>
+</Database>

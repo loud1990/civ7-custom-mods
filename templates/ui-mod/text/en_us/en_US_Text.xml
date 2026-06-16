@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_UI_MOD_TEMPLATE_NAME"><Text>UI Mod Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_UI_MOD_TEMPLATE_DESCRIPTION"><Text>Injects a UI script that hooks game events and can patch base UI panels.</Text></Row>
+		<!-- Any custom strings your UI displays go here, referenced from the JS via Locale.compose("LOC_...") -->
+		<Row Tag="LOC_LOU_UI_MOD_TEMPLATE_HELLO"><Text>Hello from the UI mod template!</Text></Row>
+	</EnglishText>
+</Database>

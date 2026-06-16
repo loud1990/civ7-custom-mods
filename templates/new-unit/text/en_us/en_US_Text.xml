@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_NEW_UNIT_TEMPLATE_NAME">
+			<Text>New Unit Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_NEW_UNIT_TEMPLATE_DESCRIPTION">
+			<Text>Adds a custom Antiquity-age land unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LOU_TEMPLATE_NAME">
+			<Text>Template Warrior</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LOU_TEMPLATE_DESCRIPTION">
+			<Text>A custom melee unit. 25 [icon:COMBAT_MELEE] Combat Strength, 2 Movement.</Text>
+		</Row>
+	</EnglishText>
+</Database>

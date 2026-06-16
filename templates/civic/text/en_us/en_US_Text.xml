@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_CIVIC_TEMPLATE_NAME"><Text>Civic Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_CIVIC_TEMPLATE_DESCRIPTION"><Text>Adds a custom Antiquity civic that unlocks a tradition.</Text></Row>
+		<Row Tag="LOC_NODE_CIVIC_LOU_TEMPLATE_NAME"><Text>Template Philosophy</Text></Row>
+	</EnglishText>
+</Database>

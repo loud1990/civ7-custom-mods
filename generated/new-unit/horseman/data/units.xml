@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_HORSEMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_HORSEMAN" Name="LOC_UNIT_HORSEMAN_NAME" Description="LOC_UNIT_HORSEMAN_DESCRIPTION" BaseMoves="4" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_HORSEMAN" Combat="35"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_HORSEMAN" YieldType="YIELD_PRODUCTION" Cost="90"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_HORSEMAN" Tag="UNIT_CLASS_CAVALRY"/>
+	</TypeTags>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_TREBUCHET_NAME"><Text>Unit: Trebuchet</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_TREBUCHET_DESCRIPTION"><Text>Heavy medieval siege engine.</Text></Row>
+		<Row Tag="LOC_UNIT_TREBUCHET_NAME"><Text>Trebuchet</Text></Row>
+		<Row Tag="LOC_UNIT_TREBUCHET_DESCRIPTION"><Text>Hurls boulders over the highest walls. Devastating against cities, helpless in melee.</Text></Row>
+	</EnglishText>
+</Database>

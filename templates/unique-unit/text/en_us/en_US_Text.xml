@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_UNIQUE_UNIT_TEMPLATE_NAME">
+			<Text>Unique Unit Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_UNIQUE_UNIT_TEMPLATE_DESCRIPTION">
+			<Text>Adds a civilization-unique unit that replaces the Warrior.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LOU_UNIQUE_NAME">
+			<Text>Template Guard</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LOU_UNIQUE_DESCRIPTION">
+			<Text>Unique unit. Replaces the Warrior. 32 [icon:COMBAT_MELEE] Combat Strength.</Text>
+		</Row>
+	</EnglishText>
+</Database>

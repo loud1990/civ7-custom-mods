@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_MAURYAN_GREAT_STUPA_NAME"><Text>Building: Mauryan Great Stupa</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_MAURYAN_GREAT_STUPA_DESCRIPTION"><Text>Maurya's monumental shrine.</Text></Row>
+		<Row Tag="LOC_BUILDING_MAURYAN_GREAT_STUPA_NAME"><Text>Mauryan Great Stupa</Text></Row>
+		<Row Tag="LOC_BUILDING_MAURYAN_GREAT_STUPA_DESCRIPTION"><Text>Unique building (Maurya). Replaces the Temple. +4 [icon:YIELD_HAPPINESS] Happiness.</Text></Row>
+	</EnglishText>
+</Database>

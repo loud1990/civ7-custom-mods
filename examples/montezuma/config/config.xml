@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shell rows. VERIFIED leader-config pattern. Mesoamerican civ path using BASE civs:
+     Maya (Antiquity) -> Inca (Exploration) -> Mexico (Modern). -->
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_MONTEZUMA" LeaderName="LOC_LEADER_MONTEZUMA_NAME" LeaderDescription="LOC_LEADER_MONTEZUMA_DESCRIPTION" LeaderIcon="LEADER_MONTEZUMA"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_MONTEZUMA" Type="TRAIT_LEADER_MONTEZUMA_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_NAME" Description="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_MONTEZUMA" TagType="TAG_TRAIT_MILITARISTIC"/>
+		<Row LeaderType="LEADER_MONTEZUMA" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_MONTEZUMA" Quote="LOC_MAIN_CHAR_SELECT_LEADER_MONTEZUMA_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_MAYA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_MAYA_NAME" Description="LOC_CIVILIZATION_MAYA_DESCRIPTION" Icon="CIVILIZATION_MAYA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_INCA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_INCA_NAME" Description="LOC_CIVILIZATION_INCA_DESCRIPTION" Icon="CIVILIZATION_INCA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_MEXICO" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_MEXICO_NAME" Description="LOC_CIVILIZATION_MEXICO_DESCRIPTION" Icon="CIVILIZATION_MEXICO"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MAYA" LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_MAYA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_INCA" LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_INCA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_GEOGRAPHIC_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_MEXICO" LeaderDomain="StandardLeaders" LeaderType="LEADER_MONTEZUMA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_MONTEZUMA_CIVILIZATION_MEXICO_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

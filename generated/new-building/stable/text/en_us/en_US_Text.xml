@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_STABLE_NAME"><Text>Building: Stable</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_STABLE_DESCRIPTION"><Text>Classic military building.</Text></Row>
+		<Row Tag="LOC_BUILDING_STABLE_NAME"><Text>Stable</Text></Row>
+		<Row Tag="LOC_BUILDING_STABLE_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production. Trains mounted units faster.</Text></Row>
+	</EnglishText>
+</Database>

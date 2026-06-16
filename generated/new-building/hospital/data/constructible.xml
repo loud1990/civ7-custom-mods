@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_HOSPITAL" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_HOSPITAL" Name="LOC_BUILDING_HOSPITAL_NAME" Description="LOC_BUILDING_HOSPITAL_DESCRIPTION" ConstructibleClass="BUILDING" Cost="120" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_HOSPITAL" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_HOSPITAL" YieldType="YIELD_FOOD" YieldChange="3"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_HOSPITAL" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_HOSPITAL" ModifierId="BUILDING_HOSPITAL_MOD"/>
+	</ConstructibleModifiers>
+</Database>

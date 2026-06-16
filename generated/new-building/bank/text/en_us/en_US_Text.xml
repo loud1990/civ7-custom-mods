@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_BANK_NAME"><Text>Building: Bank</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_BANK_DESCRIPTION"><Text>Classic economy building.</Text></Row>
+		<Row Tag="LOC_BUILDING_BANK_NAME"><Text>Bank</Text></Row>
+		<Row Tag="LOC_BUILDING_BANK_DESCRIPTION"><Text>+3 [icon:YIELD_GOLD] Gold.</Text></Row>
+	</EnglishText>
+</Database>

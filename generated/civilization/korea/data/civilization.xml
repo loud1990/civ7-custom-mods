@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_KOREA" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_KOREA" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_KOREA" Name="LOC_CIVILIZATION_KOREA_NAME" Description="LOC_CIVILIZATION_KOREA_DESCRIPTION" Adjective="LOC_CIVILIZATION_KOREA_ADJECTIVE" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_KOREA" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_KOREA_NAME" Description="LOC_TRAIT_CIVILIZATION_KOREA_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_KOREA" TraitType="TRAIT_CIVILIZATION_KOREA"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_KOREA" ModifierId="CIVILIZATION_KOREA_ABILITY_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_KOREA" TagType="TAG_CIV_MODERN"/>
+		<Row CivilizationType="CIVILIZATION_KOREA" TagType="TAG_CIV_SCIENTIFIC"/>
+	</Civilization_Tags>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_KOREA" TerrainType="TERRAIN_GRASS" Score="20"/>
+	</StartBiasTerrains>
+</Database>

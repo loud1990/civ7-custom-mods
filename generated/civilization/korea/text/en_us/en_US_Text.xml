@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_KOREA_NAME"><Text>Civilization: Korea</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_KOREA_DESCRIPTION"><Text>The scholarly kingdom of Joseon.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_KOREA_NAME"><Text>Korea</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_KOREA_DESCRIPTION"><Text>Hangul, the turtle ship, and a love of learning.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_KOREA_ADJECTIVE"><Text>Korean</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_KOREA_NAME"><Text>Hwarang</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_KOREA_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The crisis penalty. Example: -1 Happiness in all Settlements while active.
+     The GameEffects wrapper itself is VERIFIED; whether a crisis binds to a modifier this way is
+     UNCERTAIN (see README). -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="LOU_CRISIS_TEMPLATE_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount">-1</Argument>
+		<Argument name="Tooltip">LOC_CRISIS_LOU_TEMPLATE_NAME</Argument>
+	</Modifier>
+</GameEffects>

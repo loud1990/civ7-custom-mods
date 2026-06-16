@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_CROSSBOWMAN_NAME"><Text>Unit: Crossbowman</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_CROSSBOWMAN_DESCRIPTION"><Text>Classic medieval ranged unit.</Text></Row>
+		<Row Tag="LOC_UNIT_CROSSBOWMAN_NAME"><Text>Crossbowman</Text></Row>
+		<Row Tag="LOC_UNIT_CROSSBOWMAN_DESCRIPTION"><Text>Punches through armor at range.</Text></Row>
+	</EnglishText>
+</Database>

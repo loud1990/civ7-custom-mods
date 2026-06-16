@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_HAMMURABI" LeaderName="LOC_LEADER_HAMMURABI_NAME" LeaderDescription="LOC_LEADER_HAMMURABI_DESCRIPTION" LeaderIcon="LEADER_HAMMURABI"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_HAMMURABI" Type="TRAIT_LEADER_HAMMURABI_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_NAME" Description="LOC_TRAIT_LEADER_HAMMURABI_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_HAMMURABI" TagType="TAG_TRAIT_SCIENTIFIC"/>
+		<Row LeaderType="LEADER_HAMMURABI" TagType="TAG_GENDER_MALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_HAMMURABI" Quote="LOC_MAIN_CHAR_SELECT_LEADER_HAMMURABI_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_PERSIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_PERSIA_NAME" Description="LOC_CIVILIZATION_PERSIA_DESCRIPTION" Icon="CIVILIZATION_PERSIA"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_ABBASID" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_ABBASID_NAME" Description="LOC_CIVILIZATION_ABBASID_DESCRIPTION" Icon="CIVILIZATION_ABBASID"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_PRUSSIA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_PRUSSIA_NAME" Description="LOC_CIVILIZATION_PRUSSIA_DESCRIPTION" Icon="CIVILIZATION_PRUSSIA"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_PERSIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_PERSIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_ABBASID" LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_ABBASID_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_PRUSSIA" LeaderDomain="StandardLeaders" LeaderType="LEADER_HAMMURABI" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_HAMMURABI_CIVILIZATION_PRUSSIA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

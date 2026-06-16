@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_NOTIFICATION_FILTER_NAME"><Text>UI: Notification Filter</Text></Row>
+		<Row Tag="LOC_MODULE_UI_NOTIFICATION_FILTER_DESCRIPTION"><Text>Filter and group end-of-turn notifications.</Text></Row>
+		<Row Tag="LOC_LOU_UI_NOTIFICATION_FILTER_LABEL"><Text>Notification Filter</Text></Row>
+	</EnglishText>
+</Database>

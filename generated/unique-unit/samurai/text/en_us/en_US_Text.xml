@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_SAMURAI_NAME"><Text>Unit: Samurai (Meiji)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_SAMURAI_DESCRIPTION"><Text>Japan's master swordsmen.</Text></Row>
+		<Row Tag="LOC_UNIT_SAMURAI_NAME"><Text>Samurai</Text></Row>
+		<Row Tag="LOC_UNIT_SAMURAI_DESCRIPTION"><Text>Bound by bushido, unmatched in single combat.</Text></Row>
+	</EnglishText>
+</Database>

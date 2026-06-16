@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UI_EXTENDED_TOOLTIPS_NAME"><Text>UI: Extended Tooltips</Text></Row>
+		<Row Tag="LOC_MODULE_UI_EXTENDED_TOOLTIPS_DESCRIPTION"><Text>Richer hover tooltips on tiles and units.</Text></Row>
+		<Row Tag="LOC_LOU_UI_EXTENDED_TOOLTIPS_LABEL"><Text>Extended Tooltips</Text></Row>
+	</EnglishText>
+</Database>

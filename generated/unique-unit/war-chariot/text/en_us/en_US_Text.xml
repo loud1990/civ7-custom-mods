@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_WAR_CHARIOT_NAME"><Text>Unit: War Chariot (Egypt)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_WAR_CHARIOT_DESCRIPTION"><Text>Egypt's swift chariots.</Text></Row>
+		<Row Tag="LOC_UNIT_WAR_CHARIOT_NAME"><Text>War Chariot</Text></Row>
+		<Row Tag="LOC_UNIT_WAR_CHARIOT_DESCRIPTION"><Text>The pride of Pharaoh's army, fast across the open desert.</Text></Row>
+	</EnglishText>
+</Database>

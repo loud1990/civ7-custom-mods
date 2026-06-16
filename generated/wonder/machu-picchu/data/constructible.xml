@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_MACHU_PICCHU" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_MACHU_PICCHU" Name="LOC_BUILDING_MACHU_PICCHU_NAME" Description="LOC_BUILDING_MACHU_PICCHU_DESCRIPTION" ConstructibleClass="WONDER" Cost="400" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_MACHU_PICCHU" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_MACHU_PICCHU" YieldType="YIELD_GOLD" YieldChange="5"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_MACHU_PICCHU" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_MACHU_PICCHU" ModifierId="BUILDING_MACHU_PICCHU_MOD"/>
+	</ConstructibleModifiers>
+</Database>

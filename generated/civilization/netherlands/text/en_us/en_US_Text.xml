@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_NETHERLANDS_NAME"><Text>Civilization: Netherlands</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_NETHERLANDS_DESCRIPTION"><Text>The merchant republic of the Low Countries.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NETHERLANDS_NAME"><Text>Netherlands</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NETHERLANDS_DESCRIPTION"><Text>Reclaimed the sea and traded with the world.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NETHERLANDS_ADJECTIVE"><Text>Dutch</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_NETHERLANDS_NAME"><Text>Grote Rivieren</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_NETHERLANDS_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_GOLD] Gold in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

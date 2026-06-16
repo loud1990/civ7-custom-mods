@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_ROMAN_BASILICA_NAME"><Text>Building: Roman Basilica</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_ROMAN_BASILICA_DESCRIPTION"><Text>Rome's unique civic building.</Text></Row>
+		<Row Tag="LOC_BUILDING_ROMAN_BASILICA_NAME"><Text>Roman Basilica</Text></Row>
+		<Row Tag="LOC_BUILDING_ROMAN_BASILICA_DESCRIPTION"><Text>Unique building (Rome). Replaces the Monument. +3 [icon:YIELD_CULTURE] Culture.</Text></Row>
+	</EnglishText>
+</Database>

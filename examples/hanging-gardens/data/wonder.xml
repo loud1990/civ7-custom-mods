@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Hanging Gardens. Classic Civ wonder (every game since Civ I) absent from Civ VII's base
+     wonder list. PATTERN: confirm wonder columns against a shipped wonder (e.g. BUILDING_PYRAMIDS). -->
+<Database>
+	<Types>
+		<Row Type="BUILDING_HANGING_GARDENS" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_HANGING_GARDENS"
+		     Name="LOC_BUILDING_HANGING_GARDENS_NAME"
+		     Description="LOC_BUILDING_HANGING_GARDENS_DESCRIPTION"
+		     ConstructibleClass="WONDER"
+		     Cost="400"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_HANGING_GARDENS" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_HANGING_GARDENS" YieldType="YIELD_FOOD" YieldChange="4"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_HANGING_GARDENS" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_HANGING_GARDENS" ModifierId="HANGING_GARDENS_GROWTH_MOD"/>
+	</ConstructibleModifiers>
+</Database>

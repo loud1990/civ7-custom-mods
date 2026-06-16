@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_NETHERLANDS" CivilizationName="LOC_CIVILIZATION_NETHERLANDS_NAME" CivilizationFullName="LOC_CIVILIZATION_NETHERLANDS_NAME" CivilizationDescription="LOC_CIVILIZATION_NETHERLANDS_DESCRIPTION" CivilizationIcon="CIVILIZATION_NETHERLANDS" Domain="ModernAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_NETHERLANDS" TagType="TAG_CIV_ECONOMIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_NETHERLANDS" Type="TRAIT_CIVILIZATION_NETHERLANDS" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_NETHERLANDS_NAME" Description="LOC_TRAIT_CIVILIZATION_NETHERLANDS_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

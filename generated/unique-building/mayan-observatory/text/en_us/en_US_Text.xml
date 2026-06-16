@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_MAYAN_OBSERVATORY_NAME"><Text>Building: Mayan Observatory</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_MAYAN_OBSERVATORY_DESCRIPTION"><Text>Maya's astronomical tower.</Text></Row>
+		<Row Tag="LOC_BUILDING_MAYAN_OBSERVATORY_NAME"><Text>Mayan Observatory</Text></Row>
+		<Row Tag="LOC_BUILDING_MAYAN_OBSERVATORY_DESCRIPTION"><Text>Unique building (Maya). Replaces the Library. +4 [icon:YIELD_SCIENCE] Science.</Text></Row>
+	</EnglishText>
+</Database>

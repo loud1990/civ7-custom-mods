@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_PATRONAGE_NAME"><Text>Policy: Patronage</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_PATRONAGE_DESCRIPTION"><Text>Civ V city-state policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_PATRONAGE_NAME"><Text>Patronage</Text></Row>
+		<Row Tag="LOC_TRADITION_PATRONAGE_DESCRIPTION"><Text>+1 [icon:YIELD_DIPLOMACY] Influence per turn while slotted.</Text></Row>
+	</EnglishText>
+</Database>

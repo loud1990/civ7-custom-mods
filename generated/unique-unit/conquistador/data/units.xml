@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_CONQUISTADOR" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_CONQUISTADOR" Name="LOC_UNIT_CONQUISTADOR_NAME" Description="LOC_UNIT_CONQUISTADOR_DESCRIPTION" BaseMoves="3" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_CONQUISTADOR" Combat="50"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_CONQUISTADOR" YieldType="YIELD_PRODUCTION" Cost="180"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_CONQUISTADOR" Tag="UNIT_CLASS_CAVALRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_CONQUISTADOR" ReplacesUnitType="UNIT_KNIGHT"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_SPAIN" Type="UNIT_CONQUISTADOR" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GOLDEN_AGE_HOURGLASS_NAME"><Text>Memento: Golden Age Hourglass</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GOLDEN_AGE_HOURGLASS_DESCRIPTION"><Text>Commemorates the Golden Ages of past games.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_NAME"><Text>Golden Age Hourglass</Text></Row>
+		<Row Tag="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_DESCRIPTION"><Text>Sand that never seems to run out.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GOLDEN_AGE_HOURGLASS_UNLOCK_TITLE"><Text>Golden Age Hourglass</Text></Row>
+	</EnglishText>
+</Database>

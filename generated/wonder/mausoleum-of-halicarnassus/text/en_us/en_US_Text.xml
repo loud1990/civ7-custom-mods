@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_MAUSOLEUM_OF_HALICARNASSUS_NAME"><Text>Wonder: Mausoleum of Halicarnassus</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_MAUSOLEUM_OF_HALICARNASSUS_DESCRIPTION"><Text>The great tomb, a Seven Wonders classic.</Text></Row>
+		<Row Tag="LOC_BUILDING_MAUSOLEUM_OF_HALICARNASSUS_NAME"><Text>Mausoleum of Halicarnassus</Text></Row>
+		<Row Tag="LOC_BUILDING_MAUSOLEUM_OF_HALICARNASSUS_DESCRIPTION"><Text>+4 [icon:YIELD_GOLD] Gold here. +1 [icon:YIELD_GOLD] Gold in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

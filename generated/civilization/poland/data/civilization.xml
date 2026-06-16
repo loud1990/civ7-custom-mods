@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_POLAND" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_POLAND" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_POLAND" Name="LOC_CIVILIZATION_POLAND_NAME" Description="LOC_CIVILIZATION_POLAND_DESCRIPTION" Adjective="LOC_CIVILIZATION_POLAND_ADJECTIVE" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_POLAND" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_POLAND_NAME" Description="LOC_TRAIT_CIVILIZATION_POLAND_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_POLAND" TraitType="TRAIT_CIVILIZATION_POLAND"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_POLAND" ModifierId="CIVILIZATION_POLAND_ABILITY_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_POLAND" TagType="TAG_CIV_EXPLORATION"/>
+		<Row CivilizationType="CIVILIZATION_POLAND" TagType="TAG_CIV_MILITARISTIC"/>
+	</Civilization_Tags>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_POLAND" TerrainType="TERRAIN_GRASS" Score="20"/>
+	</StartBiasTerrains>
+</Database>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_WAR_ELEPHANT" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_WAR_ELEPHANT" Name="LOC_UNIT_WAR_ELEPHANT_NAME" Description="LOC_UNIT_WAR_ELEPHANT_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_WAR_ELEPHANT" Combat="38"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_WAR_ELEPHANT" YieldType="YIELD_PRODUCTION" Cost="110"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_WAR_ELEPHANT" Tag="UNIT_CLASS_CAVALRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_WAR_ELEPHANT" ReplacesUnitType="UNIT_HORSEMAN"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_MAURYA" Type="UNIT_WAR_ELEPHANT" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

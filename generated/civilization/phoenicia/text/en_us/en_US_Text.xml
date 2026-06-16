@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_PHOENICIA_NAME"><Text>Civilization: Phoenicia</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_PHOENICIA_DESCRIPTION"><Text>The seafaring traders of the Mediterranean.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_PHOENICIA_NAME"><Text>Phoenicia</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_PHOENICIA_DESCRIPTION"><Text>Purple dye, the alphabet, and ships beyond the horizon.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_PHOENICIA_ADJECTIVE"><Text>Phoenician</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_PHOENICIA_NAME"><Text>Mediterranean Colonies</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_PHOENICIA_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_GOLD] Gold in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

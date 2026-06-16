@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_GANDHI_NAME"><Text>Leader: Gandhi</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_GANDHI_DESCRIPTION"><Text>The apostle of nonviolence, a Civ series icon.</Text></Row>
+		<Row Tag="LOC_LEADER_GANDHI_NAME"><Text>Gandhi</Text></Row>
+		<Row Tag="LOC_LEADER_GANDHI_DESCRIPTION"><Text>Leads through peace, patience, and conviction.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_GANDHI_ABILITY_NAME"><Text>Satyagraha</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_GANDHI_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_HAPPINESS] Happiness in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_GANDHI_ANY"><Text>"An eye for an eye makes the whole world blind."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_MAURYA_TOOLTIP"><Text>[B]Gandhi[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_CHOLA_TOOLTIP"><Text>[B]Gandhi[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_GANDHI_CIVILIZATION_MUGHAL_TOOLTIP"><Text>[B]Gandhi[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

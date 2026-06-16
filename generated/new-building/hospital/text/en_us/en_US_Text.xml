@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_HOSPITAL_NAME"><Text>Building: Hospital</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_HOSPITAL_DESCRIPTION"><Text>Classic growth/health building.</Text></Row>
+		<Row Tag="LOC_BUILDING_HOSPITAL_NAME"><Text>Hospital</Text></Row>
+		<Row Tag="LOC_BUILDING_HOSPITAL_DESCRIPTION"><Text>+3 [icon:YIELD_FOOD] Food. Wards off plague.</Text></Row>
+	</EnglishText>
+</Database>

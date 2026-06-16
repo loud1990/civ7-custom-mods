@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_UNIQUE_BUILDING_TEMPLATE_NAME">
+			<Text>Unique Building Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_UNIQUE_BUILDING_TEMPLATE_DESCRIPTION">
+			<Text>Adds a civilization-unique building that replaces the Library.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_UNIQUE_NAME">
+			<Text>Template Academy</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_UNIQUE_DESCRIPTION">
+			<Text>Unique building. Replaces the Library. +4 [icon:YIELD_SCIENCE] Science and +2 [icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Babylon's signature is science. In Civ V it converted Great Scientist output / got bonus beakers;
+     the verified-effect equivalent here is +2 Science in every Settlement. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BABYLON_SCIENCE_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="Tooltip">LOC_TRAIT_CIVILIZATION_BABYLON_NAME</Argument>
+	</Modifier>
+</GameEffects>

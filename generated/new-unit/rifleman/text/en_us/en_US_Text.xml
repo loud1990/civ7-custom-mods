@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_RIFLEMAN_NAME"><Text>Unit: Rifleman</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_RIFLEMAN_DESCRIPTION"><Text>Classic industrial infantry.</Text></Row>
+		<Row Tag="LOC_UNIT_RIFLEMAN_NAME"><Text>Rifleman</Text></Row>
+		<Row Tag="LOC_UNIT_RIFLEMAN_DESCRIPTION"><Text>Disciplined ranks with rifled muskets.</Text></Row>
+	</EnglishText>
+</Database>

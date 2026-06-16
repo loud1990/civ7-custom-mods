@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_TRIREME_NAME"><Text>Unit: Trireme</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_TRIREME_DESCRIPTION"><Text>Classic ancient warship.</Text></Row>
+		<Row Tag="LOC_UNIT_TRIREME_NAME"><Text>Trireme</Text></Row>
+		<Row Tag="LOC_UNIT_TRIREME_DESCRIPTION"><Text>Three banks of oars and a bronze ram.</Text></Row>
+	</EnglishText>
+</Database>

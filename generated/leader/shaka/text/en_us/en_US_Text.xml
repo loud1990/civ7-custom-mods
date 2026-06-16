@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_SHAKA_NAME"><Text>Leader: Shaka</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_SHAKA_DESCRIPTION"><Text>The Zulu king who revolutionized war.</Text></Row>
+		<Row Tag="LOC_LEADER_SHAKA_NAME"><Text>Shaka</Text></Row>
+		<Row Tag="LOC_LEADER_SHAKA_DESCRIPTION"><Text>Forged a nation on the edge of the assegai.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_SHAKA_ABILITY_NAME"><Text>Amabutho</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_SHAKA_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_SHAKA_ANY"><Text>"Never leave an enemy behind, or it will rise again to fly at your throat."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_AKSUM_TOOLTIP"><Text>[B]Shaka[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_SONGHAI_TOOLTIP"><Text>[B]Shaka[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_SHAKA_CIVILIZATION_BUGANDA_TOOLTIP"><Text>[B]Shaka[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_THE_GREAT_LIGHTHOUSE_NAME"><Text>Wonder: The Great Lighthouse</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_THE_GREAT_LIGHTHOUSE_DESCRIPTION"><Text>The beacon of Alexandria, a classic naval wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_THE_GREAT_LIGHTHOUSE_NAME"><Text>The Great Lighthouse</Text></Row>
+		<Row Tag="LOC_BUILDING_THE_GREAT_LIGHTHOUSE_DESCRIPTION"><Text>+5 [icon:YIELD_GOLD] Gold here. +1 [icon:YIELD_GOLD] Gold in all Settlements. Best built on the coast.</Text></Row>
+	</EnglishText>
+</Database>

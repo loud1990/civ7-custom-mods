@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_TECH_HORSEBACK_RIDING_NAME"><Text>Tech: Horseback Riding</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_TECH_HORSEBACK_RIDING_DESCRIPTION"><Text>Classic Civ technology.</Text></Row>
+		<Row Tag="LOC_NODE_TECH_HORSEBACK_RIDING_NAME"><Text>Horseback Riding</Text></Row>
+	</EnglishText>
+</Database>

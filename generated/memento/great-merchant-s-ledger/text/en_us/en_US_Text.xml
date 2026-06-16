@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_MERCHANT_S_LEDGER_NAME"><Text>Memento: Great Merchant's Ledger</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_MERCHANT_S_LEDGER_DESCRIPTION"><Text>A nod to the Great Merchant.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_NAME"><Text>Great Merchant's Ledger</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_DESCRIPTION"><Text>Accounts balanced to the last coin.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_GOLD] Gold in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_UNLOCK_TITLE"><Text>Great Merchant's Ledger</Text></Row>
+	</EnglishText>
+</Database>

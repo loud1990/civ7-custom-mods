@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-crisis-template" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_LOU_CRISIS_TEMPLATE_NAME</Name>
+		<Description>LOC_MODULE_LOU_CRISIS_TEMPLATE_DESCRIPTION</Description>
+		<Authors>Your Name</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<!-- Crises are a late-game (typically Modern-age) system. -->
+		<Criteria id="modern-age">
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-crisis-template-game" scope="game" criteria="modern-age">
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/crisis.xml</Item>
+					<Item>data/crisis-gameeffects.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

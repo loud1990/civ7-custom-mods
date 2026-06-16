@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shell-scope civ rows so it appears in game setup. PATTERN: confirm column names against a
+     shipped civ's config.xml; shell-scope columns differ from game scope. -->
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE"
+		     CivilizationName="LOC_CIVILIZATION_LOU_TEMPLATE_NAME"
+		     CivilizationFullName="LOC_CIVILIZATION_LOU_TEMPLATE_NAME"
+		     CivilizationDescription="LOC_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION"
+		     CivilizationIcon="CIVILIZATION_LOU_TEMPLATE"
+		     Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<!-- Attribute chips on the civ card. -->
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" TagType="TAG_CIV_CULTURAL"/>
+	</CivilizationTags>
+	<!-- Description of the unique ability/unit/building shown on the civ select card. -->
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_LOU_TEMPLATE" Type="TRAIT_CIVILIZATION_LOU_TEMPLATE" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_NAME" Description="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

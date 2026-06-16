@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_LEADER_TEMPLATE_NAME"><Text>Leader Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_LEADER_TEMPLATE_DESCRIPTION"><Text>Adds a custom leader.</Text></Row>
+		<Row Tag="LOC_LEADER_LOU_TEMPLATE_NAME"><Text>Template Leader</Text></Row>
+		<Row Tag="LOC_LEADER_LOU_TEMPLATE_DESCRIPTION"><Text>A custom leader who favors a cultural path.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_NAME"><Text>Template Ability</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_DESCRIPTION">
+			<Text>[LIST][LI]+2 [icon:YIELD_CULTURE] Culture in all Settlements.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_LOU_TEMPLATE_ANY"><Text>"A fitting quote for your leader."</Text></Row>
+		<!-- Agenda (only needed if you bound the agenda modifier) -->
+		<Row Tag="LOC_DIPLOMACY_AGENDA_LEADER_LOU_TEMPLATE_NAME"><Text>Patron of the Arts</Text></Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_LEADER_LOU_TEMPLATE_DESC"><Text>Likes civilizations with high Culture; dislikes those with low Culture.</Text></Row>
+		<!-- Civ-bias tooltips -->
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_GREECE_TOOLTIP"><Text>[B]Template Leader[/B] is well suited to this civilization.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_NORMAN_TOOLTIP"><Text>[B]Template Leader[/B] is well suited to this civilization.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_LOU_TEMPLATE_CIVILIZATION_FRENCH_EMPIRE_TOOLTIP"><Text>[B]Template Leader[/B] is well suited to this civilization.</Text></Row>
+	</EnglishText>
+</Database>

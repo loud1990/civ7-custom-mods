@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_MUSKETMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_MUSKETMAN" Name="LOC_UNIT_MUSKETMAN_NAME" Description="LOC_UNIT_MUSKETMAN_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_MUSKETMAN" Combat="45"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_MUSKETMAN" YieldType="YIELD_PRODUCTION" Cost="160"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_MUSKETMAN" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+</Database>

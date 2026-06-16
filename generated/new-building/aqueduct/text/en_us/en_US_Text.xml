@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_AQUEDUCT_NAME"><Text>Building: Aqueduct</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_AQUEDUCT_DESCRIPTION"><Text>Classic growth building.</Text></Row>
+		<Row Tag="LOC_BUILDING_AQUEDUCT_NAME"><Text>Aqueduct</Text></Row>
+		<Row Tag="LOC_BUILDING_AQUEDUCT_DESCRIPTION"><Text>+2 [icon:YIELD_FOOD] Food. Carries fresh water to the city.</Text></Row>
+	</EnglishText>
+</Database>

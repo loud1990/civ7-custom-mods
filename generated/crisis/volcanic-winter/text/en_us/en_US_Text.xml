@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_VOLCANIC_WINTER_NAME"><Text>Crisis: Volcanic Winter</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_VOLCANIC_WINTER_DESCRIPTION"><Text>Ash chokes the skies.</Text></Row>
+		<Row Tag="LOC_CRISIS_VOLCANIC_WINTER_NAME"><Text>Volcanic Winter</Text></Row>
+		<Row Tag="LOC_CRISIS_VOLCANIC_WINTER_DESCRIPTION"><Text>-1 [icon:YIELD_FOOD] Food in all Settlements under the darkened sun.</Text></Row>
+	</EnglishText>
+</Database>

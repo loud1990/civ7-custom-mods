@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_CRISIS_TEMPLATE_NAME"><Text>Crisis Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_CRISIS_TEMPLATE_DESCRIPTION"><Text>Scaffold for a custom Modern-age crisis (UNCERTAIN — verify schema first).</Text></Row>
+		<Row Tag="LOC_CRISIS_LOU_TEMPLATE_NAME"><Text>The Template Crisis</Text></Row>
+		<Row Tag="LOC_CRISIS_LOU_TEMPLATE_DESCRIPTION"><Text>Unrest spreads across the world. -1 [icon:YIELD_HAPPINESS] Happiness in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

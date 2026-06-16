@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Game-scope civilization definition. PATTERN: civilizations are the most involved content type.
+     Copy a shipped Antiquity civ (Base/modules/age-antiquity/data/) and diff before shipping;
+     several columns/tables below are UNCERTAIN. -->
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_LOU_TEMPLATE" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_LOU_TEMPLATE" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE"
+		     Name="LOC_CIVILIZATION_LOU_TEMPLATE_NAME"
+		     Description="LOC_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION"
+		     Adjective="LOC_CIVILIZATION_LOU_TEMPLATE_ADJECTIVE"
+		     StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV"
+		     RandomCityNameDepth="10"/>
+	</Civilizations>
+	<!-- Civ unique ability, implemented as a trait + modifier. -->
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_LOU_TEMPLATE" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_NAME" Description="LOC_TRAIT_CIVILIZATION_LOU_TEMPLATE_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" TraitType="TRAIT_CIVILIZATION_LOU_TEMPLATE"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_LOU_TEMPLATE" ModifierId="LOU_CIV_TEMPLATE_ABILITY_MOD"/>
+	</TraitModifiers>
+	<!-- Age + attribute tags. UNCERTAIN exact tag ids; confirm against a shipped civ. -->
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" TagType="TAG_CIV_ANTIQUITY"/>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" TagType="TAG_CIV_CULTURAL"/>
+	</Civilization_Tags>
+	<!-- What this civ unlocks (its unique unit/building/civic). Define those in their own templates
+	     or here, then list them. UNCERTAIN: CivilizationItems vs ItemSets shape. -->
+	<CivilizationItems>
+		<!-- <Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" Type="UNIT_LOU_UNIQUE" Kind="KIND_UNIT"/> -->
+	</CivilizationItems>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_LOU_TEMPLATE" TerrainType="TERRAIN_GRASS" Score="20"/>
+	</StartBiasTerrains>
+</Database>

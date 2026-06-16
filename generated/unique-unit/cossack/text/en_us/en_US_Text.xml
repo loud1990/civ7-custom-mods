@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_COSSACK_NAME"><Text>Unit: Cossack (Russia)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_COSSACK_DESCRIPTION"><Text>Russia's frontier horsemen.</Text></Row>
+		<Row Tag="LOC_UNIT_COSSACK_NAME"><Text>Cossack</Text></Row>
+		<Row Tag="LOC_UNIT_COSSACK_DESCRIPTION"><Text>Tireless raiders of the steppe.</Text></Row>
+	</EnglishText>
+</Database>

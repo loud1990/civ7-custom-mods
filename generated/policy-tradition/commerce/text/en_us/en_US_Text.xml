@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_COMMERCE_NAME"><Text>Policy: Commerce</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_COMMERCE_DESCRIPTION"><Text>Civ V economy policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_COMMERCE_NAME"><Text>Commerce</Text></Row>
+		<Row Tag="LOC_TRADITION_COMMERCE_DESCRIPTION"><Text>+1 [icon:YIELD_GOLD] Gold in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

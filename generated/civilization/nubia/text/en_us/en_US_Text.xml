@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_NUBIA_NAME"><Text>Civilization: Nubia</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_NUBIA_DESCRIPTION"><Text>The Kingdom of Kush, archers of the Nile.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NUBIA_NAME"><Text>Nubia</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NUBIA_DESCRIPTION"><Text>Gold of the south and the finest bowmen of the age.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_NUBIA_ADJECTIVE"><Text>Nubian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_NUBIA_NAME"><Text>Ta-Seti</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_NUBIA_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

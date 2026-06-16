@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_HORSEMAN_NAME"><Text>Unit: Horseman</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_HORSEMAN_DESCRIPTION"><Text>Classic light cavalry.</Text></Row>
+		<Row Tag="LOC_UNIT_HORSEMAN_NAME"><Text>Horseman</Text></Row>
+		<Row Tag="LOC_UNIT_HORSEMAN_DESCRIPTION"><Text>Strikes fast and runs faster.</Text></Row>
+	</EnglishText>
+</Database>

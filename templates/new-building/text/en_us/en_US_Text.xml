@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_NEW_BUILDING_TEMPLATE_NAME">
+			<Text>New Building Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_NEW_BUILDING_TEMPLATE_DESCRIPTION">
+			<Text>Adds a custom Antiquity-age building.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_TEMPLATE_NAME">
+			<Text>Template Hall</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LOU_TEMPLATE_DESCRIPTION">
+			<Text>+2 [icon:YIELD_SCIENCE] Science. +1 [icon:YIELD_CULTURE] Culture in this city.</Text>
+		</Row>
+	</EnglishText>
+</Database>

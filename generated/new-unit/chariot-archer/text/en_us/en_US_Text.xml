@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_CHARIOT_ARCHER_NAME"><Text>Unit: Chariot Archer</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_CHARIOT_ARCHER_DESCRIPTION"><Text>Classic ancient mobile ranged unit.</Text></Row>
+		<Row Tag="LOC_UNIT_CHARIOT_ARCHER_NAME"><Text>Chariot Archer</Text></Row>
+		<Row Tag="LOC_UNIT_CHARIOT_ARCHER_DESCRIPTION"><Text>Fast bows on wheels.</Text></Row>
+	</EnglishText>
+</Database>

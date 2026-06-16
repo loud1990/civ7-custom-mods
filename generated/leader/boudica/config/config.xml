@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+		<Row LeaderType="LEADER_BOUDICA" LeaderName="LOC_LEADER_BOUDICA_NAME" LeaderDescription="LOC_LEADER_BOUDICA_DESCRIPTION" LeaderIcon="LEADER_BOUDICA"/>
+	</Leaders>
+	<LeaderItems>
+		<Row LeaderType="LEADER_BOUDICA" Type="TRAIT_LEADER_BOUDICA_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_BOUDICA_ABILITY_NAME" Description="LOC_TRAIT_LEADER_BOUDICA_ABILITY_DESCRIPTION"/>
+	</LeaderItems>
+	<LeaderTags>
+		<Row LeaderType="LEADER_BOUDICA" TagType="TAG_TRAIT_MILITARISTIC"/>
+		<Row LeaderType="LEADER_BOUDICA" TagType="TAG_GENDER_FEMALE"/>
+	</LeaderTags>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_BOUDICA" Quote="LOC_MAIN_CHAR_SELECT_LEADER_BOUDICA_ANY"/>
+	</LeaderQuotes>
+	<LeaderUnlocks>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_ROME" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_ROME_NAME" Description="LOC_CIVILIZATION_ROME_DESCRIPTION" Icon="CIVILIZATION_ROME"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_NORMAN" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_NORMAN_NAME" Description="LOC_CIVILIZATION_NORMAN_DESCRIPTION" Icon="CIVILIZATION_NORMAN"/>
+		<Row LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_FRENCH_EMPIRE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_FRENCH_EMPIRE_NAME" Description="LOC_CIVILIZATION_FRENCH_EMPIRE_DESCRIPTION" Icon="CIVILIZATION_FRENCH_EMPIRE"/>
+	</LeaderUnlocks>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_ROME" LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_ROME_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_NORMAN" LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_NORMAN_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+		<Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_FRENCH_EMPIRE" LeaderDomain="StandardLeaders" LeaderType="LEADER_BOUDICA" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_FRENCH_EMPIRE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+	</LeaderCivilizationBias>
+</Database>

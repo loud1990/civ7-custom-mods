@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_COSSACK" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_COSSACK" Name="LOC_UNIT_COSSACK_NAME" Description="LOC_UNIT_COSSACK_DESCRIPTION" BaseMoves="4" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_COSSACK" Combat="55"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_COSSACK" YieldType="YIELD_PRODUCTION" Cost="200"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_COSSACK" Tag="UNIT_CLASS_CAVALRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_COSSACK" ReplacesUnitType="UNIT_CAVALRY"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_RUSSIA" Type="UNIT_COSSACK" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

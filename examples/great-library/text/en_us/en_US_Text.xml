@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_GREAT_LIBRARY_NAME"><Text>Wonder: The Great Library</Text></Row>
+		<Row Tag="LOC_MODULE_GREAT_LIBRARY_DESCRIPTION"><Text>Adds the Great Library of Alexandria, a classic science wonder, to the Antiquity Age.</Text></Row>
+		<Row Tag="LOC_BUILDING_GREAT_LIBRARY_NAME"><Text>The Great Library</Text></Row>
+		<Row Tag="LOC_BUILDING_GREAT_LIBRARY_DESCRIPTION"><Text>+4 [icon:YIELD_SCIENCE] Science here. +1 [icon:YIELD_SCIENCE] Science in all Settlements. The knowledge of the ancient world, gathered under one roof.</Text></Row>
+	</EnglishText>
+</Database>

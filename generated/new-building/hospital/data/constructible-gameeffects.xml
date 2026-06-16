@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BUILDING_HOSPITAL_MOD" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">0</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_HOSPITAL_NAME</Argument>
+	</Modifier>
+</GameEffects>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_THE_PLAGUE_NAME"><Text>Crisis: The Plague</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_THE_PLAGUE_DESCRIPTION"><Text>The Black Death, a classic disaster.</Text></Row>
+		<Row Tag="LOC_CRISIS_THE_PLAGUE_NAME"><Text>The Plague</Text></Row>
+		<Row Tag="LOC_CRISIS_THE_PLAGUE_DESCRIPTION"><Text>-2 [icon:YIELD_HAPPINESS] Happiness in all Settlements as disease spreads.</Text></Row>
+	</EnglishText>
+</Database>

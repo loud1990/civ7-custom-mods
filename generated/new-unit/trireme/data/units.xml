@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_TRIREME" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_TRIREME" Name="LOC_UNIT_TRIREME_NAME" Description="LOC_UNIT_TRIREME_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_SEA" FormationClass="FORMATION_CLASS_NAVAL" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_TRIREME" Combat="25" RangedCombat="20" Range="1"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_TRIREME" YieldType="YIELD_PRODUCTION" Cost="80"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_TRIREME" Tag="UNIT_CLASS_NAVAL_RANGED"/>
+	</TypeTags>
+</Database>

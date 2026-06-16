@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_PERICLES_NAME"><Text>Leader: Pericles</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_PERICLES_DESCRIPTION"><Text>The statesman of Athens' golden age.</Text></Row>
+		<Row Tag="LOC_LEADER_PERICLES_NAME"><Text>Pericles</Text></Row>
+		<Row Tag="LOC_LEADER_PERICLES_DESCRIPTION"><Text>Raised democracy and the Parthenon together.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_PERICLES_ABILITY_NAME"><Text>Surrounded by Glory</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_PERICLES_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_CULTURE] Culture in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_PERICLES_ANY"><Text>"What you leave behind is not what is engraved in stone monuments, but what is woven into the lives of others."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_PERICLES_CIVILIZATION_GREECE_TOOLTIP"><Text>[B]Pericles[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_PERICLES_CIVILIZATION_NORMAN_TOOLTIP"><Text>[B]Pericles[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_PERICLES_CIVILIZATION_FRENCH_EMPIRE_TOOLTIP"><Text>[B]Pericles[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

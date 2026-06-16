@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bonus that distinguishes the unique from the building it replaces. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="BUILDING_LOU_UNIQUE_MODIFIER" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="Tooltip">LOC_BUILDING_LOU_UNIQUE_NAME</Argument>
+	</Modifier>
+</GameEffects>

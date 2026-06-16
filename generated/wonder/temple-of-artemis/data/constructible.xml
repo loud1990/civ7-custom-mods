@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="BUILDING_TEMPLE_OF_ARTEMIS" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="BUILDING_TEMPLE_OF_ARTEMIS" Name="LOC_BUILDING_TEMPLE_OF_ARTEMIS_NAME" Description="LOC_BUILDING_TEMPLE_OF_ARTEMIS_DESCRIPTION" ConstructibleClass="WONDER" Cost="350" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Buildings>
+		<Row ConstructibleType="BUILDING_TEMPLE_OF_ARTEMIS" PurchaseYield="YIELD_GOLD"/>
+	</Buildings>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="BUILDING_TEMPLE_OF_ARTEMIS" YieldType="YIELD_FOOD" YieldChange="4"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="BUILDING_TEMPLE_OF_ARTEMIS" DistrictType="DISTRICT_URBAN"/>
+	</Constructible_ValidDistricts>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="BUILDING_TEMPLE_OF_ARTEMIS" ModifierId="BUILDING_TEMPLE_OF_ARTEMIS_MOD"/>
+	</ConstructibleModifiers>
+</Database>

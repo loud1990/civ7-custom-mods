@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_TECH_CONSTRUCTION_NAME"><Text>Tech: Construction</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_TECH_CONSTRUCTION_DESCRIPTION"><Text>Classic Civ technology.</Text></Row>
+		<Row Tag="LOC_NODE_TECH_CONSTRUCTION_NAME"><Text>Construction</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CATAPULT_NAME"><Text>Unit: Catapult</Text></Row>
+		<Row Tag="LOC_MODULE_CATAPULT_DESCRIPTION"><Text>Adds the classic Catapult siege unit to the Antiquity Age.</Text></Row>
+		<Row Tag="LOC_UNIT_CATAPULT_NAME"><Text>Catapult</Text></Row>
+		<Row Tag="LOC_UNIT_CATAPULT_DESCRIPTION"><Text>Ancient siege engine. Powerful [icon:COMBAT_RANGED] Bombard against city defenses, but vulnerable in melee and slow to move. Set up, take aim, and bring down the walls.</Text></Row>
+	</EnglishText>
+</Database>

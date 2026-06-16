@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_MINUTEMAN_NAME"><Text>Unit: Minuteman (America)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_MINUTEMAN_DESCRIPTION"><Text>America's citizen-soldiers.</Text></Row>
+		<Row Tag="LOC_UNIT_MINUTEMAN_NAME"><Text>Minuteman</Text></Row>
+		<Row Tag="LOC_UNIT_MINUTEMAN_DESCRIPTION"><Text>Ready to fight at a minute's notice, deadly on home soil.</Text></Row>
+	</EnglishText>
+</Database>

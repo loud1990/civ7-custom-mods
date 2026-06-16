@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_NODE_TECH_BRONZE_WORKING_NAME"><Text>Tech: Bronze Working</Text></Row>
+		<Row Tag="LOC_MODULE_NODE_TECH_BRONZE_WORKING_DESCRIPTION"><Text>Classic Civ technology.</Text></Row>
+		<Row Tag="LOC_NODE_TECH_BRONZE_WORKING_NAME"><Text>Bronze Working</Text></Row>
+	</EnglishText>
+</Database>

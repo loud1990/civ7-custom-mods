@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_HOPLITE" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_HOPLITE" Name="LOC_UNIT_HOPLITE_NAME" Description="LOC_UNIT_HOPLITE_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_HOPLITE" Combat="32"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_HOPLITE" YieldType="YIELD_PRODUCTION" Cost="90"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_HOPLITE" Tag="UNIT_CLASS_ANTI_CAVALRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_HOPLITE" ReplacesUnitType="UNIT_SPEARMAN"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_GREECE" Type="UNIT_HOPLITE" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

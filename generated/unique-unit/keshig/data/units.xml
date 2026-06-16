@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_KESHIG" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_KESHIG" Name="LOC_UNIT_KESHIG_NAME" Description="LOC_UNIT_KESHIG_DESCRIPTION" BaseMoves="4" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_KESHIG" Combat="25" RangedCombat="34" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_KESHIG" YieldType="YIELD_PRODUCTION" Cost="110"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_KESHIG" Tag="UNIT_CLASS_RANGED"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_KESHIG" ReplacesUnitType="UNIT_ARCHER"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_MONGOLIA" Type="UNIT_KESHIG" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

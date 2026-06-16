@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_SUMERIA" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_SUMERIA" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" Name="LOC_CIVILIZATION_SUMERIA_NAME" Description="LOC_CIVILIZATION_SUMERIA_DESCRIPTION" Adjective="LOC_CIVILIZATION_SUMERIA_ADJECTIVE" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_SUMERIA" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_SUMERIA_NAME" Description="LOC_TRAIT_CIVILIZATION_SUMERIA_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" TraitType="TRAIT_CIVILIZATION_SUMERIA"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_SUMERIA" ModifierId="CIVILIZATION_SUMERIA_ABILITY_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" TagType="TAG_CIV_ANTIQUITY"/>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" TagType="TAG_CIV_SCIENTIFIC"/>
+	</Civilization_Tags>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" TerrainType="TERRAIN_GRASS" Score="20"/>
+	</StartBiasTerrains>
+</Database>

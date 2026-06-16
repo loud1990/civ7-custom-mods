@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_THE_ORACLE_NAME"><Text>Wonder: The Oracle</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_THE_ORACLE_DESCRIPTION"><Text>The prophetic temple, a classic early wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_THE_ORACLE_NAME"><Text>The Oracle</Text></Row>
+		<Row Tag="LOC_BUILDING_THE_ORACLE_DESCRIPTION"><Text>+4 [icon:YIELD_CULTURE] Culture here. +1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text></Row>
+	</EnglishText>
+</Database>

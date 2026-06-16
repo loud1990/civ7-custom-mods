@@ -1,0 +1,25 @@
+[project]
+name = "civ7-custom-mods"
+version = "0.1.0"
+description = "Reusable base templates and generated examples for Civilization VII mods."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = [
+  "ruff",
+  "pytest",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["generated", "examples", "templates"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# Generated XML is emitted via long f-string literals that can't be meaningfully wrapped;
+# the formatter still governs code structure.
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

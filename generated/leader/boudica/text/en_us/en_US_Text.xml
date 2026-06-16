@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_BOUDICA_NAME"><Text>Leader: Boudica</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_BOUDICA_DESCRIPTION"><Text>The Celtic queen who defied Rome.</Text></Row>
+		<Row Tag="LOC_LEADER_BOUDICA_NAME"><Text>Boudica</Text></Row>
+		<Row Tag="LOC_LEADER_BOUDICA_DESCRIPTION"><Text>Led a rebellion that shook an empire.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_BOUDICA_ABILITY_NAME"><Text>Rally the Clans</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_BOUDICA_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_BOUDICA_ANY"><Text>"If you weigh well the strengths of our armies, you will see that we must conquer or die."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_ROME_TOOLTIP"><Text>[B]Boudica[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_NORMAN_TOOLTIP"><Text>[B]Boudica[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_BOUDICA_CIVILIZATION_FRENCH_EMPIRE_TOOLTIP"><Text>[B]Boudica[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

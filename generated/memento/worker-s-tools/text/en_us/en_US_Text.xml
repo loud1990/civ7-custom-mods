@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_WORKER_S_TOOLS_NAME"><Text>Memento: Worker's Tools</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_WORKER_S_TOOLS_DESCRIPTION"><Text>A nod to the Worker/Builder, removed in Civ VII.</Text></Row>
+		<Row Tag="LOC_MEMENTO_WORKER_S_TOOLS_NAME"><Text>Worker's Tools</Text></Row>
+		<Row Tag="LOC_MEMENTO_WORKER_S_TOOLS_DESCRIPTION"><Text>Hardened by generations of labor.</Text></Row>
+		<Row Tag="LOC_MEMENTO_WORKER_S_TOOLS_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_WORKER_S_TOOLS_UNLOCK_TITLE"><Text>Worker's Tools</Text></Row>
+	</EnglishText>
+</Database>

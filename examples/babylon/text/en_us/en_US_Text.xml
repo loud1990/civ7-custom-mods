@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BABYLON_NAME"><Text>Civilization: Babylon</Text></Row>
+		<Row Tag="LOC_MODULE_BABYLON_DESCRIPTION"><Text>Adds Babylon, the classic science civilization, to the Antiquity Age.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BABYLON_NAME"><Text>Babylon</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BABYLON_DESCRIPTION"><Text>Cradle of writing, astronomy, and law. Babylon races ahead in Science.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_BABYLON_ADJECTIVE"><Text>Babylonian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BABYLON_NAME"><Text>Enuma Anu Enlil</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BABYLON_DESCRIPTION">
+			<Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[LI]Unlocks the unique [B]Bowman[/B] (replaces the Archer).[/LIST]</Text>
+		</Row>
+		<!-- Bowman strings referenced from config CivilizationItems; full unit defined in the bowman example. -->
+		<Row Tag="LOC_UNIT_BOWMAN_NAME"><Text>Bowman</Text></Row>
+		<Row Tag="LOC_UNIT_BOWMAN_DESCRIPTION"><Text>Babylonian unique unit. Replaces the Archer with superior defense.</Text></Row>
+	</EnglishText>
+</Database>

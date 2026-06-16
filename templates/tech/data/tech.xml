@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A new technology = a node on the Antiquity TECH progression tree.
+     PATTERN/UNCERTAIN: node Kind, the prereq table name, and how the node is placed on the tree
+     grid are not confirmed in this project's research. Mirror a shipped tech node before shipping. -->
+<Database>
+	<Types>
+		<Row Type="NODE_TECH_LOU_TEMPLATE" Kind="KIND_TREE_NODE"/>
+	</Types>
+	<ProgressionTreeNodes>
+		<Row ProgressionTreeNodeType="NODE_TECH_LOU_TEMPLATE"
+		     ProgressionTree="TREE_TECH_ANTIQUITY"
+		     Name="LOC_NODE_TECH_LOU_TEMPLATE_NAME"
+		     Cost="80"/>
+	</ProgressionTreeNodes>
+	<!-- What researching the node grants. Point at a unit/building/constructible you defined. -->
+	<ProgressionTreeNodeUnlocks>
+		<Row ProgressionTreeNodeType="NODE_TECH_LOU_TEMPLATE" TargetType="UNIT_LOU_TEMPLATE" TargetKind="KIND_UNIT"/>
+	</ProgressionTreeNodeUnlocks>
+	<!-- Prerequisite node(s) so it sits in the tree after an existing tech. -->
+	<ProgressionTreePrereqs>
+		<Row Node="NODE_TECH_LOU_TEMPLATE" PrereqNode="NODE_TECH_WRITING"/>
+	</ProgressionTreePrereqs>
+</Database>

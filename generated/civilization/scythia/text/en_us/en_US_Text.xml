@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_SCYTHIA_NAME"><Text>Civilization: Scythia</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_SCYTHIA_DESCRIPTION"><Text>The horse lords of the steppe.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SCYTHIA_NAME"><Text>Scythia</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SCYTHIA_DESCRIPTION"><Text>Masters of the bow and the open plain.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SCYTHIA_ADJECTIVE"><Text>Scythian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_SCYTHIA_NAME"><Text>People of the Steppe</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_SCYTHIA_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_PRODUCTION] Production in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

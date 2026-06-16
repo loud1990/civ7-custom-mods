@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_SUMERIA_NAME"><Text>Civilization: Sumeria</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_SUMERIA_DESCRIPTION"><Text>The first civilization, cradle of writing.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SUMERIA_NAME"><Text>Sumeria</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SUMERIA_DESCRIPTION"><Text>Between two rivers, history began.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_SUMERIA_ADJECTIVE"><Text>Sumerian</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_SUMERIA_NAME"><Text>Epic of Gilgamesh</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_SUMERIA_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_SCIENCE] Science in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

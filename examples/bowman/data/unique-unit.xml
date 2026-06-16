@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Bowman: Babylon's classic unique unit (Civ V), a tougher early ranged unit that replaces
+     the Archer. PATTERN/UNCERTAIN: confirm the replacement + civ-binding tables against a shipped
+     unique unit. Requires the Babylon civ example (defines CIVILIZATION_BABYLON). -->
+<Database>
+	<Types>
+		<Row Type="UNIT_BOWMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_BOWMAN"
+		     Name="LOC_UNIT_BOWMAN_NAME"
+		     Description="LOC_UNIT_BOWMAN_DESCRIPTION"
+		     BaseMoves="2"
+		     BaseSightRange="2"
+		     Domain="DOMAIN_LAND"
+		     FormationClass="FORMATION_CLASS_LAND_COMBAT"
+		     CoreClass="CORE_CLASS_MILITARY"
+		     ZoneOfControl="true"/>
+	</Units>
+	<!-- Stronger than the base Archer in both melee defense and ranged attack. -->
+	<Unit_Stats>
+		<Row UnitType="UNIT_BOWMAN" Combat="20" RangedCombat="28" Range="2"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_BOWMAN" YieldType="YIELD_PRODUCTION" Cost="65"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_BOWMAN" Tag="UNIT_CLASS_RANGED"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_BOWMAN" ReplacesUnitType="UNIT_ARCHER"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_BABYLON" Type="UNIT_BOWMAN" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

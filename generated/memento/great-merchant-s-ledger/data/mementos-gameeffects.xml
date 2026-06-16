@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+	<Modifier id="MEMENTO_GREAT_MERCHANT_S_LEDGER_MODIFIER" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_GOLD</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_NAME</Argument>
+		<String context="Preview">LOC_MEMENTO_GREAT_MERCHANT_S_LEDGER_FUNCTIONAL_DESCRIPTION</String>
+	</Modifier>
+</GameEffects>

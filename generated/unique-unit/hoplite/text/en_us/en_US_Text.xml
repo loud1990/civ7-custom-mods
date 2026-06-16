@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_HOPLITE_NAME"><Text>Unit: Hoplite (Greece)</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_HOPLITE_DESCRIPTION"><Text>Greece's phalanx infantry.</Text></Row>
+		<Row Tag="LOC_UNIT_HOPLITE_NAME"><Text>Hoplite</Text></Row>
+		<Row Tag="LOC_UNIT_HOPLITE_DESCRIPTION"><Text>Shoulder to shoulder, shield to shield.</Text></Row>
+	</EnglishText>
+</Database>

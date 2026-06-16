@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_MEMENTO_TEMPLATE_NAME">
+			<Text>Memento Template</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_LOU_MEMENTO_TEMPLATE_DESCRIPTION">
+			<Text>Adds a custom memento.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LOU_TEMPLATE_NAME">
+			<Text>Template Memento</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LOU_TEMPLATE_DESCRIPTION">
+			<Text>A keepsake from a storied past. (Flavor text describing the memento.)</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LOU_TEMPLATE_FUNCTIONAL_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LOU_TEMPLATE_UNLOCK_TITLE">
+			<Text>Template Memento</Text>
+		</Row>
+	</EnglishText>
+</Database>

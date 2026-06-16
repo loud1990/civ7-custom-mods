@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A new buildable land melee unit. PATTERN: confirm Units/Unit_Stats/Unit_Costs columns against
+     a shipped unit (e.g. UNIT_WARRIOR) in Base/modules/age-antiquity/data/. -->
+<Database>
+	<Types>
+		<Row Type="UNIT_LOU_TEMPLATE" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_LOU_TEMPLATE"
+		     Name="LOC_UNIT_LOU_TEMPLATE_NAME"
+		     Description="LOC_UNIT_LOU_TEMPLATE_DESCRIPTION"
+		     BaseMoves="2"
+		     BaseSightRange="2"
+		     Domain="DOMAIN_LAND"
+		     FormationClass="FORMATION_CLASS_LAND_COMBAT"
+		     CoreClass="CORE_CLASS_MILITARY"
+		     ZoneOfControl="true"/>
+	</Units>
+	<!-- Combat for melee. For ranged use RangedCombat + Range; for siege use Bombard. -->
+	<Unit_Stats>
+		<Row UnitType="UNIT_LOU_TEMPLATE" Combat="25"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_LOU_TEMPLATE" YieldType="YIELD_PRODUCTION" Cost="90"/>
+	</Unit_Costs>
+	<!-- Class tags drive promotions, counters, and which techs/civics can buff the unit. -->
+	<TypeTags>
+		<Row Type="UNIT_LOU_TEMPLATE" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+	<!-- Make it trainable from the start. To gate behind a tech instead, remove this and add a
+	     ProgressionTreeNodeUnlocks row in a tech node (see the tech template). -->
+	<!-- UNCERTAIN: exact "available from game start" mechanism; many units are unlocked by a tree node. -->
+</Database>

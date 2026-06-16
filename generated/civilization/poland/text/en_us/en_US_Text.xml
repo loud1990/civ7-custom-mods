@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CIVILIZATION_POLAND_NAME"><Text>Civilization: Poland</Text></Row>
+		<Row Tag="LOC_MODULE_CIVILIZATION_POLAND_DESCRIPTION"><Text>The Commonwealth of the winged hussars.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_POLAND_NAME"><Text>Poland</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_POLAND_DESCRIPTION"><Text>Faith and cavalry held the gates of Europe.</Text></Row>
+		<Row Tag="LOC_CIVILIZATION_POLAND_ADJECTIVE"><Text>Polish</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_POLAND_NAME"><Text>Golden Liberty</Text></Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_POLAND_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_CULTURE] Culture in all Settlements.[/LIST]</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_PROPHET_S_RELIC_NAME"><Text>Memento: Great Prophet's Relic</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_PROPHET_S_RELIC_DESCRIPTION"><Text>A nod to the Great Prophet.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_PROPHET_S_RELIC_NAME"><Text>Great Prophet's Relic</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_PROPHET_S_RELIC_DESCRIPTION"><Text>A reliquary of beaten gold.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_PROPHET_S_RELIC_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_HAPPINESS] Happiness in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_PROPHET_S_RELIC_UNLOCK_TITLE"><Text>Great Prophet's Relic</Text></Row>
+	</EnglishText>
+</Database>

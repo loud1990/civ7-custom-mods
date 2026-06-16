@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-civic-civil-service" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_NODE_CIVIC_CIVIL_SERVICE_NAME</Name>
+		<Description>LOC_MODULE_NODE_CIVIC_CIVIL_SERVICE_DESCRIPTION</Description>
+		<Authors>Lou DiLuzio</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="antiquity-age">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-civic-civil-service-game" scope="game" criteria="antiquity-age">
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/civic.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

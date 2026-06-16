@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Great Engineers rushed Wonders, so this grants empire-wide Production. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="MEMENTO_GREAT_ENGINEER_MODIFIER" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_MEMENTO_GREAT_ENGINEER_NAME</Argument>
+		<String context="Preview">LOC_MEMENTO_GREAT_ENGINEER_FUNCTIONAL_DESCRIPTION</String>
+	</Modifier>
+</GameEffects>

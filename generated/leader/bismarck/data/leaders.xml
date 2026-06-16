@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="LEADER_BISMARCK" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_BISMARCK_ABILITY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_BISMARCK" Name="LOC_LEADER_BISMARCK_NAME" IsMajorLeader="true" AITargetCityPercentage="75" InheritFrom="LEADER_DEFAULT"/>
+	</Leaders>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_BISMARCK" TraitType="TRAIT_LEADER_BISMARCK_ABILITY"/>
+		<Row LeaderType="LEADER_BISMARCK" TraitType="TRAIT_LEADER_ATTRIBUTE_MILITARISTIC"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_BISMARCK_ABILITY" InternalOnly="true" Name="LOC_TRAIT_LEADER_BISMARCK_ABILITY_NAME" Description="LOC_TRAIT_LEADER_BISMARCK_ABILITY_DESCRIPTION"/>
+	</Traits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_BISMARCK_ABILITY" ModifierId="LEADER_BISMARCK_ABILITY_MOD"/>
+	</TraitModifiers>
+	<TypeQuotes>
+		<Row Type="LEADER_BISMARCK" Quote="LOC_MAIN_CHAR_SELECT_LEADER_BISMARCK_ANY"/>
+	</TypeQuotes>
+</Database>

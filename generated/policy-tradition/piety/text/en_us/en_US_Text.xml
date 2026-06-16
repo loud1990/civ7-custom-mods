@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_TRADITION_PIETY_NAME"><Text>Policy: Piety</Text></Row>
+		<Row Tag="LOC_MODULE_TRADITION_PIETY_DESCRIPTION"><Text>Civ V faith policy tree.</Text></Row>
+		<Row Tag="LOC_TRADITION_PIETY_NAME"><Text>Piety</Text></Row>
+		<Row Tag="LOC_TRADITION_PIETY_DESCRIPTION"><Text>+1 [icon:YIELD_HAPPINESS] Happiness in all Settlements while slotted.</Text></Row>
+	</EnglishText>
+</Database>

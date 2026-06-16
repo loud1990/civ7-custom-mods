@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_KHMER_BARAY_NAME"><Text>Building: Khmer Baray</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_KHMER_BARAY_DESCRIPTION"><Text>Khmer's vast irrigation reservoir.</Text></Row>
+		<Row Tag="LOC_BUILDING_KHMER_BARAY_NAME"><Text>Khmer Baray</Text></Row>
+		<Row Tag="LOC_BUILDING_KHMER_BARAY_DESCRIPTION"><Text>Unique building (Khmer). Replaces the Granary. +4 [icon:YIELD_FOOD] Food.</Text></Row>
+	</EnglishText>
+</Database>

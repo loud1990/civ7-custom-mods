@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="CIVILIZATION_BRAZIL" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_BRAZIL" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_BRAZIL" Name="LOC_CIVILIZATION_BRAZIL_NAME" Description="LOC_CIVILIZATION_BRAZIL_DESCRIPTION" Adjective="LOC_CIVILIZATION_BRAZIL_ADJECTIVE" StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV" RandomCityNameDepth="10"/>
+	</Civilizations>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_BRAZIL" InternalOnly="true" Name="LOC_TRAIT_CIVILIZATION_BRAZIL_NAME" Description="LOC_TRAIT_CIVILIZATION_BRAZIL_DESCRIPTION"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_BRAZIL" TraitType="TRAIT_CIVILIZATION_BRAZIL"/>
+	</CivilizationTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_CIVILIZATION_BRAZIL" ModifierId="CIVILIZATION_BRAZIL_ABILITY_MOD"/>
+	</TraitModifiers>
+	<Civilization_Tags>
+		<Row CivilizationType="CIVILIZATION_BRAZIL" TagType="TAG_CIV_MODERN"/>
+		<Row CivilizationType="CIVILIZATION_BRAZIL" TagType="TAG_CIV_CULTURAL"/>
+	</Civilization_Tags>
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_BRAZIL" TerrainType="TERRAIN_GRASS" Score="20"/>
+	</StartBiasTerrains>
+</Database>

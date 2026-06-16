@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" CivilizationName="LOC_CIVILIZATION_SUMERIA_NAME" CivilizationFullName="LOC_CIVILIZATION_SUMERIA_NAME" CivilizationDescription="LOC_CIVILIZATION_SUMERIA_DESCRIPTION" CivilizationIcon="CIVILIZATION_SUMERIA" Domain="AntiquityAgeCivilizations"/>
+	</Civilizations>
+	<CivilizationTags>
+		<Row CivilizationType="CIVILIZATION_SUMERIA" TagType="TAG_CIV_SCIENTIFIC"/>
+	</CivilizationTags>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_SUMERIA" Type="TRAIT_CIVILIZATION_SUMERIA" Kind="KIND_TRAIT" Name="LOC_TRAIT_CIVILIZATION_SUMERIA_NAME" Description="LOC_TRAIT_CIVILIZATION_SUMERIA_DESCRIPTION"/>
+	</CivilizationItems>
+</Database>

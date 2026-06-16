@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The leader ability + optional agenda. VERIFIED wrapper syntax. -->
+<GameEffects xmlns="GameEffects">
+	<!-- ABILITY: +2 Culture in all Settlements (swap for any verified effect in the schema ref). -->
+	<Modifier id="LOU_TEMPLATE_ABILITY_MOD" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="Tooltip">LOC_TRAIT_LEADER_LOU_TEMPLATE_ABILITY_NAME</Argument>
+	</Modifier>
+
+	<!-- AGENDA (AI diplomacy personality). VERIFIED working (Cromwell). Bind it by adding a
+	     TraitModifiers row for LOU_TEMPLATE_AGENDA_MOD in data/leaders.xml. Optional. -->
+	<Modifier id="LOU_TEMPLATE_AGENDA_MOD" collection="COLLECTION_OWNER" effect="EFFECT_DIPLOMACY_AGENDA_ON_DISPERSE_IP">
+		<String context="Name">LOC_DIPLOMACY_AGENDA_LEADER_LOU_TEMPLATE_NAME</String>
+		<Argument name="ModName">LOC_DIPLOMACY_AGENDA_LEADER_LOU_TEMPLATE_NAME</Argument>
+		<Argument name="Tooltip">LOC_DIPLOMACY_AGENDA_LEADER_LOU_TEMPLATE_DESC</Argument>
+		<Argument name="WeightType">DIPLOMACY_AGENDA_COMPARE_YIELD_TYPE</Argument>
+		<Argument name="FirstMeetDelay">20</Argument>
+		<Argument name="UpdateFreq">10</Argument>
+		<Argument name="AwardTo1">DIPLOMACY_AGENDA_AWARD_HIGHEST</Argument>
+		<Argument name="AwardAmtType1">DIPLOMACY_AGENDA_AMT_MEDIUM</Argument>
+		<Argument name="Arg1">YIELD_CULTURE</Argument>
+		<Argument name="AwardTo2">DIPLOMACY_AGENDA_AWARD_LOWEST</Argument>
+		<Argument name="AwardAmtType2">DIPLOMACY_AGENDA_NEG_AMT_MEDIUM</Argument>
+		<Argument name="NotifyMessage">LOC_NOTIFICATION_DIPLOMATIC_AGENDA_DEFAULT_MESSAGE</Argument>
+		<Argument name="NotifySummary">LOC_NOTIFICATION_DIPLOMATIC_AGENDA_DEFAULT_SUMMARY</Argument>
+	</Modifier>
+</GameEffects>

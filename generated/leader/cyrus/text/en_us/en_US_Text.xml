@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LEADER_CYRUS_NAME"><Text>Leader: Cyrus</Text></Row>
+		<Row Tag="LOC_MODULE_LEADER_CYRUS_DESCRIPTION"><Text>The founder of the Persian Empire.</Text></Row>
+		<Row Tag="LOC_LEADER_CYRUS_NAME"><Text>Cyrus</Text></Row>
+		<Row Tag="LOC_LEADER_CYRUS_DESCRIPTION"><Text>Conqueror and liberator in equal measure.</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_CYRUS_ABILITY_NAME"><Text>Tolerant Conqueror</Text></Row>
+		<Row Tag="LOC_TRAIT_LEADER_CYRUS_ABILITY_DESCRIPTION"><Text>[LIST][LI]+2 [icon:YIELD_GOLD] Gold in all Settlements.[/LIST]</Text></Row>
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_CYRUS_ANY"><Text>"You cannot be buried in obscurity: you are exposed upon a grand theatre to the view of the world."</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_PERSIA_TOOLTIP"><Text>[B]Cyrus[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_MONGOLIA_TOOLTIP"><Text>[B]Cyrus[/B] leads this civilization well.</Text></Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_LEADER_CYRUS_CIVILIZATION_RUSSIA_TOOLTIP"><Text>[B]Cyrus[/B] leads this civilization well.</Text></Row>
+	</EnglishText>
+</Database>

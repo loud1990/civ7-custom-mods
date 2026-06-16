@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_MISSISSIPPIAN_GREAT_MOUND_NAME"><Text>Building: Mississippian Great Mound</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_MISSISSIPPIAN_GREAT_MOUND_DESCRIPTION"><Text>The Mississippian earthwork temple.</Text></Row>
+		<Row Tag="LOC_BUILDING_MISSISSIPPIAN_GREAT_MOUND_NAME"><Text>Mississippian Great Mound</Text></Row>
+		<Row Tag="LOC_BUILDING_MISSISSIPPIAN_GREAT_MOUND_DESCRIPTION"><Text>Unique building (Mississippian). Replaces the Monument. +3 [icon:YIELD_CULTURE] Culture.</Text></Row>
+	</EnglishText>
+</Database>

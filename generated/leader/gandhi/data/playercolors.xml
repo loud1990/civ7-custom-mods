@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_GANDHI</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_STANDARD_GREEN_LT</PrimaryColor>
+			<SecondaryColor>COLOR_STANDARD_ORANGE_LT</SecondaryColor>
+		</Row>
+	</PlayerColors>
+</Database>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Montezuma: the legendary warmonger from Civ IV/V/VI, absent from Civ VII's base leader roster.
+     VERIFIED leader pattern (Ada Lovelace / Cromwell). -->
+<Database>
+	<Types>
+		<Row Type="LEADER_MONTEZUMA" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_MONTEZUMA_ABILITY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_MONTEZUMA" Name="LOC_LEADER_MONTEZUMA_NAME" IsMajorLeader="true" AITargetCityPercentage="100" InheritFrom="LEADER_DEFAULT"/>
+	</Leaders>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_MONTEZUMA" TraitType="TRAIT_LEADER_MONTEZUMA_ABILITY"/>
+		<Row LeaderType="LEADER_MONTEZUMA" TraitType="TRAIT_LEADER_ATTRIBUTE_MILITARISTIC"/>
+		<Row LeaderType="LEADER_MONTEZUMA" TraitType="TRAIT_AQ_MILITARY_VICTORY"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_MONTEZUMA_ABILITY" InternalOnly="true" Name="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_NAME" Description="LOC_TRAIT_LEADER_MONTEZUMA_ABILITY_DESCRIPTION"/>
+	</Traits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_MONTEZUMA_ABILITY" ModifierId="MONTEZUMA_COMBAT_MOD"/>
+		<Row TraitType="TRAIT_LEADER_MONTEZUMA_ABILITY" ModifierId="MONTEZUMA_CULTURE_MOD"/>
+		<Row TraitType="TRAIT_LEADER_MONTEZUMA_ABILITY" ModifierId="MONTEZUMA_AGENDA_MOD"/>
+	</TraitModifiers>
+	<StartBiasBiomes>
+		<Row LeaderType="LEADER_MONTEZUMA" BiomeType="BIOME_TROPICAL" Score="15"/>
+	</StartBiasBiomes>
+	<TypeQuotes>
+		<Row Type="LEADER_MONTEZUMA" Quote="LOC_MAIN_CHAR_SELECT_LEADER_MONTEZUMA_ANY"/>
+	</TypeQuotes>
+</Database>

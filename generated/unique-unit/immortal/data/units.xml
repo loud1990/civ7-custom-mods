@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_IMMORTAL" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_IMMORTAL" Name="LOC_UNIT_IMMORTAL_NAME" Description="LOC_UNIT_IMMORTAL_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_IMMORTAL" Combat="30"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_IMMORTAL" YieldType="YIELD_PRODUCTION" Cost="90"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_IMMORTAL" Tag="UNIT_CLASS_ANTI_CAVALRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_IMMORTAL" ReplacesUnitType="UNIT_SPEARMAN"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_PERSIA" Type="UNIT_IMMORTAL" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

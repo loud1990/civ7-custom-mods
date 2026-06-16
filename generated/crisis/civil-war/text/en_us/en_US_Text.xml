@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_CRISIS_CIVIL_WAR_NAME"><Text>Crisis: Civil War</Text></Row>
+		<Row Tag="LOC_MODULE_CRISIS_CIVIL_WAR_DESCRIPTION"><Text>The empire turns on itself.</Text></Row>
+		<Row Tag="LOC_CRISIS_CIVIL_WAR_NAME"><Text>Civil War</Text></Row>
+		<Row Tag="LOC_CRISIS_CIVIL_WAR_DESCRIPTION"><Text>-2 [icon:YIELD_HAPPINESS] Happiness in all Settlements during the strife.</Text></Row>
+	</EnglishText>
+</Database>

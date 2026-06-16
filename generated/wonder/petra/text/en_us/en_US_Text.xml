@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_BUILDING_PETRA_NAME"><Text>Wonder: Petra</Text></Row>
+		<Row Tag="LOC_MODULE_BUILDING_PETRA_DESCRIPTION"><Text>The desert trade city, a classic Civ V/VI wonder.</Text></Row>
+		<Row Tag="LOC_BUILDING_PETRA_NAME"><Text>Petra</Text></Row>
+		<Row Tag="LOC_BUILDING_PETRA_DESCRIPTION"><Text>+4 [icon:YIELD_GOLD] Gold here. +1 [icon:YIELD_GOLD] Gold in all Settlements. The rose-red city carved from the cliffs.</Text></Row>
+	</EnglishText>
+</Database>

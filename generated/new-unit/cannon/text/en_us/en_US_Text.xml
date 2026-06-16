@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_UNIT_CANNON_NAME"><Text>Unit: Cannon</Text></Row>
+		<Row Tag="LOC_MODULE_UNIT_CANNON_DESCRIPTION"><Text>Classic gunpowder siege.</Text></Row>
+		<Row Tag="LOC_UNIT_CANNON_NAME"><Text>Cannon</Text></Row>
+		<Row Tag="LOC_UNIT_CANNON_DESCRIPTION"><Text>The thunder that ended the age of castles.</Text></Row>
+	</EnglishText>
+</Database>

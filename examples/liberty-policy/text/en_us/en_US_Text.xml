@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LIBERTY_NAME"><Text>Policy: Liberty</Text></Row>
+		<Row Tag="LOC_MODULE_LIBERTY_DESCRIPTION"><Text>Adds Liberty, a classic Civ V social policy, as a Civ VII tradition focused on growth and expansion.</Text></Row>
+		<Row Tag="LOC_TRADITION_LIBERTY_NAME"><Text>Liberty</Text></Row>
+		<Row Tag="LOC_TRADITION_LIBERTY_DESCRIPTION"><Text>+1 [icon:YIELD_FOOD] Food in all Settlements while slotted. The freedom to grow and spread far and wide.</Text></Row>
+	</EnglishText>
+</Database>

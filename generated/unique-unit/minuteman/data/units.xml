@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="UNIT_MINUTEMAN" Kind="KIND_UNIT"/>
+	</Types>
+	<Units>
+		<Row UnitType="UNIT_MINUTEMAN" Name="LOC_UNIT_MINUTEMAN_NAME" Description="LOC_UNIT_MINUTEMAN_DESCRIPTION" BaseMoves="2" BaseSightRange="2" Domain="DOMAIN_LAND" FormationClass="FORMATION_CLASS_LAND_COMBAT" CoreClass="CORE_CLASS_MILITARY" ZoneOfControl="true"/>
+	</Units>
+	<Unit_Stats>
+		<Row UnitType="UNIT_MINUTEMAN" Combat="50"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		<Row UnitType="UNIT_MINUTEMAN" YieldType="YIELD_PRODUCTION" Cost="160"/>
+	</Unit_Costs>
+	<TypeTags>
+		<Row Type="UNIT_MINUTEMAN" Tag="UNIT_CLASS_INFANTRY"/>
+	</TypeTags>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_MINUTEMAN" ReplacesUnitType="UNIT_INFANTRY"/>
+	</UnitReplaces>
+	<CivilizationItems>
+		<Row CivilizationType="CIVILIZATION_AMERICA" Type="UNIT_MINUTEMAN" Kind="KIND_UNIT"/>
+	</CivilizationItems>
+</Database>

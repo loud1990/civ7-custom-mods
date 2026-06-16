@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_ARTIST_S_PALETTE_NAME"><Text>Memento: Great Artist's Palette</Text></Row>
+		<Row Tag="LOC_MODULE_MEMENTO_GREAT_ARTIST_S_PALETTE_DESCRIPTION"><Text>A nod to the Great Artist.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ARTIST_S_PALETTE_NAME"><Text>Great Artist's Palette</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ARTIST_S_PALETTE_DESCRIPTION"><Text>Still flecked with priceless pigment.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ARTIST_S_PALETTE_FUNCTIONAL_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture in all Settlements.</Text></Row>
+		<Row Tag="LOC_MEMENTO_GREAT_ARTIST_S_PALETTE_UNLOCK_TITLE"><Text>Great Artist's Palette</Text></Row>
+	</EnglishText>
+</Database>
