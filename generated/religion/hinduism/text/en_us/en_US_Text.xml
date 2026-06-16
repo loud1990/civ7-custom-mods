@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_HINDUISM_NAME"><Text>Religion: Hinduism</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_HINDUISM_DESCRIPTION"><Text>A classic world religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_HINDUISM_NAME"><Text>Hinduism</Text></Row>
+		<Row Tag="LOC_RELIGION_HINDUISM_DESCRIPTION"><Text>The eternal dharma of countless gods.</Text></Row>
+		<Row Tag="LOC_BELIEF_HINDUISM_NAME"><Text>Sacred Rivers</Text></Row>
+		<Row Tag="LOC_BELIEF_HINDUISM_DESCRIPTION"><Text>+1 [icon:YIELD_FOOD] Food in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

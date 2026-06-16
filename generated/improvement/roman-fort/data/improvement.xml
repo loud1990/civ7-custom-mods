@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_ROMAN_FORT" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" Name="LOC_IMPROVEMENT_ROMAN_FORT_NAME" Description="LOC_IMPROVEMENT_ROMAN_FORT_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" YieldType="YIELD_PRODUCTION" YieldChange="1"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_ROMAN_FORT" ModifierId="IMPROVEMENT_ROMAN_FORT_MOD"/>
+	</ConstructibleModifiers>
+</Database>

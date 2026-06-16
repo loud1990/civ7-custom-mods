@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+	<Modifier id="IMPROVEMENT_EGYPTIAN_SPHINX_MOD" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_IMPROVEMENT_EGYPTIAN_SPHINX_NAME</Argument>
+	</Modifier>
+</GameEffects>

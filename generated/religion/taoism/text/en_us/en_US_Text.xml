@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_TAOISM_NAME"><Text>Religion: Taoism</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_TAOISM_DESCRIPTION"><Text>A classic belief system.</Text></Row>
+		<Row Tag="LOC_RELIGION_TAOISM_NAME"><Text>Taoism</Text></Row>
+		<Row Tag="LOC_RELIGION_TAOISM_DESCRIPTION"><Text>Wu wei — action through non-action.</Text></Row>
+		<Row Tag="LOC_BELIEF_TAOISM_NAME"><Text>The Way</Text></Row>
+		<Row Tag="LOC_BELIEF_TAOISM_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

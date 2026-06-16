@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_TAOISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_TAOISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_TAOISM" Name="LOC_RELIGION_TAOISM_NAME" Description="LOC_RELIGION_TAOISM_DESCRIPTION" Icon="RELIGION_TAOISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_TAOISM" Name="LOC_BELIEF_TAOISM_NAME" Description="LOC_BELIEF_TAOISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_TAOISM" ModifierId="BELIEF_TAOISM_MOD"/>
+	</BeliefModifiers>
+</Database>

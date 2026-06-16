@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_CHATEAU_NAME"><Text>Improvement: Chateau</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_CHATEAU_DESCRIPTION"><Text>The French luxury estate improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_CHATEAU_NAME"><Text>Chateau</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_CHATEAU_DESCRIPTION"><Text>+2 [icon:YIELD_CULTURE] Culture, +1 [icon:YIELD_GOLD] Gold.</Text></Row>
+	</EnglishText>
+</Database>

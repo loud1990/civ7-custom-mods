@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="PROMOTION_SIEGE" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_SIEGE" Name="LOC_PROMOTION_SIEGE_NAME" Description="LOC_PROMOTION_SIEGE_DESCRIPTION" PromotionClass="PROMOTION_CLASS_SIEGE" Tier="1" Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_SIEGE" ModifierId="PROMOTION_SIEGE_MOD"/>
+	</UnitPromotionModifiers>
+</Database>

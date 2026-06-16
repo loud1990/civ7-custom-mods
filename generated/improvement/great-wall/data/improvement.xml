@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_GREAT_WALL" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" Name="LOC_IMPROVEMENT_GREAT_WALL_NAME" Description="LOC_IMPROVEMENT_GREAT_WALL_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" YieldType="YIELD_GOLD" YieldChange="1"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_GREAT_WALL" ModifierId="IMPROVEMENT_GREAT_WALL_MOD"/>
+	</ConstructibleModifiers>
+</Database>

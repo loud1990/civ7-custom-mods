@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_HINDUISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_HINDUISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_HINDUISM" Name="LOC_RELIGION_HINDUISM_NAME" Description="LOC_RELIGION_HINDUISM_DESCRIPTION" Icon="RELIGION_HINDUISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_HINDUISM" Name="LOC_BELIEF_HINDUISM_NAME" Description="LOC_BELIEF_HINDUISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_HINDUISM" ModifierId="BELIEF_HINDUISM_MOD"/>
+	</BeliefModifiers>
+</Database>

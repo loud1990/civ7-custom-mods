@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_MAORI_PA_NAME"><Text>Improvement: Maori Pa</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_MAORI_PA_DESCRIPTION"><Text>A classic defensive unique improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_MAORI_PA_NAME"><Text>Maori Pa</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_MAORI_PA_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production on tile. A fortified hilltop village.</Text></Row>
+	</EnglishText>
+</Database>

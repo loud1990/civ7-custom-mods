@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_CONFUCIANISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_CONFUCIANISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_CONFUCIANISM" Name="LOC_RELIGION_CONFUCIANISM_NAME" Description="LOC_RELIGION_CONFUCIANISM_DESCRIPTION" Icon="RELIGION_CONFUCIANISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_CONFUCIANISM" Name="LOC_BELIEF_CONFUCIANISM_NAME" Description="LOC_BELIEF_CONFUCIANISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_CONFUCIANISM" ModifierId="BELIEF_CONFUCIANISM_MOD"/>
+	</BeliefModifiers>
+</Database>

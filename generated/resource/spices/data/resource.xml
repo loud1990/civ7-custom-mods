@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_SPICES" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_SPICES" Name="LOC_RESOURCE_SPICES_NAME" Description="LOC_RESOURCE_SPICES_DESCRIPTION" ResourceClassType="RESOURCECLASS_LUXURY" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_SPICES" YieldType="YIELD_GOLD" YieldChange="2"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_SPICES" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_SPICES" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

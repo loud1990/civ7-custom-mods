@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_CHRISTIANITY" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_CHRISTIANITY" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_CHRISTIANITY" Name="LOC_RELIGION_CHRISTIANITY_NAME" Description="LOC_RELIGION_CHRISTIANITY_DESCRIPTION" Icon="RELIGION_CHRISTIANITY"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_CHRISTIANITY" Name="LOC_BELIEF_CHRISTIANITY_NAME" Description="LOC_BELIEF_CHRISTIANITY_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_CHRISTIANITY" ModifierId="BELIEF_CHRISTIANITY_MOD"/>
+	</BeliefModifiers>
+</Database>

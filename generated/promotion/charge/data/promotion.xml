@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="PROMOTION_CHARGE" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_CHARGE" Name="LOC_PROMOTION_CHARGE_NAME" Description="LOC_PROMOTION_CHARGE_DESCRIPTION" PromotionClass="PROMOTION_CLASS_CAVALRY" Tier="1" Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_CHARGE" ModifierId="PROMOTION_CHARGE_MOD"/>
+	</UnitPromotionModifiers>
+</Database>

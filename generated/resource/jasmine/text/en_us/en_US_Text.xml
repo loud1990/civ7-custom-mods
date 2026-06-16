@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RESOURCE_JASMINE_NAME"><Text>Resource: Jasmine</Text></Row>
+		<Row Tag="LOC_MODULE_RESOURCE_JASMINE_DESCRIPTION"><Text>Classic luxury resource.</Text></Row>
+		<Row Tag="LOC_RESOURCE_JASMINE_NAME"><Text>Jasmine</Text></Row>
+		<Row Tag="LOC_RESOURCE_JASMINE_DESCRIPTION"><Text>A luxury resource. +1 [icon:YIELD_HAPPINESS] Happiness.</Text></Row>
+	</EnglishText>
+</Database>

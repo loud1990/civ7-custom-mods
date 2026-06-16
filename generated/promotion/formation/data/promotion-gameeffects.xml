@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+	<Modifier id="PROMOTION_FORMATION_MOD" collection="COLLECTION_UNIT" effect="EFFECT_ADJUST_UNIT_BASE_COMBAT_STRENGTH">
+		<Argument name="Amount">6</Argument>
+		<Argument name="Tooltip">LOC_PROMOTION_FORMATION_NAME</Argument>
+	</Modifier>
+</GameEffects>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_FORMATION_NAME"><Text>Promotion: Formation</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_FORMATION_DESCRIPTION"><Text>Classic anti-cavalry promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_FORMATION_NAME"><Text>Formation</Text></Row>
+		<Row Tag="LOC_PROMOTION_FORMATION_DESCRIPTION"><Text>+6 [icon:COMBAT_MELEE] Combat Strength against cavalry.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="lou-improvement-maori-pa" version="1" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_IMPROVEMENT_MAORI_PA_NAME</Name>
+		<Description>LOC_MODULE_IMPROVEMENT_MAORI_PA_DESCRIPTION</Description>
+		<Authors>Lou DiLuzio</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="antiquity-age">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="lou-improvement-maori-pa-game" scope="game" criteria="antiquity-age">
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/improvement.xml</Item>
+					<Item>data/improvement-gameeffects.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/en_US_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/en_US_Text.xml</File>
+	</LocalizedText>
+</Mod>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_LOGISTICS_NAME"><Text>Promotion: Logistics</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_LOGISTICS_DESCRIPTION"><Text>Classic Commander promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_LOGISTICS_NAME"><Text>Logistics</Text></Row>
+		<Row Tag="LOC_PROMOTION_LOGISTICS_DESCRIPTION"><Text>+4 [icon:COMBAT_MELEE] Combat Strength to units in this Commander's army.</Text></Row>
+	</EnglishText>
+</Database>

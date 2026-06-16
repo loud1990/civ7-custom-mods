@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_ISLAM_NAME"><Text>Religion: Islam</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_ISLAM_DESCRIPTION"><Text>A classic world religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_ISLAM_NAME"><Text>Islam</Text></Row>
+		<Row Tag="LOC_RELIGION_ISLAM_DESCRIPTION"><Text>Scholarship and devotion entwined.</Text></Row>
+		<Row Tag="LOC_BELIEF_ISLAM_NAME"><Text>House of Wisdom</Text></Row>
+		<Row Tag="LOC_BELIEF_ISLAM_DESCRIPTION"><Text>+1 [icon:YIELD_SCIENCE] Science in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

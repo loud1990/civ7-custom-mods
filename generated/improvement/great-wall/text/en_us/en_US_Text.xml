@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_GREAT_WALL_NAME"><Text>Improvement: Great Wall</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_GREAT_WALL_DESCRIPTION"><Text>China's classic defensive improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_GREAT_WALL_NAME"><Text>Great Wall</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_GREAT_WALL_DESCRIPTION"><Text>+1 [icon:YIELD_GOLD] Gold, +1 [icon:YIELD_CULTURE] Culture. A wall against the north.</Text></Row>
+	</EnglishText>
+</Database>

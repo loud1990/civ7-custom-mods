@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_KASBAH_NAME"><Text>Improvement: Kasbah</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_KASBAH_DESCRIPTION"><Text>The Moroccan desert trade improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_KASBAH_NAME"><Text>Kasbah</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_KASBAH_DESCRIPTION"><Text>+2 [icon:YIELD_GOLD] Gold. A fortified desert outpost.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_ROMAN_FORT_NAME"><Text>Improvement: Roman Fort</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_ROMAN_FORT_DESCRIPTION"><Text>The classic Fort improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_ROMAN_FORT_NAME"><Text>Roman Fort</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_ROMAN_FORT_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production. Strengthens defenders.</Text></Row>
+	</EnglishText>
+</Database>

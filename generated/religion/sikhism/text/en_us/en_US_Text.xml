@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_SIKHISM_NAME"><Text>Religion: Sikhism</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_SIKHISM_DESCRIPTION"><Text>A classic world religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_SIKHISM_NAME"><Text>Sikhism</Text></Row>
+		<Row Tag="LOC_RELIGION_SIKHISM_DESCRIPTION"><Text>Service, equality, and the open kitchen.</Text></Row>
+		<Row Tag="LOC_BELIEF_SIKHISM_NAME"><Text>Langar</Text></Row>
+		<Row Tag="LOC_BELIEF_SIKHISM_DESCRIPTION"><Text>+1 [icon:YIELD_FOOD] Food in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

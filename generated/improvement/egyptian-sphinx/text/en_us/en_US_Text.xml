@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_EGYPTIAN_SPHINX_NAME"><Text>Improvement: Egyptian Sphinx</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_EGYPTIAN_SPHINX_DESCRIPTION"><Text>A classic unique improvement (Egypt).</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_EGYPTIAN_SPHINX_NAME"><Text>Egyptian Sphinx</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_EGYPTIAN_SPHINX_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture on tile. +1 [icon:YIELD_CULTURE] Culture in this city.</Text></Row>
+	</EnglishText>
+</Database>

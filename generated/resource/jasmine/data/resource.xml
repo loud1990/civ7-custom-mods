@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_JASMINE" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_JASMINE" Name="LOC_RESOURCE_JASMINE_NAME" Description="LOC_RESOURCE_JASMINE_DESCRIPTION" ResourceClassType="RESOURCECLASS_LUXURY" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_JASMINE" YieldType="YIELD_HAPPINESS" YieldChange="1"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_JASMINE" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_JASMINE" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

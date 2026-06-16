@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="PROMOTION_COVER" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_COVER" Name="LOC_PROMOTION_COVER_NAME" Description="LOC_PROMOTION_COVER_DESCRIPTION" PromotionClass="PROMOTION_CLASS_INFANTRY" Tier="1" Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_COVER" ModifierId="PROMOTION_COVER_MOD"/>
+	</UnitPromotionModifiers>
+</Database>

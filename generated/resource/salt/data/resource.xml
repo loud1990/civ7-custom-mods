@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_SALT" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_SALT" Name="LOC_RESOURCE_SALT_NAME" Description="LOC_RESOURCE_SALT_DESCRIPTION" ResourceClassType="RESOURCECLASS_BONUS" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_SALT" YieldType="YIELD_FOOD" YieldChange="1"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_SALT" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_SALT" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

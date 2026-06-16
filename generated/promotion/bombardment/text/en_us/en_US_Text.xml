@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_BOMBARDMENT_NAME"><Text>Promotion: Bombardment</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_BOMBARDMENT_DESCRIPTION"><Text>Classic naval promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_BOMBARDMENT_NAME"><Text>Bombardment</Text></Row>
+		<Row Tag="LOC_PROMOTION_BOMBARDMENT_DESCRIPTION"><Text>+5 [icon:COMBAT_RANGED] Combat Strength against naval units.</Text></Row>
+	</EnglishText>
+</Database>

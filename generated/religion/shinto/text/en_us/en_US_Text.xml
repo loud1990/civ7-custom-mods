@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_SHINTO_NAME"><Text>Religion: Shinto</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_SHINTO_DESCRIPTION"><Text>A classic world religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_SHINTO_NAME"><Text>Shinto</Text></Row>
+		<Row Tag="LOC_RELIGION_SHINTO_DESCRIPTION"><Text>Spirits dwell in every mountain and stream.</Text></Row>
+		<Row Tag="LOC_BELIEF_SHINTO_NAME"><Text>Kami</Text></Row>
+		<Row Tag="LOC_BELIEF_SHINTO_DESCRIPTION"><Text>+1 [icon:YIELD_HAPPINESS] Happiness in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

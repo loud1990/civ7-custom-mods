@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_ZOROASTRIANISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_ZOROASTRIANISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_ZOROASTRIANISM" Name="LOC_RELIGION_ZOROASTRIANISM_NAME" Description="LOC_RELIGION_ZOROASTRIANISM_DESCRIPTION" Icon="RELIGION_ZOROASTRIANISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_ZOROASTRIANISM" Name="LOC_BELIEF_ZOROASTRIANISM_NAME" Description="LOC_BELIEF_ZOROASTRIANISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_ZOROASTRIANISM" ModifierId="BELIEF_ZOROASTRIANISM_MOD"/>
+	</BeliefModifiers>
+</Database>

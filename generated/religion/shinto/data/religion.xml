@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_SHINTO" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_SHINTO" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_SHINTO" Name="LOC_RELIGION_SHINTO_NAME" Description="LOC_RELIGION_SHINTO_DESCRIPTION" Icon="RELIGION_SHINTO"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_SHINTO" Name="LOC_BELIEF_SHINTO_NAME" Description="LOC_BELIEF_SHINTO_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_SHINTO" ModifierId="BELIEF_SHINTO_MOD"/>
+	</BeliefModifiers>
+</Database>

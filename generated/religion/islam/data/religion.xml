@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_ISLAM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_ISLAM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_ISLAM" Name="LOC_RELIGION_ISLAM_NAME" Description="LOC_RELIGION_ISLAM_DESCRIPTION" Icon="RELIGION_ISLAM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_ISLAM" Name="LOC_BELIEF_ISLAM_NAME" Description="LOC_BELIEF_ISLAM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_ISLAM" ModifierId="BELIEF_ISLAM_MOD"/>
+	</BeliefModifiers>
+</Database>

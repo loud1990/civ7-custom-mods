@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_MISSION_NAME"><Text>Improvement: Mission</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_MISSION_DESCRIPTION"><Text>The Spanish frontier mission.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_MISSION_NAME"><Text>Mission</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_MISSION_DESCRIPTION"><Text>+1 [icon:YIELD_SCIENCE] Science, +1 [icon:YIELD_HAPPINESS] Happiness.</Text></Row>
+	</EnglishText>
+</Database>

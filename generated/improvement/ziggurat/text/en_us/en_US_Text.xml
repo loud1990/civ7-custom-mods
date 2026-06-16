@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_ZIGGURAT_NAME"><Text>Improvement: Ziggurat</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_ZIGGURAT_DESCRIPTION"><Text>Sumeria's classic unique improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_ZIGGURAT_NAME"><Text>Ziggurat</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_ZIGGURAT_DESCRIPTION"><Text>+2 [icon:YIELD_SCIENCE] Science. A stepped temple-mountain.</Text></Row>
+	</EnglishText>
+</Database>

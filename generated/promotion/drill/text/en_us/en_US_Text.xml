@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_DRILL_NAME"><Text>Promotion: Drill</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_DRILL_DESCRIPTION"><Text>Classic rough-terrain promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_DRILL_NAME"><Text>Drill</Text></Row>
+		<Row Tag="LOC_PROMOTION_DRILL_DESCRIPTION"><Text>+5 [icon:COMBAT_MELEE] Combat Strength against units in difficult terrain.</Text></Row>
+	</EnglishText>
+</Database>

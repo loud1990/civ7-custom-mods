@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_CHATEAU" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" Name="LOC_IMPROVEMENT_CHATEAU_NAME" Description="LOC_IMPROVEMENT_CHATEAU_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" YieldType="YIELD_CULTURE" YieldChange="2"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_CHATEAU" ModifierId="IMPROVEMENT_CHATEAU_MOD"/>
+	</ConstructibleModifiers>
+</Database>

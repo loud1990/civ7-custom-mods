@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_JUDAISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_JUDAISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_JUDAISM" Name="LOC_RELIGION_JUDAISM_NAME" Description="LOC_RELIGION_JUDAISM_DESCRIPTION" Icon="RELIGION_JUDAISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_JUDAISM" Name="LOC_BELIEF_JUDAISM_NAME" Description="LOC_BELIEF_JUDAISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_JUDAISM" ModifierId="BELIEF_JUDAISM_MOD"/>
+	</BeliefModifiers>
+</Database>

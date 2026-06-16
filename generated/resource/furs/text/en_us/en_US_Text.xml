@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RESOURCE_FURS_NAME"><Text>Resource: Furs</Text></Row>
+		<Row Tag="LOC_MODULE_RESOURCE_FURS_DESCRIPTION"><Text>Classic tundra luxury resource.</Text></Row>
+		<Row Tag="LOC_RESOURCE_FURS_NAME"><Text>Furs</Text></Row>
+		<Row Tag="LOC_RESOURCE_FURS_DESCRIPTION"><Text>A luxury resource. +2 [icon:YIELD_GOLD] Gold.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_AMBER" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_AMBER" Name="LOC_RESOURCE_AMBER_NAME" Description="LOC_RESOURCE_AMBER_DESCRIPTION" ResourceClassType="RESOURCECLASS_LUXURY" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_AMBER" YieldType="YIELD_GOLD" YieldChange="3"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_AMBER" TerrainType="TERRAIN_COAST"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_AMBER" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

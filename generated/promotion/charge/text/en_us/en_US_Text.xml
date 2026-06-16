@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_CHARGE_NAME"><Text>Promotion: Charge</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_CHARGE_DESCRIPTION"><Text>Classic cavalry promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_CHARGE_NAME"><Text>Charge</Text></Row>
+		<Row Tag="LOC_PROMOTION_CHARGE_DESCRIPTION"><Text>+5 [icon:COMBAT_MELEE] Combat Strength when attacking.</Text></Row>
+	</EnglishText>
+</Database>

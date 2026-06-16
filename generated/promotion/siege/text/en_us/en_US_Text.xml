@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_SIEGE_NAME"><Text>Promotion: Siege</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_SIEGE_DESCRIPTION"><Text>Classic anti-city siege promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_SIEGE_NAME"><Text>Siege</Text></Row>
+		<Row Tag="LOC_PROMOTION_SIEGE_DESCRIPTION"><Text>+6 [icon:COMBAT_RANGED] Bombard against city defenses.</Text></Row>
+	</EnglishText>
+</Database>

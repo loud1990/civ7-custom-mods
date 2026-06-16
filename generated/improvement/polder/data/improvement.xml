@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_POLDER" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" Name="LOC_IMPROVEMENT_POLDER_NAME" Description="LOC_IMPROVEMENT_POLDER_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" YieldType="YIELD_FOOD" YieldChange="2"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_POLDER" ModifierId="IMPROVEMENT_POLDER_MOD"/>
+	</ConstructibleModifiers>
+</Database>

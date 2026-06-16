@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_MISSION" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" Name="LOC_IMPROVEMENT_MISSION_NAME" Description="LOC_IMPROVEMENT_MISSION_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" YieldType="YIELD_SCIENCE" YieldChange="1"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_MISSION" ModifierId="IMPROVEMENT_MISSION_MOD"/>
+	</ConstructibleModifiers>
+</Database>

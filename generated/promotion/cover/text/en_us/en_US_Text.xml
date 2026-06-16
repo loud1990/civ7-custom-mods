@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_COVER_NAME"><Text>Promotion: Cover</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_COVER_DESCRIPTION"><Text>Classic anti-ranged promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_COVER_NAME"><Text>Cover</Text></Row>
+		<Row Tag="LOC_PROMOTION_COVER_DESCRIPTION"><Text>+5 [icon:COMBAT_RANGED] defense against ranged attacks.</Text></Row>
+	</EnglishText>
+</Database>

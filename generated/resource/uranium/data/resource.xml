@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_URANIUM" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_URANIUM" Name="LOC_RESOURCE_URANIUM_NAME" Description="LOC_RESOURCE_URANIUM_DESCRIPTION" ResourceClassType="RESOURCECLASS_STRATEGIC" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_URANIUM" YieldType="YIELD_PRODUCTION" YieldChange="2"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_URANIUM" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_URANIUM" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

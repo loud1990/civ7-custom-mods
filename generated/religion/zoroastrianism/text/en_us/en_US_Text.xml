@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_ZOROASTRIANISM_NAME"><Text>Religion: Zoroastrianism</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_ZOROASTRIANISM_DESCRIPTION"><Text>A classic ancient religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_ZOROASTRIANISM_NAME"><Text>Zoroastrianism</Text></Row>
+		<Row Tag="LOC_RELIGION_ZOROASTRIANISM_DESCRIPTION"><Text>The eternal struggle of light against dark.</Text></Row>
+		<Row Tag="LOC_BELIEF_ZOROASTRIANISM_NAME"><Text>Sacred Fire</Text></Row>
+		<Row Tag="LOC_BELIEF_ZOROASTRIANISM_DESCRIPTION"><Text>+1 [icon:YIELD_PRODUCTION] Production in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

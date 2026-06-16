@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RESOURCE_URANIUM_NAME"><Text>Resource: Uranium</Text></Row>
+		<Row Tag="LOC_MODULE_RESOURCE_URANIUM_DESCRIPTION"><Text>Classic late-game strategic resource.</Text></Row>
+		<Row Tag="LOC_RESOURCE_URANIUM_NAME"><Text>Uranium</Text></Row>
+		<Row Tag="LOC_RESOURCE_URANIUM_DESCRIPTION"><Text>A strategic resource. +2 [icon:YIELD_PRODUCTION] Production.</Text></Row>
+	</EnglishText>
+</Database>

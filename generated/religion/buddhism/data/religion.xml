@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_BUDDHISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_BUDDHISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_BUDDHISM" Name="LOC_RELIGION_BUDDHISM_NAME" Description="LOC_RELIGION_BUDDHISM_DESCRIPTION" Icon="RELIGION_BUDDHISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_BUDDHISM" Name="LOC_BELIEF_BUDDHISM_NAME" Description="LOC_BELIEF_BUDDHISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_BUDDHISM" ModifierId="BELIEF_BUDDHISM_MOD"/>
+	</BeliefModifiers>
+</Database>

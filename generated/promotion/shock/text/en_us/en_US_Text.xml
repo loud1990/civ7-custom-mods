@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_SHOCK_NAME"><Text>Promotion: Shock</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_SHOCK_DESCRIPTION"><Text>Classic anti-infantry promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_SHOCK_NAME"><Text>Shock</Text></Row>
+		<Row Tag="LOC_PROMOTION_SHOCK_DESCRIPTION"><Text>+5 [icon:COMBAT_MELEE] Combat Strength against units in open terrain.</Text></Row>
+	</EnglishText>
+</Database>

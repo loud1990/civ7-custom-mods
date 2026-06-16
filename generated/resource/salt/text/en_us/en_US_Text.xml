@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RESOURCE_SALT_NAME"><Text>Resource: Salt</Text></Row>
+		<Row Tag="LOC_MODULE_RESOURCE_SALT_DESCRIPTION"><Text>Classic bonus resource.</Text></Row>
+		<Row Tag="LOC_RESOURCE_SALT_NAME"><Text>Salt</Text></Row>
+		<Row Tag="LOC_RESOURCE_SALT_DESCRIPTION"><Text>A bonus resource. +1 [icon:YIELD_FOOD] Food, +1 [icon:YIELD_GOLD] Gold.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_TERRACE_FARM_NAME"><Text>Improvement: Terrace Farm</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_TERRACE_FARM_DESCRIPTION"><Text>The Incan mountainside farm.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_TERRACE_FARM_NAME"><Text>Terrace Farm</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_TERRACE_FARM_DESCRIPTION"><Text>+2 [icon:YIELD_FOOD] Food. Farms the steep slopes.</Text></Row>
+	</EnglishText>
+</Database>

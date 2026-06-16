@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="PROMOTION_FORMATION" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_FORMATION" Name="LOC_PROMOTION_FORMATION_NAME" Description="LOC_PROMOTION_FORMATION_DESCRIPTION" PromotionClass="PROMOTION_CLASS_ANTI_CAVALRY" Tier="1" Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_FORMATION" ModifierId="PROMOTION_FORMATION_MOD"/>
+	</UnitPromotionModifiers>
+</Database>

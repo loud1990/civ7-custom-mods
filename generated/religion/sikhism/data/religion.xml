@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RELIGION_SIKHISM" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_SIKHISM" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_SIKHISM" Name="LOC_RELIGION_SIKHISM_NAME" Description="LOC_RELIGION_SIKHISM_DESCRIPTION" Icon="RELIGION_SIKHISM"/>
+	</Religions>
+	<Beliefs>
+		<Row BeliefType="BELIEF_SIKHISM" Name="LOC_BELIEF_SIKHISM_NAME" Description="LOC_BELIEF_SIKHISM_DESCRIPTION" BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_SIKHISM" ModifierId="BELIEF_SIKHISM_MOD"/>
+	</BeliefModifiers>
+</Database>

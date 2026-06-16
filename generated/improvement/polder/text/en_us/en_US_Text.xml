@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_POLDER_NAME"><Text>Improvement: Polder</Text></Row>
+		<Row Tag="LOC_MODULE_IMPROVEMENT_POLDER_DESCRIPTION"><Text>The Dutch land-reclamation improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_POLDER_NAME"><Text>Polder</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION"><Text>+2 [icon:YIELD_FOOD] Food. Reclaims land from the water.</Text></Row>
+	</EnglishText>
+</Database>

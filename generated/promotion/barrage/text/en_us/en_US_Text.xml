@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_BARRAGE_NAME"><Text>Promotion: Barrage</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_BARRAGE_DESCRIPTION"><Text>Classic ranged promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_BARRAGE_NAME"><Text>Barrage</Text></Row>
+		<Row Tag="LOC_PROMOTION_BARRAGE_DESCRIPTION"><Text>+5 [icon:COMBAT_RANGED] Ranged Strength against land units.</Text></Row>
+	</EnglishText>
+</Database>

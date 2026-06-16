@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_EGYPTIAN_SPHINX" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" Name="LOC_IMPROVEMENT_EGYPTIAN_SPHINX_NAME" Description="LOC_IMPROVEMENT_EGYPTIAN_SPHINX_DESCRIPTION" ConstructibleClass="IMPROVEMENT" Cost="0" Age="AGE_ANTIQUITY" PopulationCost="0"/>
+	</Constructibles>
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" Buildable="true"/>
+	</Improvements>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" YieldType="YIELD_CULTURE" YieldChange="1"/>
+	</Constructible_YieldChanges>
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" BiomeType="BIOME_DESERT"/>
+	</Constructible_ValidBiomes>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_EGYPTIAN_SPHINX" ModifierId="IMPROVEMENT_EGYPTIAN_SPHINX_MOD"/>
+	</ConstructibleModifiers>
+</Database>

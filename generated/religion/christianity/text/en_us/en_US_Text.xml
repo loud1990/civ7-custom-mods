@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_RELIGION_CHRISTIANITY_NAME"><Text>Religion: Christianity</Text></Row>
+		<Row Tag="LOC_MODULE_RELIGION_CHRISTIANITY_DESCRIPTION"><Text>A classic world religion.</Text></Row>
+		<Row Tag="LOC_RELIGION_CHRISTIANITY_NAME"><Text>Christianity</Text></Row>
+		<Row Tag="LOC_RELIGION_CHRISTIANITY_DESCRIPTION"><Text>Faith spread across continents.</Text></Row>
+		<Row Tag="LOC_BELIEF_CHRISTIANITY_NAME"><Text>Cathedrals</Text></Row>
+		<Row Tag="LOC_BELIEF_CHRISTIANITY_DESCRIPTION"><Text>+1 [icon:YIELD_CULTURE] Culture in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="PROMOTION_SHOCK" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_SHOCK" Name="LOC_PROMOTION_SHOCK_NAME" Description="LOC_PROMOTION_SHOCK_DESCRIPTION" PromotionClass="PROMOTION_CLASS_INFANTRY" Tier="1" Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_SHOCK" ModifierId="PROMOTION_SHOCK_MOD"/>
+	</UnitPromotionModifiers>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_PROMOTION_LEADERSHIP_NAME"><Text>Promotion: Leadership</Text></Row>
+		<Row Tag="LOC_MODULE_PROMOTION_LEADERSHIP_DESCRIPTION"><Text>Classic Commander promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_LEADERSHIP_NAME"><Text>Leadership</Text></Row>
+		<Row Tag="LOC_PROMOTION_LEADERSHIP_DESCRIPTION"><Text>+4 [icon:COMBAT_MELEE] Combat Strength and faster healing for the army.</Text></Row>
+	</EnglishText>
+</Database>

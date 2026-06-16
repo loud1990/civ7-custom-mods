@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<Row Type="RESOURCE_COCOA" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<Row ResourceType="RESOURCE_COCOA" Name="LOC_RESOURCE_COCOA_NAME" Description="LOC_RESOURCE_COCOA_DESCRIPTION" ResourceClassType="RESOURCECLASS_LUXURY" Tradeable="true"/>
+	</Resources>
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_COCOA" YieldType="YIELD_GOLD" YieldChange="2"/>
+	</Resource_YieldChanges>
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_COCOA" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_COCOA" BiomeType="BIOME_TROPICAL"/>
+	</Resource_ValidBiomes>
+</Database>
