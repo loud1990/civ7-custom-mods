@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_RESOURCE_TEMPLATE_NAME"><Text>Resource Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_RESOURCE_TEMPLATE_DESCRIPTION"><Text>Adds a custom map resource.</Text></Row>
+		<Row Tag="LOC_RESOURCE_LOU_TEMPLATE_NAME"><Text>Template Spice</Text></Row>
+		<Row Tag="LOC_RESOURCE_LOU_TEMPLATE_DESCRIPTION"><Text>A luxury resource. +2 [icon:YIELD_GOLD] Gold on its tile.</Text></Row>
+	</EnglishText>
+</Database>

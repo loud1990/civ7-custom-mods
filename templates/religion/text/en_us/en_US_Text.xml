@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_RELIGION_TEMPLATE_NAME"><Text>Religion Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_RELIGION_TEMPLATE_DESCRIPTION"><Text>Adds a custom religion and belief.</Text></Row>
+		<Row Tag="LOC_RELIGION_LOU_TEMPLATE_NAME"><Text>Templarianism</Text></Row>
+		<Row Tag="LOC_RELIGION_LOU_TEMPLATE_DESCRIPTION"><Text>A custom faith founded in the Exploration Age.</Text></Row>
+		<Row Tag="LOC_BELIEF_LOU_TEMPLATE_NAME"><Text>Tenets of the Template</Text></Row>
+		<Row Tag="LOC_BELIEF_LOU_TEMPLATE_DESCRIPTION"><Text>+1 [icon:YIELD_HAPPINESS] Happiness in cities following this religion.</Text></Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The promotion's effect, applied to the promoted unit. Example: +5 Combat Strength.
+     The GameEffects wrapper is verified; the COLLECTION/EFFECT for a per-unit promotion is PATTERN —
+     confirm against a shipped promotion's modifier. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="PROMOTION_LOU_TEMPLATE_MOD" collection="COLLECTION_UNIT" effect="EFFECT_ADJUST_UNIT_BASE_COMBAT_STRENGTH">
+		<Argument name="Amount">5</Argument>
+		<Argument name="Tooltip">LOC_PROMOTION_LOU_TEMPLATE_NAME</Argument>
+	</Modifier>
+</GameEffects>

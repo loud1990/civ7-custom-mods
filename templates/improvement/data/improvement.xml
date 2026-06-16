@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A tile Improvement: the third constructible class (BUILDING / WONDER / IMPROVEMENT).
+     Unlike buildings, improvements sit on map tiles and are gated by terrain/biome/resource rather
+     than districts. PATTERN: confirm columns against a shipped improvement (e.g. IMPROVEMENT_FARM,
+     IMPROVEMENT_MINE) in Base/modules/age-antiquity/data/. -->
+<Database>
+	<Types>
+		<Row Type="IMPROVEMENT_LOU_TEMPLATE" Kind="KIND_CONSTRUCTIBLE"/>
+	</Types>
+	<Constructibles>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE"
+		     Name="LOC_IMPROVEMENT_LOU_TEMPLATE_NAME"
+		     Description="LOC_IMPROVEMENT_LOU_TEMPLATE_DESCRIPTION"
+		     ConstructibleClass="IMPROVEMENT"
+		     Cost="0"
+		     Age="AGE_ANTIQUITY"
+		     PopulationCost="0"/>
+	</Constructibles>
+	<!-- Improvement-specific row. UNCERTAIN: exact optional columns (Buildable, RemovedWithFeature,
+	     DefenseModifier, etc.) — mirror a shipped improvement. -->
+	<Improvements>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" Buildable="true"/>
+	</Improvements>
+	<!-- Flat yields the worked tile produces. -->
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" YieldType="YIELD_FOOD" YieldChange="1"/>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" YieldType="YIELD_PRODUCTION" YieldChange="1"/>
+	</Constructible_YieldChanges>
+	<!-- Where it can be placed (improvements use terrain/biome/feature/resource, not districts). -->
+	<Constructible_ValidTerrains>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" TerrainType="TERRAIN_FLAT"/>
+	</Constructible_ValidTerrains>
+	<Constructible_ValidBiomes>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" BiomeType="BIOME_GRASSLAND"/>
+	</Constructible_ValidBiomes>
+	<!-- Optional adjacency/conditional bonus (delete the modifier + this row if unused). -->
+	<ConstructibleModifiers>
+		<Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE" ModifierId="IMPROVEMENT_LOU_TEMPLATE_MOD"/>
+	</ConstructibleModifiers>
+	<!-- For a CIVILIZATION-UNIQUE improvement (like a Sphinx or Pā), add:
+	     <Constructible_Replaces><Row ConstructibleType="IMPROVEMENT_LOU_TEMPLATE"
+	         ReplacesConstructibleType="IMPROVEMENT_FARM"/></Constructible_Replaces>
+	     and bind it to the civ via CivilizationItems (see the unique-building template). -->
+</Database>

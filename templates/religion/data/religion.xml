@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A custom Religion plus a Belief. Religion is the Exploration-age faith system.
+     PATTERN/UNCERTAIN: confirm Religions / Beliefs / BeliefModifiers columns and belief class ids
+     against shipped Exploration-age data before shipping. -->
+<Database>
+	<Types>
+		<Row Type="RELIGION_LOU_TEMPLATE" Kind="KIND_RELIGION"/>
+		<Row Type="BELIEF_LOU_TEMPLATE" Kind="KIND_BELIEF"/>
+	</Types>
+	<Religions>
+		<Row ReligionType="RELIGION_LOU_TEMPLATE"
+		     Name="LOC_RELIGION_LOU_TEMPLATE_NAME"
+		     Description="LOC_RELIGION_LOU_TEMPLATE_DESCRIPTION"
+		     Icon="RELIGION_LOU_TEMPLATE"/>
+	</Religions>
+	<Beliefs>
+		<!-- BeliefClassType: e.g. BELIEF_CLASS_FOUNDER / _FOLLOWER / _ENHANCER / _PANTHEON.
+		     UNCERTAIN: exact class ids; mirror a shipped belief. -->
+		<Row BeliefType="BELIEF_LOU_TEMPLATE"
+		     Name="LOC_BELIEF_LOU_TEMPLATE_NAME"
+		     Description="LOC_BELIEF_LOU_TEMPLATE_DESCRIPTION"
+		     BeliefClassType="BELIEF_CLASS_FOLLOWER"/>
+	</Beliefs>
+	<BeliefModifiers>
+		<Row BeliefType="BELIEF_LOU_TEMPLATE" ModifierId="BELIEF_LOU_TEMPLATE_MOD"/>
+	</BeliefModifiers>
+</Database>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_PROMOTION_TEMPLATE_NAME"><Text>Promotion Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_PROMOTION_TEMPLATE_DESCRIPTION"><Text>Adds a custom unit promotion.</Text></Row>
+		<Row Tag="LOC_PROMOTION_LOU_TEMPLATE_NAME"><Text>Template Drill</Text></Row>
+		<Row Tag="LOC_PROMOTION_LOU_TEMPLATE_DESCRIPTION"><Text>+5 [icon:COMBAT_MELEE] Combat Strength.</Text></Row>
+	</EnglishText>
+</Database>

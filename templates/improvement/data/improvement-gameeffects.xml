@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Optional bonus tied to the improvement. Example: +1 Culture in the owning city.
+     Delete this file (and the ConstructibleModifiers row) if the flat yields are enough. -->
+<GameEffects xmlns="GameEffects">
+	<Modifier id="IMPROVEMENT_LOU_TEMPLATE_MOD" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_YIELD">
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="Tooltip">LOC_IMPROVEMENT_LOU_TEMPLATE_NAME</Argument>
+	</Modifier>
+</GameEffects>

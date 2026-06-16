@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A new map Resource (bonus / luxury / strategic). PATTERN: confirm Resources columns and the
+     valid-placement tables against a shipped resource in Base/modules/.../data/resources.xml. -->
+<Database>
+	<Types>
+		<Row Type="RESOURCE_LOU_TEMPLATE" Kind="KIND_RESOURCE"/>
+	</Types>
+	<Resources>
+		<!-- ResourceClassType: RESOURCECLASS_BONUS | RESOURCECLASS_LUXURY | RESOURCECLASS_STRATEGIC.
+		     UNCERTAIN: exact class id strings; mirror a shipped resource. -->
+		<Row ResourceType="RESOURCE_LOU_TEMPLATE"
+		     Name="LOC_RESOURCE_LOU_TEMPLATE_NAME"
+		     Description="LOC_RESOURCE_LOU_TEMPLATE_DESCRIPTION"
+		     ResourceClassType="RESOURCECLASS_LUXURY"
+		     Tradeable="true"/>
+	</Resources>
+	<!-- Yields granted by the resource on its tile. -->
+	<Resource_YieldChanges>
+		<Row ResourceType="RESOURCE_LOU_TEMPLATE" YieldType="YIELD_GOLD" YieldChange="2"/>
+	</Resource_YieldChanges>
+	<!-- Where the resource can spawn. UNCERTAIN: table names (Resource_ValidTerrains /
+	     Resource_ValidBiomes / Resource_ValidFeatures); confirm against shipped data. -->
+	<Resource_ValidTerrains>
+		<Row ResourceType="RESOURCE_LOU_TEMPLATE" TerrainType="TERRAIN_FLAT"/>
+	</Resource_ValidTerrains>
+	<Resource_ValidBiomes>
+		<Row ResourceType="RESOURCE_LOU_TEMPLATE" BiomeType="BIOME_GRASSLAND"/>
+	</Resource_ValidBiomes>
+</Database>

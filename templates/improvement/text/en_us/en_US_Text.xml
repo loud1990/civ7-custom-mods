@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_LOU_IMPROVEMENT_TEMPLATE_NAME"><Text>Improvement Template</Text></Row>
+		<Row Tag="LOC_MODULE_LOU_IMPROVEMENT_TEMPLATE_DESCRIPTION"><Text>Adds a custom tile improvement.</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_LOU_TEMPLATE_NAME"><Text>Template Field</Text></Row>
+		<Row Tag="LOC_IMPROVEMENT_LOU_TEMPLATE_DESCRIPTION"><Text>+1 [icon:YIELD_FOOD] Food, +1 [icon:YIELD_PRODUCTION] Production. +1 [icon:YIELD_CULTURE] Culture in this city.</Text></Row>
+	</EnglishText>
+</Database>

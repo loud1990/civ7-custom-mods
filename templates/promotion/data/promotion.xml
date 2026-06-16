@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A unit promotion (also how Army Commander ability trees are built in Civ VII).
+     PATTERN/UNCERTAIN: confirm UnitPromotions / UnitPromotionModifiers columns and the
+     promotion-class binding against a shipped promotion before shipping. -->
+<Database>
+	<Types>
+		<Row Type="PROMOTION_LOU_TEMPLATE" Kind="KIND_UNIT_PROMOTION"/>
+	</Types>
+	<UnitPromotions>
+		<!-- PromotionClass groups which units can take it (e.g. infantry, cavalry, naval, commander).
+		     Tier/Level place it in the promotion tree. UNCERTAIN: exact column names. -->
+		<Row UnitPromotionType="PROMOTION_LOU_TEMPLATE"
+		     Name="LOC_PROMOTION_LOU_TEMPLATE_NAME"
+		     Description="LOC_PROMOTION_LOU_TEMPLATE_DESCRIPTION"
+		     PromotionClass="PROMOTION_CLASS_INFANTRY"
+		     Tier="1"
+		     Level="1"/>
+	</UnitPromotions>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_LOU_TEMPLATE" ModifierId="PROMOTION_LOU_TEMPLATE_MOD"/>
+	</UnitPromotionModifiers>
+	<!-- To require a prior promotion, add a prereq row (UNCERTAIN table name), e.g.:
+	     <UnitPromotionPrereqs><Row UnitPromotionType="PROMOTION_LOU_TEMPLATE"
+	         PrereqUnitPromotion="PROMOTION_SOME_BASE"/></UnitPromotionPrereqs> -->
+</Database>
