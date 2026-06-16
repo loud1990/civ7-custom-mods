@@ -23,6 +23,10 @@ tokens, drop it in your Mods folder, and customize.
 | [`civilization`](templates/civilization/) | `KIND_CIVILIZATION` (full) | PATTERN |
 | [`crisis`](templates/crisis/) | Modern-age crisis scaffold | **UNCERTAIN** |
 | [`ui-mod`](templates/ui-mod/) | `UIScripts` panel/patch | PATTERN |
+| [`improvement`](templates/improvement/) | `KIND_CONSTRUCTIBLE` (IMPROVEMENT) | PATTERN |
+| [`resource`](templates/resource/) | `KIND_RESOURCE` | PATTERN |
+| [`religion`](templates/religion/) | `KIND_RELIGION` + beliefs | **UNCERTAIN** |
+| [`promotion`](templates/promotion/) | `KIND_UNIT_PROMOTION` | **UNCERTAIN** |
 
 Verification tiers are defined in [`CLAUDE.md`](CLAUDE.md). **VERIFIED** = confirmed against shipped
 game files or a working community mod; **PATTERN** = documented community pattern, not directly
@@ -67,11 +71,21 @@ Civ V Liberty policy. See [`examples/README.md`](examples/README.md) for the ful
 
 ## Generated library
 
-[`generated/`](generated/) holds **130 ready-made mods — 10 of each of the 13 types** — produced by
+[`generated/`](generated/) holds **170 ready-made mods — 10 of each of the 17 types** — produced by
 [`scripts/generate_mods.py`](scripts/generate_mods.py) from curated specs of classic Civ content
-(Petra, the Immortal, Gandhi, Babylon-era civs, Civ V policy trees, and more). Regenerate or extend
-them by editing [`scripts/mod_specs.py`](scripts/mod_specs.py). See
-[`generated/README.md`](generated/README.md).
+(Petra, the Immortal, Gandhi, Babylon-era civs, Civ V policy trees, the Sphinx and Ziggurat,
+Buddhism, the Shock/Drill promotions, and more). Regenerate or extend them by editing
+[`scripts/mod_specs.py`](scripts/mod_specs.py). See [`generated/README.md`](generated/README.md).
+
+## Development
+
+```bash
+pip install -e ".[dev]"          # ruff + pytest
+ruff format scripts/ tests/      # format
+ruff check scripts/ tests/       # lint
+pytest                           # 29 tests: helpers, spec counts, generation, validator
+python scripts/validate_templates.py templates/* examples/* generated/*/*
+```
 
 ## Repo layout
 
@@ -79,7 +93,9 @@ them by editing [`scripts/mod_specs.py`](scripts/mod_specs.py). See
 docs/                 schema reference
 templates/<type>/     one copy-ready base mod per content type, each with its own README
 examples/<name>/      worked mods recreating classic Civ content missing from Civ VII
-generated/<type>/     130 generated mods (10 per type) from scripts/mod_specs.py
+generated/<type>/     170 generated mods (10 per type) from scripts/mod_specs.py
 scripts/              validate_templates.py + generate_mods.py + mod_specs.py
+tests/                pytest suite (generator + validator)
+pyproject.toml        ruff + pytest config
 PROGRESS.md           build log
 ```

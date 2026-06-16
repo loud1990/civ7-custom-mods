@@ -60,3 +60,25 @@ Complete. **13 base templates** + **9 worked examples** + **130 generated mods (
 folder, find-and-replace the id/prefix/`LOC_*` tokens, then validate. PATTERN/UNCERTAIN content
 should additionally be diffed against shipped game data before distribution (each README says which
 tables to confirm). Regenerate/extend the library via `scripts/mod_specs.py` + `generate_mods.py`.
+
+### 2026-06-15 (tooling + 4 new types: improvement/resource/religion/promotion)
+
+- Initialized a git repo (branch `main`) with conventional-commit history; added `pyproject.toml`
+  (ruff + pytest config, `E501` ignored for long XML string literals) and `.gitignore`.
+- Added 4 new templates — `improvement` (constructible IMPROVEMENT class), `resource`
+  (`KIND_RESOURCE`), `religion` (`KIND_RELIGION` + beliefs), `promotion` (`KIND_UNIT_PROMOTION`,
+  also Commander ability trees) — each with README + verification tier.
+- Extended `generate_mods.py` with builders for the 4 types and `mod_specs.py` with 10 classic-Civ
+  specs each (Sphinx/Ziggurat/Terrace Farm…, Spices/Silk/Uranium…, Buddhism/Islam/Shinto…,
+  Shock/Drill/Logistics…). Generated 40 mods.
+- Built a pytest suite (`tests/`, 29 tests): helper functions, spec counts (17×10), per-type
+  generation that must pass the validator, and validator failure detection.
+- `ruff format` + `ruff check` clean; `pytest` green (29 passed); full validation now covers
+  **196 mod folders, 0 errors** (17 templates + 9 examples + 170 generated).
+
+## Status (updated)
+
+**17 base templates** + **9 worked examples** + **170 generated mods (10/type)** = **196 mod
+folders**, all validating. Tooling: git, ruff, pytest. Verification tiers unchanged in spirit — the
+new `religion`/`promotion` types are **UNCERTAIN** (schema not confirmed in research); `improvement`/
+`resource` are **PATTERN**. Nothing is in-game-tested.
