@@ -39,6 +39,83 @@ games that's **missing from Civ VII** — the Hanging Gardens, Great Library, an
 the Catapult; Babylon and its Bowman unique unit; Montezuma; a Great Engineer memento; and the
 Civ V Liberty policy. See [`examples/README.md`](examples/README.md) for the full list and origins.
 
+## Quickstart — installing a mod in your game
+
+This is for **players** who just want to drop one of these mods into Civilization VII. A mod is a
+single folder containing a `.modinfo` file (plus `data/`, `text/`, etc.). Installing one means
+copying that folder into the game's `Mods/` directory, then enabling it from the in-game menu.
+
+1. **Get the mod folder.** Grab any folder from [`generated/`](generated/),
+   [`examples/`](examples/), or a customized [`templates/`](templates/) copy. Download or clone this
+   repo first:
+   ```bash
+   git clone https://github.com/loud1990/civ7-custom-mods.git
+   ```
+2. **Find your game's `Mods/` folder** (created the first time you run the game — make it yourself if
+   it's missing). Paths differ per OS — see below.
+3. **Copy the whole mod folder** into `Mods/`. After copying you should have, for example,
+   `Mods/petra/petra.modinfo` — the `.modinfo` must sit directly inside its own folder, not loose.
+4. **Launch the game**, open **Main Menu → Additional Content → Mods**, find the mod, and toggle it
+   **on**. Restart if prompted.
+5. **Start a new game** to see the content. If a mod doesn't appear or load, check `Logs/Database.log`
+   in the same `Firaxis Games`/`Civilization VII` directory for errors.
+
+> Mods only load from a correctly named folder containing a valid `.modinfo`. If you downloaded a ZIP,
+> extract it first and copy the *inner* folder (the one with the `.modinfo`), not the ZIP itself.
+
+### Linux (Steam Play / Proton)
+
+The game runs under Proton, so its files live inside the Steam compatibility prefix. The `Mods` folder:
+
+```
+~/.steam/steam/steamapps/compatdata/1295660/pfx/drive_c/users/steamuser/AppData/Local/Firaxis Games/Sid Meier's Civilization VII/Mods/
+```
+
+`1295660` is Civ VII's Steam App ID. If you installed Steam via Flatpak, the base path is instead
+`~/.var/app/com.valvesoftware.Steam/.steam/steam/...`. Copy a mod in with:
+
+```bash
+# create the Mods folder if it doesn't exist yet, then copy
+CIV7_MODS="$HOME/.steam/steam/steamapps/compatdata/1295660/pfx/drive_c/users/steamuser/AppData/Local/Firaxis Games/Sid Meier's Civilization VII/Mods"
+mkdir -p "$CIV7_MODS"
+cp -r generated/wonder/petra "$CIV7_MODS"/
+```
+
+### Windows
+
+The `Mods` folder lives under your user's `AppData\Local`:
+
+```
+%LOCALAPPDATA%\Firaxis Games\Sid Meier's Civilization VII\Mods\
+```
+
+Paste that path into the File Explorer address bar (it expands `%LOCALAPPDATA%` automatically), or
+open **Run** (`Win+R`) and paste it. Create the `Mods` folder if it isn't there, then copy the mod
+folder in. PowerShell equivalent:
+
+```powershell
+$civ7Mods = "$env:LOCALAPPDATA\Firaxis Games\Sid Meier's Civilization VII\Mods"
+New-Item -ItemType Directory -Force -Path $civ7Mods | Out-Null
+Copy-Item -Recurse generated\wonder\petra $civ7Mods\
+```
+
+### macOS
+
+The `Mods` folder is in your user Library (hidden by default — in Finder use **Go → Go to Folder…**
+and paste the path):
+
+```
+~/Library/Application Support/Civilization VII/Mods/
+```
+
+Terminal equivalent:
+
+```bash
+CIV7_MODS="$HOME/Library/Application Support/Civilization VII/Mods"
+mkdir -p "$CIV7_MODS"
+cp -r generated/wonder/petra "$CIV7_MODS"/
+```
+
 ## How to use a template
 
 1. Copy the folder, e.g. `cp -r templates/new-building mymods/my-granary`.
